@@ -1,8 +1,8 @@
 title: O Come, All Ye Faithful
 artist: John Francis Wade (c. 1743); trans. Frederick Oakeley
 key: G
-low: 
-high: 
+low: D4
+high: D5
 tags: xmas
 speed: 6
 # fill in low/high

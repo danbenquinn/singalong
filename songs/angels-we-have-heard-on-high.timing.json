@@ -1,0 +1,797 @@
+{
+"version": 1,
+"song": "angels-we-have-heard-on-high.txt",
+"title": "Angels We Have Heard on High",
+"recording": "angels-we-have-heard-on-high.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-03T18:53:52",
+"duration": 126.38,
+"lyrics": "e760524d6038",
+"edited": [],
+"slots": [
+{
+"t": 1.26,
+"e": 2.06,
+"w": "Angels",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.16,
+"e": 2.26,
+"w": "we",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.54,
+"e": 2.9,
+"w": "have",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 3.0,
+"e": 3.68,
+"w": "heard",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 3.74,
+"e": 3.86,
+"w": "on",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 3.92,
+"e": 4.32,
+"w": "high,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 4.76,
+"e": 5.34,
+"w": "Sweetly",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 5.64,
+"e": 6.4,
+"w": "singing",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 6.66,
+"e": 7.0,
+"w": "o'er",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 7.26,
+"e": 7.34,
+"w": "the",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 7.44,
+"e": 8.02,
+"w": "plains,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 8.48,
+"e": 8.7,
+"w": "And",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 8.88,
+"e": 8.98,
+"w": "the",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 9.28,
+"e": 10.26,
+"w": "mountains",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 10.36,
+"e": 10.64,
+"w": "in",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 10.94,
+"e": 11.54,
+"w": "reply",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 12.14,
+"e": 13.2,
+"w": "Echoing",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 13.4,
+"e": 13.62,
+"w": "their",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 13.84,
+"e": 14.7,
+"w": "joyous",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 14.76,
+"e": 15.3,
+"w": "strains.",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 15.72,
+"e": 22.44,
+"w": "Glo-o-o-o-o-o-o-o-o-o-o-o-o-ri-a,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.31
+},
+{
+"t": 23.38,
+"e": 23.74,
+"w": "in",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 23.84,
+"e": 24.94,
+"w": "excelsis",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 25.14,
+"e": 26.18,
+"w": "De--o.",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 26.98,
+"e": 33.78,
+"w": "Glo-o-o-o-o-o-o-o-o-o-o-o-o-ri-a,",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 34.74,
+"e": 35.08,
+"w": "in",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 35.16,
+"e": 36.32,
+"w": "excelsis",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 36.54,
+"e": 38.52,
+"w": "De-e-o.",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 42.22,
+"e": 43.1,
+"w": "Shepherds,",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 43.18,
+"e": 43.46,
+"w": "why",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 43.6,
+"e": 43.84,
+"w": "this",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 44.08,
+"e": 45.28,
+"w": "jubilee?",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 45.96,
+"e": 46.28,
+"w": "Why",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 46.44,
+"e": 46.66,
+"w": "your",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 46.86,
+"e": 47.6,
+"w": "joyous",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 47.74,
+"e": 48.46,
+"w": "strains",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 48.56,
+"e": 49.2,
+"w": "prolong?",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 49.7,
+"e": 49.9,
+"w": "What",
+"row": 10,
+"line": 35,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 50.14,
+"e": 50.24,
+"w": "the",
+"row": 10,
+"line": 35,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 50.58,
+"e": 51.32,
+"w": "gladsome",
+"row": 10,
+"line": 35,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 51.5,
+"e": 52.4,
+"w": "tidings",
+"row": 10,
+"line": 35,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 52.48,
+"e": 52.58,
+"w": "be",
+"row": 10,
+"line": 35,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 53.3,
+"e": 53.76,
+"w": "Which",
+"row": 11,
+"line": 37,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 53.84,
+"e": 54.56,
+"w": "inspire",
+"row": 11,
+"line": 37,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 54.66,
+"e": 54.92,
+"w": "your",
+"row": 11,
+"line": 37,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 55.1,
+"e": 55.92,
+"w": "heavenly",
+"row": 11,
+"line": 37,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 56.06,
+"e": 56.48,
+"w": "song?",
+"row": 11,
+"line": 37,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 56.98,
+"e": 63.66,
+"w": "Glo-o-o-o-o-o-o-o-o-o-o-o-o-ri-a,",
+"row": 12,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"conf": 0.16
+},
+{
+"t": 64.58,
+"e": 64.92,
+"w": "in",
+"row": 13,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"conf": 0.79
+},
+{
+"t": 65.02,
+"e": 66.2,
+"w": "excelsis",
+"row": 13,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"conf": 0.37
+},
+{
+"t": 66.36,
+"e": 67.32,
+"w": "De--o.",
+"row": 13,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"conf": 0.28
+},
+{
+"t": 67.32,
+"e": 75.14,
+"w": "Glo-o-o-o-o-o-o-o-o-o-o-o-o-ri-a,",
+"row": 14,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"conf": 0.24
+},
+{
+"t": 76.1,
+"e": 76.46,
+"w": "in",
+"row": 15,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"conf": 0.69
+},
+{
+"t": 76.58,
+"e": 77.78,
+"w": "excelsis",
+"row": 15,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"conf": 0.47
+},
+{
+"t": 77.92,
+"e": 80.02,
+"w": "De-e-o.",
+"row": 15,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"conf": 0.31
+},
+{
+"t": 83.78,
+"e": 84.06,
+"w": "Come",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 84.28,
+"e": 84.4,
+"w": "to",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 84.74,
+"e": 85.98,
+"w": "Bethlehem",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 86.44,
+"e": 86.56,
+"w": "and",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 86.68,
+"e": 86.96,
+"w": "see",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 87.6,
+"e": 87.84,
+"w": "Him",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 88.04,
+"e": 88.38,
+"w": "whose",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 88.52,
+"e": 89.02,
+"w": "birth",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 89.17,
+"e": 89.56,
+"w": "the",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 0.1,
+"est": true
+},
+{
+"t": 89.56,
+"e": 90.38,
+"w": "angels",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 90.44,
+"e": 90.78,
+"w": "sing;",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 91.38,
+"e": 91.7,
+"w": "Come,",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 91.92,
+"e": 92.64,
+"w": "adore",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 92.8,
+"e": 93.0,
+"w": "on",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 93.22,
+"e": 94.08,
+"w": "bended",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 94.14,
+"e": 94.36,
+"w": "knee",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 0.38
+},
+{
+"t": 94.98,
+"e": 95.4,
+"w": "Christ",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 95.48,
+"e": 95.6,
+"w": "the",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 0.51
+},
+{
+"t": 95.94,
+"e": 96.28,
+"w": "Lord,",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 96.42,
+"e": 96.54,
+"w": "the",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 96.86,
+"e": 97.76,
+"w": "newborn",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 97.82,
+"e": 98.1,
+"w": "King.",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 98.7,
+"e": 105.56,
+"w": "Glo-o-o-o-o-o-o-o-o-o-o-o-o-ri-a,",
+"row": 20,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"conf": 0.26
+},
+{
+"t": 106.42,
+"e": 106.78,
+"w": "in",
+"row": 21,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"conf": 0.28
+},
+{
+"t": 107.04,
+"e": 109.51,
+"w": "excelsis",
+"row": 21,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"conf": 0.16,
+"est": true
+},
+{
+"t": 109.51,
+"e": 110.44,
+"w": "De--o.",
+"row": 21,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"conf": 0.07,
+"est": true
+},
+{
+"t": 112.32,
+"e": 119.1,
+"w": "Glo-o-o-o-o-o-o-o-o-o-o-o-o-ri-a,",
+"row": 22,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"conf": 0.07
+},
+{
+"t": 120.04,
+"e": 120.44,
+"w": "in",
+"row": 23,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"conf": 0.97
+},
+{
+"t": 120.52,
+"e": 121.8,
+"w": "excelsis",
+"row": 23,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"conf": 0.78
+},
+{
+"t": 122.02,
+"e": 124.58,
+"w": "De-e-o.",
+"row": 23,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"conf": 0.53
+}
+]
+}

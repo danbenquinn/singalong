@@ -18,11 +18,16 @@
 // What counts as a chord token: root (A–G, optional # or b), a short suffix, optional /bass.
 const CHORD_RE = /^[A-G][#b]?(?:maj|min|m|M|dim|aug|sus|add|\+|°|ø|[0-9])*[0-9]*(?:sus[24]|add[0-9]+|[b#][0-9]+)*(?:\/[A-G][#b]?)?$/;
 
+// Chords may be wrapped in parentheses, "(A7)", and a parenthesised group may be repeated: "(Gm A) x3"
+// means Gm A Gm A Gm A. The parentheses say exactly which chords repeat.
+const REPEAT_RE = /^[x×](\d+)$/i;
+const chordCore = t => t.replace(/^\(+/, '').replace(/\)+$/, '');
+
 function isChordLine(line) {
   const tokens = line.trim().split(/\s+/);
   if (tokens.length === 0 || tokens[0] === '') return false;
   // Allow a few non-chord markers that often appear on chord lines
-  return tokens.every(t => CHORD_RE.test(t) || t === '|' || t === 'N.C.' || t === '(' || t === ')');
+  return tokens.every(t => CHORD_RE.test(chordCore(t)) || REPEAT_RE.test(t) || t === '|' || t === 'N.C.' || t === '(' || t === ')');
 }
 
 function parseChordLine(line) {
@@ -133,11 +138,12 @@ function numberToPitch(n, useFlats) {
 
 // Shift one chord symbol by `semis`, spelling the result for the target key. Handles Am7, Dsus4, G/B.
 function transposeChord(name, semis, useFlats) {
-  const m = name.match(/^([A-G][#b]?)([^/]*)(?:\/([A-G][#b]?))?$/);
-  if (!m) return name;                                   // N.C., |, etc. pass through
+  const core = chordCore(name);                          // "(Gm" → "Gm": parentheses stay where they are
+  const m = core.match(/^([A-G][#b]?)([^/]*)(?:\/([A-G][#b]?))?$/);
+  if (!m) return name;                                   // N.C., |, x3 etc. pass through
   let out = spell(noteToIndex(m[1]) + semis, useFlats) + m[2];
   if (m[3]) out += '/' + spell(noteToIndex(m[3]) + semis, useFlats);
-  return out;
+  return name.match(/^\(*/)[0] + out + name.match(/\)*$/)[0];
 }
 
 // Semitones from the song's key to a target key, chosen as the smallest move (−5 … +6)
@@ -295,7 +301,18 @@ function renderSong(song) {
 
 // Lines on screen that aren't sung: "(piano)", "(piano + fiddle)", "Interlude:"
 function isDirection(text) { const t = text.trim(); return /^\(.*\)$/.test(t) || /^[A-Za-z][\w ]*:$/.test(t); }
-function chordCount(chords) { return chords.filter(c => c.name !== '|' && c.name !== '(' && c.name !== ')').length; }
+// Chords on a line, with repeated groups counted in full: "D (Gm A) x3 D7" is 8 chords.
+function chordCount(chords) {
+  let n = 0, group = 0, open = false;
+  for (const c of chords) {
+    const t = c.name, rep = t.match(REPEAT_RE);
+    if (rep) { n += group * (Number(rep[1]) - 1); group = 0; continue; }
+    if (t.startsWith('(')) { open = true; group = 0; }
+    if (t !== '|' && chordCore(t) !== '') { n++; if (open) group++; }
+    if (t.endsWith(')')) open = false;
+  }
+  return n;
+}
 
 /* Lead-in: instrumental / chords-only lines (and "(piano)"-style lines) before the first lyric are an intro.
    Each lasts as long as the opening lyric lines take to play the same chords: intro "G C" / "D G" over a
@@ -644,7 +661,7 @@ function hardChordCount(song, k, c) {  // distinct chords outside BASIC_CHORDS a
   const shift = chordShift(song, k, c), flats = FLAT_KEYS.has(shapeKey(song, k, c));
   const hard = new Set();
   for (const b of song.blocks) for (const ch of (b.chords || [])) {
-    const f = basicForm(transposeChord(ch.name, shift, flats));
+    const f = basicForm(chordCore(transposeChord(ch.name, shift, flats)));
     if (f && !BASIC_CHORDS.has(f)) hard.add(f);
   }
   return hard.size;

@@ -1,8 +1,8 @@
 title: Oh Holy Night
 artist: Adolphe Adam
 key: F
-low: 
-high: 
+low: G3
+high: C5
 tags: xmas
 speed: 6
 # key guessed from the last chord; fill in low/high

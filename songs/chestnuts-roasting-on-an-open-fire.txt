@@ -1,11 +1,11 @@
 title: Chestnuts Roasting on an Open Fire
 artist: Bob Wells & Mel Tormé
 key: C
-low: 
-high: 
+low: B3
+high: C5
 tags: xmas
 speed: 6
-# key guessed from the last chord; fill in low/high
+# key guessed from the last chord
 ---
 C          Dm6           Em    Am/F
 Chestnuts roasting on an open fire

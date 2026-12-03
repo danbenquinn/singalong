@@ -1,0 +1,2029 @@
+{
+"version": 1,
+"song": "youre-a-mean-one-mr-grinch.txt",
+"title": "You’re a Mean One, Mr. Grinch",
+"recording": "youre-a-mean-one-mr-grinch.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-03T18:53:27",
+"duration": 169.15,
+"lyrics": "f523e09600e6",
+"edited": [],
+"slots": [
+{
+"t": 2.7,
+"e": 2.88,
+"w": "You're",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 2.92,
+"e": 2.94,
+"w": "a",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 3.0,
+"e": 3.32,
+"w": "mean",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 3.64,
+"e": 3.92,
+"w": "one,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 4.6,
+"e": 5.06,
+"w": "Mr.",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 5.12,
+"e": 5.7,
+"w": "Grinch.",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 6.94,
+"e": 7.04,
+"w": "You",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 7.12,
+"e": 7.78,
+"w": "really",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 8.24,
+"e": 8.78,
+"w": "are",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 9.04,
+"e": 9.06,
+"w": "a",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 9.2,
+"e": 9.78,
+"w": "heel.",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 10.84,
+"e": 11.1,
+"w": "You're",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 11.22,
+"e": 11.32,
+"w": "as",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 11.42,
+"e": 11.86,
+"w": "cuddly",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 12.04,
+"e": 12.24,
+"w": "as",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 12.32,
+"e": 12.34,
+"w": "a",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.44,
+"e": 12.96,
+"w": "cactus,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 13.02,
+"e": 13.24,
+"w": "you're",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 13.32,
+"e": 13.42,
+"w": "as",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 13.52,
+"e": 14.08,
+"w": "charming",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 14.12,
+"e": 14.2,
+"w": "as",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 14.24,
+"e": 14.32,
+"w": "an",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 14.46,
+"e": 14.74,
+"w": "eel,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 15.18,
+"e": 15.62,
+"w": "Mr.",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.24
+},
+{
+"t": 15.68,
+"e": 17.38,
+"w": "Grinch.",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 19.02,
+"e": 19.38,
+"w": "You're",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.39
+},
+{
+"t": 19.42,
+"e": 19.44,
+"w": "a",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 19.54,
+"e": 19.78,
+"w": "bad",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 19.88,
+"e": 20.44,
+"w": "banana",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 20.56,
+"e": 20.9,
+"w": "with",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 20.96,
+"e": 20.98,
+"w": "a",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 22.02,
+"e": 22.48,
+"w": "greasy",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.66
+},
+{
+"t": 22.6,
+"e": 22.88,
+"w": "black",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 23.1,
+"e": 23.62,
+"w": "peel!",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 30.42,
+"e": 30.56,
+"w": "You're",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 30.58,
+"e": 30.6,
+"w": "a",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 30.68,
+"e": 31.48,
+"w": "monster,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 32.22,
+"e": 32.62,
+"w": "Mr.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 32.7,
+"e": 33.24,
+"w": "Grinch.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 34.5,
+"e": 34.64,
+"w": "Your",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 34.72,
+"e": 35.28,
+"w": "heart's",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 35.6,
+"e": 35.66,
+"w": "an",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 35.84,
+"e": 36.66,
+"w": "empty",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 36.82,
+"e": 37.44,
+"w": "hole.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 38.42,
+"e": 38.64,
+"w": "Your",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 38.82,
+"e": 39.2,
+"w": "brain",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 39.26,
+"e": 39.36,
+"w": "is",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 39.42,
+"e": 39.6,
+"w": "full",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 39.66,
+"e": 39.72,
+"w": "of",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 39.84,
+"e": 40.48,
+"w": "spiders,",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 40.6,
+"e": 40.68,
+"w": "you",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 40.7,
+"e": 40.84,
+"w": "have",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 40.96,
+"e": 41.44,
+"w": "garlic",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 41.54,
+"e": 41.62,
+"w": "in",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 41.66,
+"e": 41.78,
+"w": "your",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 41.98,
+"e": 42.32,
+"w": "soul,",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 42.52,
+"e": 42.96,
+"w": "Mr.",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 43.04,
+"e": 44.6,
+"w": "Grinch.",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.53
+},
+{
+"t": 46.3,
+"e": 46.32,
+"w": "I",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 46.34,
+"e": 46.6,
+"w": "wouldn't",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 46.74,
+"e": 47.02,
+"w": "touch",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 47.12,
+"e": 47.22,
+"w": "you",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 47.34,
+"e": 47.5,
+"w": "with",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 47.54,
+"e": 47.56,
+"w": "a",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 47.63,
+"e": 49.24,
+"w": "thirty-nine-and-a-half",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 49.24,
+"e": 49.6,
+"w": "foot",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 49.6,
+"e": 50.22,
+"w": "pole!",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 56.7,
+"e": 56.84,
+"w": "You're",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.11
+},
+{
+"t": 57.64,
+"e": 57.83,
+"w": "a",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.13,
+"est": true
+},
+{
+"t": 57.83,
+"e": 58.58,
+"w": "foul",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 58.58,
+"e": 59.14,
+"w": "one,",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.03,
+"est": true
+},
+{
+"t": 59.14,
+"e": 59.51,
+"w": "Mr.",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 59.51,
+"e": 60.64,
+"w": "Grinch.",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.16,
+"est": true
+},
+{
+"t": 60.64,
+"e": 60.72,
+"w": "You",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 60.72,
+"e": 60.84,
+"w": "have",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 60.92,
+"e": 61.64,
+"w": "termites",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 62.06,
+"e": 62.26,
+"w": "in",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 62.74,
+"e": 62.88,
+"w": "your",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 63.0,
+"e": 63.68,
+"w": "smile.",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 64.62,
+"e": 64.74,
+"w": "You",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 64.8,
+"e": 65.02,
+"w": "have",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 65.14,
+"e": 65.32,
+"w": "all",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 65.38,
+"e": 65.46,
+"w": "the",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 65.54,
+"e": 65.9,
+"w": "tender",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 66.0,
+"e": 66.54,
+"w": "sweetness",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 66.7,
+"e": 66.84,
+"w": "of",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 66.9,
+"e": 66.92,
+"w": "a",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 67.08,
+"e": 67.52,
+"w": "seasick",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 67.58,
+"e": 68.48,
+"w": "crocodile,",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 68.58,
+"e": 69.02,
+"w": "Mr.",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.35
+},
+{
+"t": 69.1,
+"e": 70.64,
+"w": "Grinch.",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 72.16,
+"e": 72.38,
+"w": "Given",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 72.51,
+"e": 72.58,
+"w": "a",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 72.58,
+"e": 72.9,
+"w": "choice",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 72.92,
+"e": 73.32,
+"w": "between",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 73.36,
+"e": 73.44,
+"w": "the",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 73.5,
+"e": 73.68,
+"w": "two",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 73.74,
+"e": 73.82,
+"w": "of",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 73.88,
+"e": 74.0,
+"w": "you",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 74.42,
+"e": 74.48,
+"w": "I'd",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.33
+},
+{
+"t": 74.54,
+"e": 74.78,
+"w": "take",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 74.88,
+"e": 74.94,
+"w": "the",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 75.06,
+"e": 75.52,
+"w": "seasick",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 75.58,
+"e": 76.68,
+"w": "crocodile!",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 83.18,
+"e": 83.34,
+"w": "You're",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 83.34,
+"e": 83.36,
+"w": "a",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 83.48,
+"e": 83.9,
+"w": "rotter,",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 84.82,
+"e": 85.22,
+"w": "Mr.",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.24
+},
+{
+"t": 85.3,
+"e": 85.82,
+"w": "Grinch.",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 86.8,
+"e": 87.08,
+"w": "You're",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.35
+},
+{
+"t": 87.1,
+"e": 87.2,
+"w": "the",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 87.3,
+"e": 87.6,
+"w": "king",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 87.9,
+"e": 88.1,
+"w": "of",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 88.36,
+"e": 89.26,
+"w": "sinful",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.54
+},
+{
+"t": 89.4,
+"e": 89.98,
+"w": "sots.",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 91.0,
+"e": 91.24,
+"w": "Your",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 91.46,
+"e": 91.84,
+"w": "heart's",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 91.88,
+"e": 91.9,
+"w": "a",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 92.0,
+"e": 92.18,
+"w": "dead",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 92.3,
+"e": 92.78,
+"w": "tomato",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 93.08,
+"e": 93.48,
+"w": "splotched",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 93.5,
+"e": 93.64,
+"w": "with",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 93.74,
+"e": 94.08,
+"w": "moldy",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 94.22,
+"e": 94.52,
+"w": "purple",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 94.6,
+"e": 95.12,
+"w": "spots,",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 95.34,
+"e": 95.74,
+"w": "Mr.",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.23
+},
+{
+"t": 95.82,
+"e": 97.42,
+"w": "Grinch.",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 99.12,
+"e": 99.34,
+"w": "You're",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.34
+},
+{
+"t": 99.36,
+"e": 99.38,
+"w": "a",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 99.54,
+"e": 99.84,
+"w": "three",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 100.02,
+"e": 100.3,
+"w": "decker",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 100.48,
+"e": 101.14,
+"w": "sauerkraut",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 101.14,
+"e": 101.24,
+"w": "and",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 101.28,
+"e": 101.88,
+"w": "toadstool",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 102.0,
+"e": 102.52,
+"w": "sandwich",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 103.44,
+"e": 103.6,
+"w": "with",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 103.7,
+"e": 104.38,
+"w": "arsenic",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 104.62,
+"e": 105.3,
+"w": "sauce!",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.38
+},
+{
+"t": 111.72,
+"e": 111.8,
+"w": "You",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 111.86,
+"e": 112.56,
+"w": "nauseate",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 112.72,
+"e": 112.82,
+"w": "me,",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 113.72,
+"e": 114.14,
+"w": "Mr.",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.42
+},
+{
+"t": 114.2,
+"e": 114.74,
+"w": "Grinch.",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 115.72,
+"e": 115.94,
+"w": "With",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 116.12,
+"e": 116.22,
+"w": "a",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.15,
+"est": true
+},
+{
+"t": 116.22,
+"e": 116.92,
+"w": "nauseous",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 117.22,
+"e": 118.18,
+"w": "super",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 118.26,
+"e": 118.8,
+"w": "\"naus\"!",
+"row": 13,
+"line": 41,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 119.84,
+"e": 120.14,
+"w": "You're",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 120.16,
+"e": 120.18,
+"w": "a",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 120.28,
+"e": 120.74,
+"w": "crooked",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 120.8,
+"e": 121.12,
+"w": "dirty",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 121.3,
+"e": 121.64,
+"w": "jockey",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 122.02,
+"e": 122.1,
+"w": "and",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 122.12,
+"e": 122.22,
+"w": "you",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 122.28,
+"e": 122.68,
+"w": "drive",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 122.7,
+"e": 122.72,
+"w": "a",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 122.8,
+"e": 123.08,
+"w": "crooked",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 123.16,
+"e": 123.64,
+"w": "hoss,",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 123.86,
+"e": 124.26,
+"w": "Mr.",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.28
+},
+{
+"t": 124.32,
+"e": 125.84,
+"w": "Grinch.",
+"row": 14,
+"line": 43,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 127.22,
+"e": 127.4,
+"w": "Your",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 127.62,
+"e": 127.96,
+"w": "soul",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 128.04,
+"e": 128.12,
+"w": "is",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 128.14,
+"e": 128.2,
+"w": "an",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 128.22,
+"e": 128.78,
+"w": "appalling",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 128.98,
+"e": 129.22,
+"w": "dump",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 129.34,
+"e": 129.54,
+"w": "heap",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 129.74,
+"e": 130.38,
+"w": "overflowing",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 130.42,
+"e": 130.52,
+"w": "with",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 130.52,
+"e": 130.6,
+"w": "the",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 130.64,
+"e": 130.84,
+"w": "most",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 130.86,
+"e": 131.56,
+"w": "disgraceful",
+"row": 15,
+"line": 45,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 131.6,
+"e": 132.1,
+"w": "assortment",
+"row": 16,
+"line": 46,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 132.12,
+"e": 132.18,
+"w": "of",
+"row": 16,
+"line": 46,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 132.24,
+"e": 132.5,
+"w": "rubbish",
+"row": 16,
+"line": 46,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 132.56,
+"e": 133.24,
+"w": "imaginable",
+"row": 16,
+"line": 46,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 134.22,
+"e": 134.5,
+"w": "mangled",
+"row": 17,
+"line": 48,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 134.54,
+"e": 134.68,
+"w": "up",
+"row": 17,
+"line": 48,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 134.78,
+"e": 134.84,
+"w": "in",
+"row": 17,
+"line": 48,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 134.92,
+"e": 135.44,
+"w": "tangled",
+"row": 17,
+"line": 48,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 135.48,
+"e": 135.6,
+"w": "up",
+"row": 17,
+"line": 48,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 135.84,
+"e": 136.46,
+"w": "knots!",
+"row": 17,
+"line": 48,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 143.02,
+"e": 143.14,
+"w": "You're",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 143.16,
+"e": 143.18,
+"w": "a",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 143.34,
+"e": 143.64,
+"w": "foul",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 143.78,
+"e": 143.94,
+"w": "one,",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 144.66,
+"e": 145.08,
+"w": "Mr.",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.24
+},
+{
+"t": 145.16,
+"e": 145.64,
+"w": "Grinch.",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 146.68,
+"e": 146.94,
+"w": "You're",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 147.0,
+"e": 147.02,
+"w": "a",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 147.16,
+"e": 147.78,
+"w": "nasty",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 148.18,
+"e": 149.04,
+"w": "wasty",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 149.18,
+"e": 149.68,
+"w": "skunk.",
+"row": 18,
+"line": 51,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 150.78,
+"e": 151.02,
+"w": "Your",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 151.18,
+"e": 151.48,
+"w": "heart",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 151.62,
+"e": 151.72,
+"w": "is",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 151.82,
+"e": 152.0,
+"w": "full",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 152.02,
+"e": 152.1,
+"w": "of",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 152.24,
+"e": 152.72,
+"w": "unwashed",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 152.82,
+"e": 153.22,
+"w": "socks,",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 153.28,
+"e": 153.4,
+"w": "your",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 153.52,
+"e": 153.84,
+"w": "soul",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 153.92,
+"e": 154.0,
+"w": "is",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 154.06,
+"e": 154.22,
+"w": "full",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 154.24,
+"e": 154.3,
+"w": "of",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 154.4,
+"e": 154.68,
+"w": "gunk,",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 155.08,
+"e": 155.48,
+"w": "Mr.",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 155.54,
+"e": 157.04,
+"w": "Grinch.",
+"row": 19,
+"line": 53,
+"kind": "word",
+"conf": 0.39
+},
+{
+"t": 158.38,
+"e": 158.46,
+"w": "The",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.34
+},
+{
+"t": 158.56,
+"e": 158.82,
+"w": "three",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 158.9,
+"e": 159.24,
+"w": "words",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 159.26,
+"e": 159.4,
+"w": "that",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 159.48,
+"e": 159.72,
+"w": "best",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 159.76,
+"e": 160.24,
+"w": "describe",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 160.3,
+"e": 160.4,
+"w": "you",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 160.56,
+"e": 160.68,
+"w": "are",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 160.72,
+"e": 160.84,
+"w": "as",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 160.96,
+"e": 161.46,
+"w": "follows,",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 161.6,
+"e": 161.72,
+"w": "and",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 161.94,
+"e": 161.96,
+"w": "I",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 162.06,
+"e": 162.52,
+"w": "quote:",
+"row": 20,
+"line": 55,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 164.2,
+"e": 166.68,
+"w": "\"STINK...STANK...STUUUNK\"!",
+"row": 21,
+"line": 57,
+"kind": "word",
+"conf": 0.87
+}
+]
+}

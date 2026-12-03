@@ -1,8 +1,8 @@
 title: O Little Town of Bethlehem
 artist: Phillips Brooks (lyrics, 1868) & Lewis Redner (music)
 key: G
-low: 
-high: 
+low: D4
+high: E5
 tags: xmas
 speed: 6
 # fill in low/high

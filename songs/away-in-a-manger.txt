@@ -1,11 +1,10 @@
 title: Away in a Manger
 artist: Unknown (lyrics, 1880s) & James R. Murray (music, 1887)
 key: G
-low: 
-high: 
+low: D4
+high: D5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
  G                   C          G

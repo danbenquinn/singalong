@@ -1,0 +1,1004 @@
+{
+"version": 1,
+"song": "chestnuts-roasting-on-an-open-fire.txt",
+"title": "Chestnuts Roasting on an Open Fire",
+"recording": "chestnuts-roasting-on-an-open-fire.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-03T18:54:13",
+"duration": 103.85,
+"lyrics": "a3007e96d233",
+"edited": [],
+"slots": [
+{
+"t": 2.06,
+"e": 3.6,
+"w": "Chestnuts",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 3.92,
+"e": 4.7,
+"w": "roasting",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 5.28,
+"e": 5.4,
+"w": "on",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.44,
+"e": 5.54,
+"w": "an",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 5.7,
+"e": 6.04,
+"w": "open",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.24,
+"e": 6.9,
+"w": "fire",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 8.72,
+"e": 9.22,
+"w": "Jack",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 9.62,
+"e": 10.36,
+"w": "Frost",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 10.54,
+"e": 11.06,
+"w": "nipping",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 11.58,
+"e": 11.72,
+"w": "at",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.82,
+"e": 12.04,
+"w": "your",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 12.18,
+"e": 13.7,
+"w": "nose",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 14.94,
+"e": 16.5,
+"w": "Yuletide",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 16.62,
+"e": 17.56,
+"w": "carols",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.54
+},
+{
+"t": 17.94,
+"e": 18.32,
+"w": "being",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 18.44,
+"e": 18.82,
+"w": "sung",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 19.04,
+"e": 19.54,
+"w": "by",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 19.7,
+"e": 19.72,
+"w": "a",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 20.12,
+"e": 20.84,
+"w": "choir",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.39
+},
+{
+"t": 21.54,
+"e": 21.74,
+"w": "And",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 21.9,
+"e": 22.44,
+"w": "folks",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 22.78,
+"e": 23.3,
+"w": "dressed",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 23.8,
+"e": 24.0,
+"w": "up",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 24.18,
+"e": 24.8,
+"w": "like",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 25.04,
+"e": 27.02,
+"w": "Eskimos",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 27.92,
+"e": 28.74,
+"w": "Everybody",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 28.9,
+"e": 29.54,
+"w": "knows",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 29.96,
+"e": 29.98,
+"w": "a",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 30.8,
+"e": 31.4,
+"w": "turkey",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 32.02,
+"e": 32.16,
+"w": "and",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 32.3,
+"e": 32.54,
+"w": "some",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 32.62,
+"e": 34.8,
+"w": "mistletoe",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 35.68,
+"e": 35.96,
+"w": "Help",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 36.12,
+"e": 36.24,
+"w": "to",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 36.48,
+"e": 36.84,
+"w": "make",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 36.92,
+"e": 37.04,
+"w": "the",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 37.34,
+"e": 37.94,
+"w": "season",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 38.2,
+"e": 39.8,
+"w": "bright",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 41.28,
+"e": 41.76,
+"w": "Tiny",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 42.08,
+"e": 42.66,
+"w": "tots",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 43.14,
+"e": 43.32,
+"w": "with",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 43.36,
+"e": 43.52,
+"w": "their",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 43.72,
+"e": 44.14,
+"w": "eyes",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 44.32,
+"e": 44.6,
+"w": "all",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 44.84,
+"e": 45.72,
+"w": "aglow",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 46.48,
+"e": 46.7,
+"w": "Will",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 46.9,
+"e": 47.32,
+"w": "find",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 47.4,
+"e": 47.52,
+"w": "it",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 47.7,
+"e": 48.04,
+"w": "hard",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 48.16,
+"e": 48.28,
+"w": "to",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 48.52,
+"e": 48.92,
+"w": "sleep",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.46,
+"e": 51.68,
+"w": "tonight",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 52.2,
+"e": 52.42,
+"w": "They",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 52.56,
+"e": 52.86,
+"w": "know",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 53.02,
+"e": 53.22,
+"w": "that",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 53.44,
+"e": 55.7,
+"w": "Santa's",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 55.82,
+"e": 55.96,
+"w": "on",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 56.06,
+"e": 56.38,
+"w": "his",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 56.52,
+"e": 56.98,
+"w": "way",
+"row": 8,
+"line": 29,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 58.46,
+"e": 58.78,
+"w": "He’s",
+"row": 9,
+"line": 31,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 58.92,
+"e": 59.5,
+"w": "loaded",
+"row": 9,
+"line": 31,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 59.68,
+"e": 60.08,
+"w": "lots",
+"row": 9,
+"line": 31,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 60.18,
+"e": 60.32,
+"w": "of",
+"row": 9,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 60.48,
+"e": 60.86,
+"w": "toys",
+"row": 9,
+"line": 31,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 60.94,
+"e": 61.12,
+"w": "and",
+"row": 9,
+"line": 31,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 61.28,
+"e": 61.98,
+"w": "goodies",
+"row": 9,
+"line": 31,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 62.36,
+"e": 62.46,
+"w": "On",
+"row": 10,
+"line": 33,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 62.52,
+"e": 62.68,
+"w": "his",
+"row": 10,
+"line": 33,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 62.78,
+"e": 63.4,
+"w": "sleigh",
+"row": 10,
+"line": 33,
+"kind": "word",
+"conf": 0.38
+},
+{
+"t": 64.72,
+"e": 65.06,
+"w": "And",
+"row": 11,
+"line": 35,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 65.16,
+"e": 65.58,
+"w": "every",
+"row": 11,
+"line": 35,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 65.88,
+"e": 66.46,
+"w": "mother’s",
+"row": 11,
+"line": 35,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 66.58,
+"e": 67.42,
+"w": "child",
+"row": 11,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 67.94,
+"e": 68.22,
+"w": "is",
+"row": 11,
+"line": 35,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 68.4,
+"e": 68.66,
+"w": "gonna",
+"row": 11,
+"line": 35,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 68.82,
+"e": 69.52,
+"w": "spy",
+"row": 11,
+"line": 35,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 70.8,
+"e": 70.92,
+"w": "To",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 71.42,
+"e": 71.6,
+"w": "see",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 71.66,
+"e": 71.82,
+"w": "if",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 0.36
+},
+{
+"t": 71.94,
+"e": 72.74,
+"w": "Reindeer",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 73.24,
+"e": 73.5,
+"w": "really",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 73.6,
+"e": 73.94,
+"w": "know",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 74.16,
+"e": 74.48,
+"w": "how",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 74.68,
+"e": 74.82,
+"w": "to",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 75.1,
+"e": 76.02,
+"w": "fly",
+"row": 12,
+"line": 37,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 77.48,
+"e": 77.76,
+"w": "And",
+"row": 13,
+"line": 40,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 78.22,
+"e": 78.36,
+"w": "so",
+"row": 13,
+"line": 40,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 79.36,
+"e": 79.5,
+"w": "I’m",
+"row": 13,
+"line": 40,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 79.98,
+"e": 80.8,
+"w": "offering",
+"row": 13,
+"line": 40,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 81.04,
+"e": 81.32,
+"w": "this",
+"row": 13,
+"line": 40,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 81.72,
+"e": 82.14,
+"w": "simple",
+"row": 13,
+"line": 40,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 82.22,
+"e": 83.68,
+"w": "phrase",
+"row": 13,
+"line": 40,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 84.24,
+"e": 84.36,
+"w": "To",
+"row": 14,
+"line": 42,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 84.64,
+"e": 85.06,
+"w": "kids",
+"row": 14,
+"line": 42,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 85.48,
+"e": 85.8,
+"w": "from",
+"row": 14,
+"line": 42,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 86.42,
+"e": 86.62,
+"w": "one",
+"row": 14,
+"line": 42,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 86.74,
+"e": 86.99,
+"w": "to",
+"row": 14,
+"line": 42,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 86.99,
+"e": 88.12,
+"w": "ninety-two",
+"row": 14,
+"line": 42,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 90.22,
+"e": 90.92,
+"w": "Although",
+"row": 15,
+"line": 44,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 91.42,
+"e": 91.64,
+"w": "its",
+"row": 15,
+"line": 44,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 91.76,
+"e": 91.98,
+"w": "been",
+"row": 15,
+"line": 44,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 92.18,
+"e": 92.52,
+"w": "said",
+"row": 15,
+"line": 44,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 93.28,
+"e": 93.52,
+"w": "many",
+"row": 15,
+"line": 44,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 93.68,
+"e": 94.46,
+"w": "times,",
+"row": 15,
+"line": 44,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 94.68,
+"e": 94.96,
+"w": "many",
+"row": 15,
+"line": 44,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 95.16,
+"e": 96.18,
+"w": "ways",
+"row": 15,
+"line": 44,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 96.68,
+"e": 97.04,
+"w": "Merry",
+"row": 16,
+"line": 46,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 97.22,
+"e": 98.56,
+"w": "Christmas",
+"row": 16,
+"line": 46,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 99.58,
+"e": 99.72,
+"w": "to",
+"row": 16,
+"line": 46,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 101.08,
+"e": 101.28,
+"w": "you",
+"row": 16,
+"line": 46,
+"kind": "word",
+"conf": 0.28
+}
+]
+}

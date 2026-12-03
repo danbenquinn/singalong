@@ -7,7 +7,7 @@ tags: pop
 speed: 6
 # key guessed from the last chord; fill in low/high
 ---
-(C  G  Dm  F) x 4
+(C  G  Dm  F) x4
 [Instrumental]
 
 C        G
@@ -58,7 +58,7 @@ F
 
 Eb   Db   Ab   Eb   Eb   Db   Ab   Eb
 [Instrumental]
-(C G Dm F) x 4
+(C G Dm F) x4
 [Instrumental]
 
 C        G
@@ -68,7 +68,7 @@ Time for you to go out to the places you will be from
 
 [Chorus]
 
-(C  G  Dm  F) x 4
+(C  G  Dm  F) x4
 [Instrumental]
 
 C        G
