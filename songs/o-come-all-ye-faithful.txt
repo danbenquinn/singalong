@@ -1,0 +1,46 @@
+title: O Come, All Ye Faithful
+artist: John Francis Wade (c. 1743); trans. Frederick Oakeley
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+  G            D         G             D
+O come, all ye faithful, joyful and triumphant,
+  Em         D          A7    D
+O come ye, O come ye to Bethlehem.
+G          C    G    Em               D
+Come and behold him, born the King of angels;
+
+[Refrain]
+  G
+O come, let us adore him,
+  G
+O come, let us adore him,
+  C             G    D
+O come, let us adore him,
+G      D7  G
+Christ the Lord.
+
+[Verse 2]
+G               D       G           D
+Sing, choirs of angels, sing in exultation,
+Em           D           A7      D
+Sing, all ye citizens of heaven above!
+G        C    G   Em           D
+Glory to God, all glory in the highest;
+
+[Refrain]
+
+[Verse 3]
+     G        D           G               D
+Yea, Lord, we greet thee, born this happy morning,
+Em        D       A7        D
+Jesus, to thee be all glory given;
+G           C G     Em             D
+Word of the Father, now in flesh appearing;
+
+[Refrain]

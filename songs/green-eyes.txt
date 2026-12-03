@@ -1,0 +1,51 @@
+title: Green Eyes
+artist: Coldplay
+key: G
+low: 
+high: 
+tags: pop
+speed: 6
+# key guessed from the chords; fill in low/high
+---
+G        D         Am     Amsus2
+   Honey you are a rock,
+G       D       Am      Amsus2
+   Upon which I stand,
+G        D            Am     Amsus2
+   And I come here to talk,
+G             D    Am      Amsus2
+   I hope you understand,
+    Am                   C                  G         D
+The green eyes, yeah the spotlight, shines upon you
+    Am           C      G         D
+And how could anybody deny you
+
+[Chorus]
+Am                           Cmaj7
+   ‘Cause I came here with a load
+     G   D         Amsus2   C  C/B
+and it feels so much lighter now I met you
+Am                        Cmaj7
+   And honey you should know
+                   G  D        Amsus2  C  C/B  Am
+that I could never go home without you        green eyes
+
+G        D           Am    Amsus2
+   Honey you are the sea,
+G       D       Am        Amsus2
+   Upon which I float
+G        D            Am     Amsus2
+   And I came here to talk,
+G          D          Am    Amsus2
+   I think you should know
+    Am                    Cmaj7                G     D
+The green eyes you're the one that I wanted to   fi--nd
+  Am                 Cmaj7                     G     D
+And anyone who tried to deny you must be out of their   mi--nd
+
+[Chorus]
+
+     G            Am           G            Am
+Uuh oh oh oh, uh oh oh oh, uh oh oh oh, uh oh oh oh
+G        D         Am    G        D      Am
+   Honey you are a rock,    upon which I stand.

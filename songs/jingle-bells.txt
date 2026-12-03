@@ -1,0 +1,64 @@
+title: Jingle Bells
+artist: James Lord Pierpont (1857)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+G                                            C
+Dashing through the snow in a one-horse open sleigh,
+Am                 D7                   G
+O'er the fields we go, laughing all the way.
+G                                     C
+Bells on bobtail ring, making spirits bright,
+     Am           D7                               G      D7
+What fun it is to ride and sing a sleighing song tonight! Oh!
+
+[Chorus]
+G
+Jingle bells, jingle bells, jingle all the way!
+C              G               A7             D7
+Oh what fun it is to ride in a one-horse open sleigh, hey!
+G
+Jingle bells, jingle bells, jingle all the way!
+C              G               D7             G
+Oh what fun it is to ride in a one-horse open sleigh.
+
+[Verse 2]
+  G                                   C
+A day or two ago I thought I'd take a ride,
+    Am              D7                      G
+And soon Miss Fanny Bright was seated by my side.
+    G                                              C
+The horse was lean and lank, misfortune seemed his lot;
+   Am         D7                             G    D7
+He got into a drifted bank and then we got upsot. Oh!
+
+[Chorus]
+
+[Verse 3]
+  G                                C
+A day or two ago, the story I must tell,
+  Am              D7                     G
+I went out on the snow, and on my back I fell;
+  G                                      C
+A gent was riding by in a one-horse open sleigh;
+   Am                 D7                                G    D7
+He laughed as there I sprawling lie, but quickly drove away. Oh!
+
+[Chorus]
+
+[Verse 4]
+G                                           C
+Now the ground is white, go it while you're young;
+Am               D7                            G
+Take the girls tonight and sing this sleighing song.
+     G                                     C
+Just get a bobtailed bay, two-forty as his speed;
+Am              D7                                     G     D7
+Hitch him to an open sleigh and crack! you'll take the lead. Oh!
+
+[Chorus]

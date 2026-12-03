@@ -5,9 +5,9 @@
 #   bash publish.sh "message"       same, with your own commit message
 #   bash publish.sh --dry           show what would change, push nothing
 #
-# Modelled on Work/Teaching/site-suite/push_site.sh. Same idea: the folder IS the repo, so a file
+# Modelled on DQ-Work/Teaching/site-suite/push_site.sh. Same idea: the folder IS the repo, so a file
 # deleted here is deleted on the site and anything unpushed shows up in `git status`.
-# The push token is the one the classes site already uses (Work/Teaching/github-credential.txt),
+# The push token is the one the classes site already uses (DQ-Work/Teaching/github-credential.txt),
 # wired in once with `git config credential.helper`; it never lives in this folder.
 set -euo pipefail
 cd "$(dirname "$0")"

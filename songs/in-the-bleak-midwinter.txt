@@ -1,0 +1,48 @@
+title: In the Bleak Midwinter
+artist: Christina Rossetti (lyrics, 1872) & Gustav Holst (music, 1906)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+G               Em      C                D
+In the bleak midwinter, frosty wind made moan,
+G                   Em    C     D      G
+Earth stood hard as iron, water like a stone;
+C                Em            C       D
+Snow had fallen, snow on snow, snow on snow,
+G               Em      C    D G
+In the bleak midwinter, long ago.
+
+[Verse 2]
+G                      Em        C            D
+Our God, heaven cannot hold him, nor earth sustain;
+G                      Em        C       D        G
+Heaven and earth shall flee away when he comes to reign.
+C               Em       C               D
+In the bleak midwinter a stable place sufficed
+G              Em      C D   G
+The Lord God Almighty, Jesus Christ.
+
+[Verse 3]
+G              Em     C                 D
+Angels and archangels may have gathered there,
+G            Em       C        D   G
+Cherubim and seraphim thronged the air;
+C              Em           C      D
+But his mother only, in her maiden bliss,
+G               Em    C    D G
+Worshiped the beloved with a kiss.
+
+[Verse 4]
+G          Em        C         D
+What can I give him, poor as I am?
+G           Em        C       D       G
+If I were a shepherd, I would bring a lamb;
+C           Em        C             D
+If I were a wise man, I would do my part;
+G                Em        C    D  G
+Yet what I can I give him: give my heart.

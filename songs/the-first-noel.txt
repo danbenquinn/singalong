@@ -1,0 +1,60 @@
+title: The First Noel
+artist: Traditional English
+key: D
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+    D       A      G         D
+The first Noel the angel did say
+       G            D            G              D
+Was to certain poor shepherds in fields as they lay;
+   D            A        G             D
+In fields where they lay keeping their sheep,
+     G             D          A7     D
+On a cold winter's night that was so deep.
+
+[Chorus]
+  D     Bm    G     D
+Noel, Noel, Noel, Noel,
+G           D       A7  D
+Born is the King of Israel.
+
+[Verse 2]
+     D      A      G     D
+They looked up and saw a star
+        G      D       G         D
+Shining in the east, beyond them far;
+    D      A        G          D
+And to the earth it gave great light,
+    G        D           A7      D
+And so it continued both day and night.
+
+[Chorus]
+
+[Verse 3]
+    D      A        G         D
+And by the light of that same star
+      G        D         G       D
+Three wise men came from country far;
+   D          A        G       D
+To seek for a king was their intent,
+       G          D        A7      D
+And to follow the star wherever it went.
+
+[Chorus]
+
+[Verse 4]
+     D         A       G        D
+This star drew nigh to the northwest,
+     G     D      G        D
+O'er Bethlehem it took its rest;
+    D        A        G        D
+And there it did both stop and stay,
+      G        D           A7    D
+Right over the place where Jesus lay.
+
+[Chorus]

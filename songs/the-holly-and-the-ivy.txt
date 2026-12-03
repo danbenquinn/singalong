@@ -1,0 +1,52 @@
+title: The Holly and the Ivy
+artist: Traditional English; collected by Cecil Sharp (1909)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+    G                       C                  G
+The holly and the ivy, when they are both full grown,
+   G                  C          Em        G     D         G
+Of all the trees that are in the wood, the holly bears the crown.
+
+[Chorus]
+      G                         C              G
+O the rising of the sun and the running of the deer,
+    G              C     Em     G             D      G
+The playing of the merry organ, sweet singing in the choir.
+
+[Verse 2]
+    G                        C             G
+The holly bears a blossom as white as lily flower,
+    G               C     Em        G      D       G
+And Mary bore sweet Jesus Christ to be our sweet Savior.
+
+[Chorus]
+
+[Verse 3]
+    G                      C          G
+The holly bears a berry as red as any blood,
+    G               C     Em        G       D       G
+And Mary bore sweet Jesus Christ to do poor sinners good.
+
+[Chorus]
+
+[Verse 4]
+    G                        C            G
+The holly bears a prickle as sharp as any thorn,
+    G               C     Em        G         D          G
+And Mary bore sweet Jesus Christ on Christmas Day in the morn.
+
+[Chorus]
+
+[Verse 5]
+    G                     C             G
+The holly bears a bark as bitter as any gall,
+    G               C     Em         G    D       G
+And Mary bore sweet Jesus Christ for to redeem us all.
+
+[Chorus]

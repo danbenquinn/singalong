@@ -1,0 +1,58 @@
+title: Good King Wenceslas
+artist: John Mason Neale (lyrics, 1853); tune "Tempus adest floridum" (1582)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+G                              C               G
+Good King Wenceslas looked out on the feast of Stephen,
+G                              C        D         G
+When the snow lay round about, deep and crisp and even.
+G                                   C                    G
+Brightly shone the moon that night, though the frost was cruel,
+G               D       Em     C         D      G  C G
+When a poor man came in sight, gath'ring winter fu-u-el.
+
+[Verse 2]
+ G                              C                   G
+"Hither, page, and stand by me, if thou know'st it, telling,
+G                          C         D        G
+Yonder peasant, who is he? Where and what his dwelling?"
+ G                                   C              G
+"Sire, he lives a good league hence, underneath the mountain,
+G                 D      Em     C        D      G    C  G
+Right against the forest fence, by Saint Agnes' foun-ta-ain."
+
+[Verse 3]
+ G                                 C                  G
+"Bring me flesh and bring me wine, bring me pine logs hither;
+G                            C       D         G
+Thou and I will see him dine when we bear them thither."
+G                                  C                 G
+Page and monarch, forth they went, forth they went together,
+G                       D      Em   C       D      G   C  G
+Through the rude wind's wild lament and the bitter wea-ea-ther.
+
+[Verse 4]
+ G                              C                  G
+"Sire, the night is darker now, and the wind blows stronger;
+G                               C     D     G
+Fails my heart, I know not how; I can go no longer."
+ G                                C                  G
+"Mark my footsteps, my good page, tread thou in them boldly;
+G                   D        Em   C          D          G  C   G
+Thou shalt find the winter's rage freeze thy blood less co-old-ly."
+
+[Verse 5]
+G                              C                  G
+In his master's steps he trod, where the snow lay dinted;
+G                        C         D         G
+Heat was in the very sod which the saint had printed.
+G                                  C                 G
+Therefore, Christian men, be sure, wealth or rank possessing,
+G               D         Em   C         D           G   C   G
+Ye who now will bless the poor shall yourselves find ble-ess-ing.

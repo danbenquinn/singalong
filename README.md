@@ -89,7 +89,8 @@ Rules of thumb:
   pedal pairs with the phone as a keyboard (Settings › Bluetooth); set it to a mode that sends Page
   Up/Down or arrow keys and it needs nothing from the site. The speed value flashes amber on each press.
 - **Key** dropdown: the key the song *sounds* in, with the melody range you'd sing in it — the same for
-  everyone, whatever they're playing. Picking another key transposes the chords.
+  everyone, whatever they're playing — e.g. `Bb (A–Bb, 9th)`: lowest and highest note names and the span,
+  without octave numbers since people sing it an octave apart. Picking another key transposes the chords.
 - **Capo** dropdown: No capo, or 1–8. The chords drop by that many semitones, so you read the shapes to play
   with the capo on (choose No capo on piano). `*` marks the capo needing the fewest chords outside the basic
   open ones (C G D F A E, Am Dm Em Fm; ties go to the lower capo). Key and capo are remembered per song.
@@ -100,7 +101,7 @@ Rules of thumb:
 Drop a new `.txt` into `songs/` (or edit one), then in Terminal:
 
 ```
-cd ~/Library/CloudStorage/OneDrive-UniversityofVirginia/DQ/Life/Art/active/-singalong && bash publish.sh
+cd ~/Library/CloudStorage/OneDrive-UniversityofVirginia/DQ-Life/Art/active/-singalong && bash publish.sh
 ```
 
 To pace a song from a recording, see `lyric-alignment-builder/README.md`: record it, `bash align.sh <song>`,
@@ -122,7 +123,7 @@ login in front of the whole site); say the word if that ever matters.
 
 GitHub Pages serves the `main` branch of github.com/danbenquinn/singalong at
 https://danbenquinn.github.io/singalong/. The push uses the same token as the classes site
-(`Work/Teaching/github-credential.txt`, wired in with `git config credential.helper`; the token must
+(`DQ-Work/Teaching/github-credential.txt`, wired in with `git config credential.helper`; the token must
 list this repo under its repository access). Cache-busting `?v=` stamps are added by `publish.sh` so
 phones never pair a new page with an old script.
 

@@ -1,0 +1,52 @@
+title: Angels We Have Heard on High
+artist: Traditional French; trans. James Chadwick (1862)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+G              D        G
+Angels we have heard on high,
+G               D        G
+Sweetly singing o'er the plains,
+G                 D    G
+And the mountains in reply
+G             D      G
+Echoing their joyous strains.
+
+[Chorus]
+G         Em      Am      D
+Glo-o-o-o-o-o-o-o-o-o-o-o-o-ri-a,
+G    D      G C D
+in excelsis De--o.
+G         Em      Am      D
+Glo-o-o-o-o-o-o-o-o-o-o-o-o-ri-a,
+G    D      G  D G
+in excelsis De-e-o.
+
+[Verse 2]
+G                   D   G
+Shepherds, why this jubilee?
+G               D          G
+Why your joyous strains prolong?
+G                 D       G
+What the gladsome tidings be
+G                  D        G
+Which inspire your heavenly song?
+
+[Chorus]
+
+[Verse 3]
+G             D       G
+Come to Bethlehem and see
+G                   D      G
+Him whose birth the angels sing;
+G              D      G
+Come, adore on bended knee
+G                    D       G
+Christ the Lord, the newborn King.
+
+[Chorus]

@@ -147,10 +147,19 @@ function semitonesBetween(fromKey, toKey) {
   return d;
 }
 
+// Melody range without octave numbers, since people sing the same tune an octave apart: the lowest and
+// highest note names plus the span, e.g. "A–Bb, 9th". The span comes from the semitone distance (13 = an
+// octave and a half step = a 9th), so it's the same in every key. The song file keeps exact pitches (A3, Bb4).
+const SPAN_NUMBER = [1, 2, 2, 3, 3, 4, 5, 5, 6, 6, 7, 7];   // semitones within an octave → interval number (tritone → 5th)
 function rangeText(meta, semis, useFlats) {
   const lo = pitchToNumber(meta.low), hi = pitchToNumber(meta.high);
   if (lo === null || hi === null) return '';
-  return numberToPitch(lo + semis, useFlats) + '–' + numberToPitch(hi + semis, useFlats);
+  const a = numberToPitch(lo + semis, useFlats), b = numberToPitch(hi + semis, useFlats);
+  const d = Math.max(0, hi - lo);
+  const n = SPAN_NUMBER[d % 12] + 7 * Math.floor(d / 12);
+  const ordinal = n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th'));
+  const span = d === 0 ? 'one note' : d % 12 === 0 ? (d === 12 ? 'octave' : d / 12 + ' octaves') : ordinal;
+  return a.replace(/-?\d+$/, '') + '–' + b.replace(/-?\d+$/, '') + ', ' + span;
 }
 
 /* =====================================================================

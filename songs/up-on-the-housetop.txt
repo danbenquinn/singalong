@@ -1,0 +1,36 @@
+title: Up on the Housetop
+artist: Benjamin Hanby (1864)
+key: D
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+D                                  G         D        A7
+Up on the housetop reindeer pause, out jumps good old Santa Claus;
+D                                           G           D            A7        D
+Down through the chimney with lots of toys, all for the little ones, Christmas joys.
+
+[Chorus]
+G           D                A7          D
+Ho, ho, ho! Who wouldn't go? Ho, ho, ho! Who wouldn't go?
+D                   G                    D                             A7         D
+Up on the housetop, click, click, click, down through the chimney with good Saint Nick.
+
+[Verse 2]
+D                                        G        D      A7
+First comes the stocking of little Nell; oh, dear Santa, fill it well;
+D                                       G             D        A7       D
+Give her a dolly that laughs and cries, one that will open and shut her eyes.
+
+[Chorus]
+
+[Verse 3]
+D                                       G        D          A7
+Next comes the stocking of little Will; oh, just see what a glorious fill!
+D                                   G      D          A7        D
+Here is a hammer and lots of tacks, also a ball and a whip that cracks.
+
+[Chorus]

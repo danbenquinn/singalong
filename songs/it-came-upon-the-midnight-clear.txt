@@ -1,0 +1,38 @@
+title: It Came Upon the Midnight Clear
+artist: Edmund Sears (lyrics, 1849) & Richard Willis (music, 1850)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+   G      C      G                    C        A7      D
+It came upon the midnight clear, that glorious song of old,
+     G      C       G                 C           D7       G
+From angels bending near the earth to touch their harps of gold:
+       B7                Em                D            A7       D
+"Peace on the earth, goodwill to men, from heaven's all-gracious King."
+    G        C      G                C        D7     G
+The world in solemn stillness lay to hear the angels sing.
+
+[Verse 2]
+      G           C      G                    C        A7      D
+Still through the cloven skies they come with peaceful wings unfurled,
+    G           C        G                 C       D7    G
+And still their heavenly music floats o'er all the weary world;
+ B7               Em                D       A7       D
+Above its sad and lowly plains they bend on hovering wing,
+    G    C        G                C       D7     G
+And ever o'er its Babel sounds the blessed angels sing.
+
+[Verse 3]
+    G       C        G                C       A7        D
+For lo! the days are hastening on, by prophet bards foretold,
+     G        C    G                    C         D7     G
+When with the ever-circling years comes round the age of gold;
+     B7               Em                D       A7        D
+When peace shall over all the earth its ancient splendors fling,
+        G           C             G                  C D7   G
+And the whole world give back the song which now the angels sing.

@@ -1,0 +1,76 @@
+title: We Three Kings
+artist: John Henry Hopkins Jr. (1857)
+key: Em
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+Em                B7     Em
+We three kings of Orient are,
+Em               B7        Em
+Bearing gifts we traverse afar,
+Em        D         G
+Field and fountain, moor and mountain,
+Am        B7     Em
+Following yonder star.
+
+[Chorus]
+D7 G                  C       G
+O-oh, star of wonder, star of night,
+G               C      G
+Star with royal beauty bright,
+Em       D        C        D
+Westward leading, still proceeding,
+G               C       G
+Guide us to thy perfect light.
+
+[Verse 2]
+Em             B7          Em
+Born a King on Bethlehem's plain,
+Em              B7         Em
+Gold I bring to crown him again,
+Em      D     G
+King forever, ceasing never,
+Am      B7     Em
+Over us all to reign.
+
+[Chorus]
+
+[Verse 3]
+Em              B7         Em
+Frankincense to offer have I;
+Em             B7    Em
+Incense owns a Deity nigh;
+Em         D         G
+Prayer and praising, all men raising,
+Am           B7       Em
+Worship him, God most high.
+
+[Chorus]
+
+[Verse 4]
+Em                 B7        Em
+Myrrh is mine; its bitter perfume
+Em                 B7        Em
+Breathes a life of gathering gloom;
+Em         D        G
+Sorrowing, sighing, bleeding, dying,
+Am            B7         Em
+Sealed in the stone-cold tomb.
+
+[Chorus]
+
+[Verse 5]
+Em             B7        Em
+Glorious now behold him arise,
+Em               B7   Em
+King and God and sacrifice;
+Em  D     G
+Alleluia, alleluia,
+Am           B7        Em
+Earth to the heavens replies.
+
+[Chorus]

@@ -1,0 +1,44 @@
+title: Auld Lang Syne
+artist: Robert Burns (lyrics, 1788); traditional Scottish tune
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+       G                 D7             G                C
+Should auld acquaintance be forgot, and never brought to mind?
+       G                 D7             Em      C    D7   G
+Should auld acquaintance be forgot, and days of auld lang syne?
+
+[Chorus]
+    G         D7                 G         C
+For auld lang syne, my dear, for auld lang syne,
+      G             D7                C    D7   G
+We'll take a cup of kindness yet, for auld lang syne.
+
+[Verse 2]
+    G               D7                   G              C
+And surely ye'll be your pint-stowp, and surely I'll be mine!
+    G                  D7                C    D7   G
+And we'll tak a cup o' kindness yet, for auld lang syne.
+
+[Chorus]
+
+[Verse 3]
+   G            D7                  G                C
+We twa hae run about the braes, and pou'd the gowans fine;
+          G               D7              Em   C    D7    G
+But we've wander'd mony a weary fit, sin' auld lang syne.
+
+[Chorus]
+
+[Verse 4]
+    G                  D7                G               C
+And there's a hand, my trusty fiere, and gie's a hand o' thine!
+          G                D7                 C    D7   G
+And we'll tak a right gude-willie waught, for auld lang syne.
+
+[Chorus]

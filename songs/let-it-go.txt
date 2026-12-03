@@ -1,6 +1,6 @@
 title: Let It Go
 artist: Kristen Anderson-Lopez & Robert Lopez, 2013
-key: Ab
+key: G
 low: 
 high: 
 tags: pop, disney
@@ -101,96 +101,3 @@ Here I stand in the light of day
 Let the storm rage on
     C
 The cold never bothered me anyway
-Mulan: Make a Man Out of You
-Matthew Wilder (music) & David Zippel (1998)
-
-Gm          F/A       Bb     F/A  Bb   Cm        F
-  Let's get down to business      to defeat the Huns [Hoo-ah!]
-Gm          F/A       Bb     F/A  Bb     Cm         F/A
-   Did they send me daughters     When I asked for sons?
-           Eb/G            F/A
-You're the saddest bunch I ever met
-           Bb                 Eb
-but you can bet before we’re through
-   Eb          F          Gm    F  Gm
-Mister, I'll make a man out of you
-
-Gm         F/A    Bb     F/A Bb     Cm        F
-  Tranquil as a forest       but on fire within
-
-Gm          F/A       Bb     F/A  Bb      Cm        F/A
-   Once you find your center      you are sure to win
-         Eb/G             F/A
-You're a spineless pale pathetic lot
-        Bb          Eb
-and you haven’t got a clue
-    Eb          F          Gm    F  Gm
-Somehow, I'll make a man out of you
-
-Eb                  F
-    I'm never gonna catch my breath [Chien Po]
-D/F#                       Gm
-Say good-bye to those who knew me [Yao]
-F/A                  Bb                 Eb
-Boy, was I a fool in school for cutting gym [Ling]
-  Eb                   F
-    This guy's got 'em scared to death [Mushu]
-D/F#                      Gm
-Hope he doesn't see right through me [Mulan]
-F/A                     Bb            Eb
-Now I really wish that I knew how to swim [Chien Po]
-
-Gm  F  Eb/G
-Be  a  man [Choir]
-Eb/G           F/A           Bb
-    We must be swift as the coursing river
-Gm  F  Eb/G
-Be  a  man [Choir, overlaid]
-Eb/G             F/A            Bb
-    With all the force of a great typhoon
-Gm  F  Eb/G
-Be  a  man [Choir, overlaid]
-Eb/G             F/A            Bb
-    With all the strength of a raging fire
-   Eb             F                Gm+2
-Mysterious as the dark side of the moon
-
-Abm        Gb/Bb    B       Gb/Bb  B       Dbm      Gb
-   Time is racing toward us        til the Huns arrive
-Abm        Gb/Bb   B       Gb/Bb  B       Dbm       Gb
-   Heed my every warning          and you might survive
-         E/G#           Gb/Bb
-You're unsuited for the rage of war
-        B                     E
-so pack up, go home, you’re through
-      E         Gb         Abm    Gb  Abm
-How could I   make a man
-
-Abm  Gb  E/G#
-Be   a   man [Choir]
-E/G#           Gb/Bb           B
-    We must be swift as the coursing river
-Abm  Gb  E/G#
-Be   a   man [Choir, overlaid]
-E/G#             Gb/Bb             B
-    With all the force of a great typhoon
-Abm  Gb  E/G#
-Be   a   man [Choir, overlaid]
-E/G#             Gb/B            B
-    With all the strength of a raging fire
-   E             Gb                Abm+2
-Mysterious as the dark side of the moon
-
-A Capella:
-(Be a man)
-We must be swift as
-the coursing river
-(Be a man)
-With all the force
-of a great typhoon
-(Be a man)
-With all the strength
-of a raging fire
-
-   E             Gb                Abm+2
-Mysterious as the dark side of the moon

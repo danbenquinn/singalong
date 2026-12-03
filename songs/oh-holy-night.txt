@@ -1,6 +1,6 @@
 title: Oh Holy Night
 artist: Adolphe Adam
-key: C
+key: F
 low: 
 high: 
 tags: xmas
@@ -57,49 +57,3 @@ Sweet hymns of joy in grateful chorus raise we,
 Let all within us praise His holy Name!
 
 [Chorus]
-Rudolph the Red-Nosed Reindeer
-Johnny Marks (1939)
-
-F          Em7        Dm7         C
-You know Dasher and Dancer and Prancer and Vixen
-F         Em7       Dm7        C
-Comet and Cupid and Donner and Blitzen
-Am           D
-But do you recall
-         D7                 G7
-The most famous reindeer of all
-
-C
-Rudolph the red-nosed reindeer (reindeer)
-                 G
-Had a very shiny nose (like a light-bulb)
-G7
-And if you ever saw it (saw it)
-                      C
-You would even say it glows (like a flash light)
-C
-All of the other reindeer (reindeer)
-                           G
-Used to laugh and call him names (like Pinnochio)
-G7
-They never let poor Rudolph (Rudolph)
-                     C
-Play in any reindeer games (like Monopoly)
-
-F              C
-Then one foggy Christmas Eve
-F             C
-Santa came to say (ho ho ho)
-G
-Rudolph with your nose so bright
-D7                 G7
-Won't you guide my sleigh tonight.
-
-C
-Then how the reindeer loved him (loved him)
-                         G
-As they shouted out with glee (yippee)
-G7
-Rudolph the red-nosed reindeer (reindeer)
-                  C
-You'll go down in history! (like George Washington)

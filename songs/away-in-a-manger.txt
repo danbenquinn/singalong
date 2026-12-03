@@ -1,0 +1,38 @@
+title: Away in a Manger
+artist: Unknown (lyrics, 1880s) & James R. Murray (music, 1887)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+ G                   C          G
+Away in a manger, no crib for a bed,
+    D7                     G
+The little Lord Jesus laid down his sweet head.
+    G                       C             G
+The stars in the sky looked down where he lay,
+    D7          G       C     D7     G
+The little Lord Jesus, asleep on the hay.
+
+[Verse 2]
+    G                      C     G
+The cattle are lowing, the baby awakes,
+    D7                    G
+But little Lord Jesus, no crying he makes.
+  G                           C             G
+I love thee, Lord Jesus; look down from the sky,
+    D7         G           C   D7     G
+And stay by my cradle till morning is nigh.
+
+[Verse 3]
+   G                      C           G
+Be near me, Lord Jesus; I ask thee to stay
+      D7                 G
+Close by me forever, and love me, I pray.
+      G                        C          G
+Bless all the dear children in thy tender care,
+    D7         G          C    D7        G
+And fit us for heaven, to live with thee there.

@@ -1,0 +1,58 @@
+title: I Heard the Bells on Christmas Day
+artist: Henry Wadsworth Longfellow (lyrics, 1863) & John Baptiste Calkin (music, 1872)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+  G                  D7        G
+I heard the bells on Christmas Day
+      Em    A7     D
+Their old familiar carols play,
+    G        C         Am      D7
+And wild and sweet the words repeat
+   G        C          D7      G
+Of peace on earth, goodwill to men.
+
+[Verse 2]
+  G                   D7      G
+I thought how, as the day had come,
+    Em       A7     D
+The belfries of all Christendom
+    G       C         Am     D7
+Had rolled along th'unbroken song
+   G        C          D7      G
+Of peace on earth, goodwill to men.
+
+[Verse 3]
+    G            D7       G
+And in despair I bowed my head:
+       Em    A7       D
+"There is no peace on earth," I said,
+     G       C           Am        D7
+"For hate is strong, and mocks the song
+   G        C          D7      G
+Of peace on earth, goodwill to men."
+
+[Verse 4]
+     G                     D7       G
+Then pealed the bells more loud and deep:
+     Em     A7        D
+"God is not dead, nor doth he sleep;
+    G           C         Am       D7
+The wrong shall fail, the right prevail,
+     G        C          D7      G
+With peace on earth, goodwill to men."
+
+[Verse 5]
+      G                D7     G
+Till, ringing, singing on its way,
+    Em      A7          D
+The world revolved from night to day,
+  G        C        Am       D7
+A voice, a chime, a chant sublime,
+   G        C          D7      G
+Of peace on earth, goodwill to men.

@@ -1,0 +1,38 @@
+title: Deck the Halls
+artist: Traditional Welsh; English lyrics Thomas Oliphant (1862)
+key: D
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+D                                    A7          D      A7    D
+Deck the halls with boughs of holly, fa la la la la, la la la la.
+D                            A7          D      A7    D
+'Tis the season to be jolly, fa la la la la, la la la la.
+A7             D            Bm           E7           A
+Don we now our gay apparel, fa la la, la la la, la la la.
+D                                 G           D      A7    D
+Troll the ancient Yuletide carol, fa la la la la, la la la la.
+
+[Verse 2]
+D                               A7          D      A7    D
+See the blazing Yule before us, fa la la la la, la la la la.
+D                                    A7          D      A7    D
+Strike the harp and join the chorus, fa la la la la, la la la la.
+A7           D              Bm           E7           A
+Follow me in merry measure, fa la la, la la la, la la la.
+D                                  G           D      A7    D
+While I tell of Yuletide treasure, fa la la la la, la la la la.
+
+[Verse 3]
+D                              A7          D      A7    D
+Fast away the old year passes, fa la la la la, la la la la.
+D                                 A7          D      A7    D
+Hail the new, ye lads and lasses, fa la la la la, la la la la.
+A7             D             Bm           E7           A
+Sing we joyous all together, fa la la, la la la, la la la.
+D                                 G           D      A7    D
+Heedless of the wind and weather, fa la la la la, la la la la.

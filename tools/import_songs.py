@@ -2,7 +2,7 @@
 """import_songs.py — one-off import of Daniel's existing songs into songs/*.txt.
 
   python3 tools/import_songs.py docx  "<path to Sing-Along Song Chords.docx>"
-  python3 tools/import_songs.py originals "<path to Life/Art/archive/songs>"
+  python3 tools/import_songs.py originals "<path to DQ-Life/Art/archive/songs>"
 
 Both write one file per song into songs/ (next to this tools/ folder), skipping any
 file that already exists so hand edits are never overwritten. Delete a file and

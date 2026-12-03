@@ -1,0 +1,38 @@
+title: Go Tell It on the Mountain
+artist: African-American spiritual; John Wesley Work Jr. (1907)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Chorus]
+G                  C   G     D7                 G
+Go, tell it on the mountain, over the hills and everywhere;
+G                  Em            G     D7        G
+Go, tell it on the mountain that Jesus Christ is born.
+
+[Verse 1]
+      G                                  D7               G
+While shepherds kept their watching o'er silent flocks by night,
+  G                                  A7           D7
+Behold, throughout the heavens there shone a holy light.
+
+[Chorus]
+
+[Verse 2]
+    G                                  D7            G
+The shepherds feared and trembled when lo! above the earth
+     G                         A7                  D7
+Rang out the angel chorus that hailed our Savior's birth.
+
+[Chorus]
+
+[Verse 3]
+     G                     D7                G
+Down in a lowly manger the humble Christ was born,
+    G                          A7                D7
+And God sent us salvation that blessed Christmas morn.
+
+[Chorus]

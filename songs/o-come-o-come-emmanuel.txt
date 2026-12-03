@@ -1,0 +1,60 @@
+title: O Come, O Come, Emmanuel
+artist: Latin (12th century); trans. John Mason Neale (1851)
+key: Em
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+  Em              Am D G
+O come, O come, Emmanuel,
+    Em     Am      Em D Em
+And ransom captive Israel,
+     Am               Em    D
+That mourns in lonely exile here
+  Em             Am    Em
+Until the Son of God appear.
+
+[Chorus]
+  D        G        Em Bm Em
+Rejoice! Rejoice! Emmanuel
+      G       D       Em D Em
+Shall come to thee, O Israel.
+
+[Verse 2]
+  Em                    Am   D   G
+O come, thou Dayspring, come and cheer
+    Em      Am       Em D   Em
+Our spirits by thine advent here;
+   Am               Em        D
+Disperse the gloomy clouds of night,
+    Em                   Am     Em
+And death's dark shadows put to flight.
+
+[Chorus]
+
+[Verse 3]
+  Em                Am   D  G
+O come, thou Wisdom from on high,
+    Em    Am          Em  D   Em
+And order all things, far and nigh;
+   Am             Em        D
+To us the path of knowledge show,
+    Em              Am      Em
+And cause us in her ways to go.
+
+[Chorus]
+
+[Verse 4]
+  Em              Am D     G
+O come, Desire of nations, bind
+    Em      Am     Em    D   Em
+All peoples in one heart and mind;
+    Am               Em       D
+Bid envy, strife and quarrels cease;
+     Em                   Am       Em
+Fill the whole world with heaven's peace.
+
+[Chorus]

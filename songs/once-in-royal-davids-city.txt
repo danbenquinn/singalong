@@ -1,0 +1,32 @@
+title: Once in Royal David's City
+artist: Cecil Frances Alexander (lyrics, 1848) & Henry Gauntlett (music, 1849)
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+G             D7      G    C       G     D7     G
+Once in royal David's city stood a lowly cattle shed,
+G              D7       G    C    G      D7      G
+Where a mother laid her baby in a manger for his bed:
+C             G            C     G           D7     G
+Mary was that mother mild, Jesus Christ, her little child.
+
+[Verse 2]
+G               D7         G       C      G       D7      G
+He came down to earth from heaven, who is God and Lord of all,
+G               D7    G       C       G      D7    G
+And his shelter was a stable, and his cradle was a stall:
+C                  G                C        G         D7     G
+With the poor, and mean, and lowly, lived on earth our Savior holy.
+
+[Verse 3]
+G               D7         G        C           G     D7      G
+And our eyes at last shall see him, through his own redeeming love;
+G                 D7       G      C      G       D7      G
+For that child so dear and gentle is our Lord in heaven above,
+C                G           C      G           D7    G
+And he leads his children on to the place where he is gone.

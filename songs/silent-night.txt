@@ -1,0 +1,50 @@
+title: Silent Night
+artist: Joseph Mohr (lyrics, 1818) & Franz Gruber (music)
+key: A
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+A
+Silent night, holy night,
+E7           A
+All is calm, all is bright
+D                A
+Round yon virgin mother and child,
+D              A
+Holy infant so tender and mild,
+E7                A
+Sleep in heavenly peace,
+A        E7       A
+Sleep in heavenly peace.
+
+[Verse 2]
+A
+Silent night, holy night,
+E7              A
+Shepherds quake at the sight;
+D                   A
+Glories stream from heaven afar,
+D                   A
+Heavenly hosts sing Alleluia,
+E7                   A
+Christ the Savior is born,
+A          E7        A
+Christ the Savior is born.
+
+[Verse 3]
+A
+Silent night, holy night,
+E7          A
+Son of God, love's pure light
+D                  A
+Radiant beams from thy holy face,
+D                  A
+With the dawn of redeeming grace,
+E7                  A
+Jesus, Lord, at thy birth,
+A      E7           A
+Jesus, Lord, at thy birth.

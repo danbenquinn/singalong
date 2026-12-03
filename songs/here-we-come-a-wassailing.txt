@@ -1,0 +1,46 @@
+title: Here We Come A-Wassailing
+artist: Traditional English
+key: G
+low: 
+high: 
+tags: xmas
+speed: 6
+# fill in low/high
+---
+[Verse 1]
+     G                     C                  G
+Here we come a-wassailing among the leaves so green,
+     G                      Am         D7
+Here we come a-wand'ring so fair to be seen.
+
+[Chorus]
+G                                         C       G
+Love and joy come to you, and to you your wassail too,
+        G             C          G     Em
+And God bless you and send you a happy New Year,
+        C          G     D7  G
+And God send you a happy New Year.
+
+[Verse 2]
+   G                          C                G
+We are not daily beggars that beg from door to door,
+    G                               Am              D7
+But we are neighbors' children whom you have seen before.
+
+[Chorus]
+
+[Verse 3]
+     G                                      C              G
+Good master and good mistress, while you're sitting by the fire,
+     G                                 Am               D7
+Pray think of us poor children who are wandering in the mire.
+
+[Chorus]
+
+[Verse 4]
+    G                                   C                 G
+God bless the master of this house, likewise the mistress too,
+    G                            Am              D7
+And all the little children that round the table go.
+
+[Chorus]
