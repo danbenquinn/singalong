@@ -1,0 +1,1536 @@
+{
+"version": 1,
+"song": "we-wish-you-a-merry-christmas.txt",
+"title": "We Wish You a Merry Christmas",
+"recording": "we-wish-you-a-merry-christmas.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T15:00:40",
+"duration": 43.9,
+"lyrics": "8a8cfd121647",
+"edited": [],
+"slots": [
+{
+"t": 1.42,
+"e": 1.54,
+"w": "We",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 1.8,
+"e": 2.06,
+"w": "wish",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 2.16,
+"e": 2.26,
+"w": "you",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 2.36,
+"e": 2.38,
+"w": "a",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 2.46,
+"e": 2.72,
+"w": "merry",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.46
+},
+{
+"t": 2.84,
+"e": 3.46,
+"w": "Christmas,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.31
+},
+{
+"t": 3.62,
+"e": 3.72,
+"w": "we",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 3.96,
+"e": 4.22,
+"w": "wish",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 4.3,
+"e": 4.42,
+"w": "you",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 4.5,
+"e": 4.52,
+"w": "a",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.3
+},
+{
+"t": 4.57,
+"e": 4.91,
+"w": "merry",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.15,
+"est": true
+},
+{
+"t": 4.91,
+"e": 5.52,
+"w": "Christmas,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.06,
+"est": true
+},
+{
+"t": 5.74,
+"e": 5.84,
+"w": "We",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.22
+},
+{
+"t": 6.08,
+"e": 6.34,
+"w": "wish",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 6.44,
+"e": 6.54,
+"w": "you",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 6.62,
+"e": 6.64,
+"w": "a",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.32
+},
+{
+"t": 6.72,
+"e": 6.98,
+"w": "merry",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.21
+},
+{
+"t": 7.13,
+"e": 7.86,
+"w": "Christmas",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 7.86,
+"e": 8.1,
+"w": "and",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.19,
+"est": true
+},
+{
+"t": 8.1,
+"e": 8.12,
+"w": "a",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.21
+},
+{
+"t": 8.22,
+"e": 8.7,
+"w": "happy",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.22
+},
+{
+"t": 8.96,
+"e": 9.18,
+"w": "New",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 9.4,
+"e": 9.8,
+"w": "Year.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 10.26,
+"e": 10.42,
+"w": "Good",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 10.62,
+"e": 11.34,
+"w": "tidings",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 11.4,
+"e": 11.5,
+"w": "we",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 11.76,
+"e": 12.04,
+"w": "bring",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.52,
+"e": 12.64,
+"w": "to",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 12.9,
+"e": 13.06,
+"w": "you",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 13.38,
+"e": 13.62,
+"w": "and",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 13.72,
+"e": 13.92,
+"w": "your",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 14.06,
+"e": 14.34,
+"w": "kin;",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 14.86,
+"e": 14.96,
+"w": "We",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 15.22,
+"e": 15.52,
+"w": "wish",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 15.58,
+"e": 15.68,
+"w": "you",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 15.76,
+"e": 15.78,
+"w": "a",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 15.88,
+"e": 16.14,
+"w": "merry",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 16.24,
+"e": 16.84,
+"w": "Christmas",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 17.04,
+"e": 17.16,
+"w": "and",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 17.24,
+"e": 17.26,
+"w": "a",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 17.36,
+"e": 17.84,
+"w": "happy",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 18.1,
+"e": 18.34,
+"w": "New",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 18.58,
+"e": 19.06,
+"w": "Year.",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 20.3,
+"e": 20.42,
+"w": "Oh,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.26
+},
+{
+"t": 20.6,
+"e": 20.98,
+"w": "bring",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.25
+},
+{
+"t": 21.0,
+"e": 21.16,
+"w": "us",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.07,
+"est": true
+},
+{
+"t": 21.16,
+"e": 21.3,
+"w": "some",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.39
+},
+{
+"t": 21.41,
+"e": 21.72,
+"w": "figgy",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.18,
+"est": true
+},
+{
+"t": 21.72,
+"e": 22.26,
+"w": "pudding,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.32
+},
+{
+"t": 22.56,
+"e": 22.66,
+"w": "oh,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.32
+},
+{
+"t": 22.84,
+"e": 23.22,
+"w": "bring",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 23.25,
+"e": 23.42,
+"w": "us",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.18,
+"est": true
+},
+{
+"t": 23.42,
+"e": 23.56,
+"w": "some",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 23.58,
+"e": 23.86,
+"w": "figgy",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 23.98,
+"e": 24.5,
+"w": "pudding,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.42
+},
+{
+"t": 24.8,
+"e": 24.88,
+"w": "Oh,",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.34
+},
+{
+"t": 25.08,
+"e": 25.44,
+"w": "bring",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 25.48,
+"e": 25.64,
+"w": "us",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.17,
+"est": true
+},
+{
+"t": 25.64,
+"e": 25.78,
+"w": "some",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 25.8,
+"e": 26.04,
+"w": "figgy",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 26.16,
+"e": 26.7,
+"w": "pudding,",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 26.98,
+"e": 27.12,
+"w": "and",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.66
+},
+{
+"t": 27.28,
+"e": 27.66,
+"w": "bring",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 27.74,
+"e": 27.84,
+"w": "it",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 28.06,
+"e": 28.3,
+"w": "right",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 28.44,
+"e": 28.78,
+"w": "here.",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 29.28,
+"e": 29.44,
+"w": "Good",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 29.62,
+"e": 30.32,
+"w": "tidings",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 30.38,
+"e": 30.48,
+"w": "we",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 30.74,
+"e": 31.04,
+"w": "bring",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.96
+},
+{
+"t": 31.52,
+"e": 31.62,
+"w": "to",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 31.9,
+"e": 32.04,
+"w": "you",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.97
+},
+{
+"t": 32.34,
+"e": 32.6,
+"w": "and",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.89
+},
+{
+"t": 32.68,
+"e": 32.86,
+"w": "your",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.78
+},
+{
+"t": 33.02,
+"e": 33.3,
+"w": "kin;",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 33.82,
+"e": 33.92,
+"w": "We",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 34.18,
+"e": 34.48,
+"w": "wish",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 34.56,
+"e": 34.68,
+"w": "you",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.95
+},
+{
+"t": 34.74,
+"e": 34.76,
+"w": "a",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.97
+},
+{
+"t": 34.86,
+"e": 35.1,
+"w": "merry",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.65
+},
+{
+"t": 35.22,
+"e": 35.8,
+"w": "Christmas",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.67
+},
+{
+"t": 36.02,
+"e": 36.18,
+"w": "and",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.91
+},
+{
+"t": 36.24,
+"e": 36.26,
+"w": "a",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 36.38,
+"e": 36.86,
+"w": "happy",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.97
+},
+{
+"t": 37.16,
+"e": 37.38,
+"w": "New",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.92
+},
+{
+"t": 37.6,
+"e": 37.98,
+"w": "Year.",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 39.44,
+"e": 39.52,
+"w": "We",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 39.78,
+"e": 40.02,
+"w": "won't",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.36
+},
+{
+"t": 40.14,
+"e": 40.22,
+"w": "go",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 40.36,
+"e": 40.68,
+"w": "until",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 40.72,
+"e": 40.8,
+"w": "we",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 40.9,
+"e": 41.06,
+"w": "get",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 41.26,
+"e": 41.52,
+"w": "some,",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 41.66,
+"e": 41.74,
+"w": "we",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 42.04,
+"e": 42.28,
+"w": "won't",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 42.4,
+"e": 42.48,
+"w": "go",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 42.62,
+"e": 42.92,
+"w": "until",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 42.96,
+"e": 43.04,
+"w": "we",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 43.14,
+"e": 43.32,
+"w": "get",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.52,
+"e": 43.76,
+"w": "some,",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 43.94,
+"e": 44.14,
+"w": "We",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.14,
+"e": 44.54,
+"w": "won't",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.54,
+"e": 44.74,
+"w": "go",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.74,
+"e": 45.23,
+"w": "until",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.23,
+"e": 45.43,
+"w": "we",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.43,
+"e": 45.73,
+"w": "get",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.73,
+"e": 46.13,
+"w": "some,",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.13,
+"e": 46.33,
+"w": "so",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.33,
+"e": 46.83,
+"w": "bring",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.83,
+"e": 47.02,
+"w": "it",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.02,
+"e": 47.52,
+"w": "right",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.52,
+"e": 47.92,
+"w": "here.",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.42,
+"e": 48.91,
+"w": "Good",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 48.91,
+"e": 49.76,
+"w": "tidings",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 49.76,
+"e": 50.0,
+"w": "we",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 50.0,
+"e": 50.61,
+"w": "bring",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 50.61,
+"e": 50.86,
+"w": "to",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 50.86,
+"e": 51.22,
+"w": "you",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 51.22,
+"e": 51.59,
+"w": "and",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 51.59,
+"e": 52.07,
+"w": "your",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 52.07,
+"e": 52.44,
+"w": "kin;",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 52.96,
+"e": 53.17,
+"w": "We",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 53.17,
+"e": 53.58,
+"w": "wish",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 53.58,
+"e": 53.9,
+"w": "you",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 53.9,
+"e": 54.0,
+"w": "a",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 54.0,
+"e": 54.52,
+"w": "merry",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 54.52,
+"e": 55.46,
+"w": "Christmas",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 55.46,
+"e": 55.77,
+"w": "and",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 55.77,
+"e": 55.87,
+"w": "a",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 55.87,
+"e": 56.39,
+"w": "happy",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 56.39,
+"e": 56.7,
+"w": "New",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 56.7,
+"e": 57.12,
+"w": "Year.",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 58.58,
+"e": 58.75,
+"w": "We",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 58.75,
+"e": 59.09,
+"w": "wish",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 59.09,
+"e": 59.35,
+"w": "you",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 59.35,
+"e": 59.43,
+"w": "a",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 59.43,
+"e": 59.86,
+"w": "merry",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 59.86,
+"e": 60.63,
+"w": "Christmas,",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 60.63,
+"e": 60.8,
+"w": "we",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 60.8,
+"e": 61.14,
+"w": "wish",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 61.14,
+"e": 61.4,
+"w": "you",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 61.4,
+"e": 61.48,
+"w": "a",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 61.48,
+"e": 61.91,
+"w": "merry",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 61.91,
+"e": 62.68,
+"w": "Christmas,",
+"row": 12,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 62.9,
+"e": 63.1,
+"w": "We",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 63.1,
+"e": 63.51,
+"w": "wish",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 63.51,
+"e": 63.81,
+"w": "you",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 63.81,
+"e": 63.91,
+"w": "a",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 63.91,
+"e": 64.42,
+"w": "merry",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 64.42,
+"e": 65.34,
+"w": "Christmas",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 65.34,
+"e": 65.64,
+"w": "and",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 65.64,
+"e": 65.74,
+"w": "a",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 65.74,
+"e": 66.25,
+"w": "happy",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 66.25,
+"e": 66.55,
+"w": "New",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 66.55,
+"e": 66.96,
+"w": "Year.",
+"row": 13,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 9,
+"pacing": "Rest of the figgy-pudding verse pattern and the closing lines paced like their earlier counterparts"
+}

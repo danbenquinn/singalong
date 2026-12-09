@@ -1,0 +1,890 @@
+{
+"version": 1,
+"song": "coventry-carol.txt",
+"title": "Coventry Carol",
+"recording": "coventry-carol.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T14:38:19",
+"duration": 56.04,
+"lyrics": "53e2d2777e19",
+"edited": [],
+"slots": [
+{
+"t": 2.24,
+"e": 2.94,
+"w": "Lully,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 3.12,
+"e": 3.96,
+"w": "lullay,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 4.5,
+"e": 4.8,
+"w": "thou",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 5.03,
+"e": 5.82,
+"w": "little",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.16,
+"est": true
+},
+{
+"t": 5.82,
+"e": 6.1,
+"w": "tiny",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.26
+},
+{
+"t": 6.32,
+"e": 6.86,
+"w": "child,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 7.68,
+"e": 7.98,
+"w": "Bye",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 8.08,
+"e": 8.4,
+"w": "bye,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 8.54,
+"e": 9.14,
+"w": "lully,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.54
+},
+{
+"t": 9.48,
+"e": 10.8,
+"w": "lullay.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 13.32,
+"e": 13.34,
+"w": "O",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 13.72,
+"e": 14.52,
+"w": "sisters",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 14.7,
+"e": 14.96,
+"w": "too,",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 15.62,
+"e": 15.9,
+"w": "how",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 16.1,
+"e": 16.4,
+"w": "may",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 17.08,
+"e": 17.2,
+"w": "we",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 17.56,
+"e": 17.7,
+"w": "do",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 18.96,
+"e": 19.24,
+"w": "For",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.34
+},
+{
+"t": 19.44,
+"e": 19.56,
+"w": "to",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 19.86,
+"e": 20.84,
+"w": "preserve",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 20.9,
+"e": 21.68,
+"w": "this",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 21.88,
+"e": 22.36,
+"w": "day",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 23.96,
+"e": 24.22,
+"w": "This",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 24.4,
+"e": 25.06,
+"w": "poor",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 25.28,
+"e": 26.2,
+"w": "youngling",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 26.68,
+"e": 27.0,
+"w": "for",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 27.2,
+"e": 27.66,
+"w": "whom",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 28.02,
+"e": 28.14,
+"w": "we",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 28.31,
+"e": 28.6,
+"w": "do",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 28.6,
+"e": 28.98,
+"w": "sing,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 29.94,
+"e": 30.24,
+"w": "\"Bye",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 30.38,
+"e": 30.74,
+"w": "bye,",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 30.86,
+"e": 31.48,
+"w": "lully,",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 31.8,
+"e": 33.26,
+"w": "lullay\"?",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 35.44,
+"e": 36.22,
+"w": "Herod",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 36.4,
+"e": 36.54,
+"w": "the",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 36.9,
+"e": 37.26,
+"w": "king,",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.9,
+"e": 38.06,
+"w": "in",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 38.26,
+"e": 38.88,
+"w": "his",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 39.24,
+"e": 40.08,
+"w": "raging,",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 41.04,
+"e": 41.8,
+"w": "Charged",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 41.96,
+"e": 42.08,
+"w": "he",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 42.42,
+"e": 42.8,
+"w": "hath",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 42.94,
+"e": 43.4,
+"w": "this",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 43.92,
+"e": 44.24,
+"w": "day",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 46.1,
+"e": 46.42,
+"w": "His",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 46.58,
+"e": 46.82,
+"w": "men",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.1,
+"e": 47.28,
+"w": "of",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.5,
+"e": 47.88,
+"w": "might",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 48.4,
+"e": 48.52,
+"w": "in",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 48.78,
+"e": 49.2,
+"w": "his",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 49.76,
+"e": 49.98,
+"w": "own",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 50.2,
+"e": 50.56,
+"w": "sight",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 51.58,
+"e": 51.72,
+"w": "All",
+"row": 9,
+"line": 34,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 51.72,
+"e": 51.96,
+"w": "young",
+"row": 9,
+"line": 34,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 51.96,
+"e": 52.74,
+"w": "children",
+"row": 9,
+"line": 34,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 53.48,
+"e": 53.62,
+"w": "to",
+"row": 9,
+"line": 34,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 54.4,
+"e": 54.82,
+"w": "slay.",
+"row": 9,
+"line": 34,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 57.08,
+"e": 57.77,
+"w": "That",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.77,
+"e": 58.28,
+"w": "woe",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.28,
+"e": 58.63,
+"w": "is",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.63,
+"e": 58.97,
+"w": "me,",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.97,
+"e": 59.66,
+"w": "poor",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.66,
+"e": 60.52,
+"w": "child,",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.52,
+"e": 61.03,
+"w": "for",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.03,
+"e": 61.72,
+"w": "thee,",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.68,
+"e": 63.21,
+"w": "And",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.21,
+"e": 63.92,
+"w": "ever",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.92,
+"e": 64.81,
+"w": "mourn",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.81,
+"e": 65.35,
+"w": "and",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.35,
+"e": 65.88,
+"w": "may",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.74,
+"e": 68.19,
+"w": "For",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.19,
+"e": 68.63,
+"w": "thy",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.63,
+"e": 69.67,
+"w": "parting",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.67,
+"e": 70.71,
+"w": "neither",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.71,
+"e": 71.16,
+"w": "say",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.16,
+"e": 71.61,
+"w": "nor",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.61,
+"e": 72.2,
+"w": "sing,",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.22,
+"e": 73.79,
+"w": "\"Bye",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.79,
+"e": 74.36,
+"w": "bye,",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.36,
+"e": 75.32,
+"w": "lully,",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.32,
+"e": 76.46,
+"w": "lullay.\"",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.72,
+"e": 79.49,
+"w": "Lully,",
+"row": 14,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 79.49,
+"e": 80.41,
+"w": "lullay,",
+"row": 14,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 80.41,
+"e": 81.03,
+"w": "thou",
+"row": 14,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.03,
+"e": 81.95,
+"w": "little",
+"row": 14,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.95,
+"e": 82.57,
+"w": "tiny",
+"row": 14,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 82.57,
+"e": 83.34,
+"w": "child,",
+"row": 14,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 84.16,
+"e": 84.71,
+"w": "Bye",
+"row": 15,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 84.71,
+"e": 85.26,
+"w": "bye,",
+"row": 15,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 85.26,
+"e": 86.18,
+"w": "lully,",
+"row": 15,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 86.18,
+"e": 87.28,
+"w": "lullay.",
+"row": 15,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 10,
+"pacing": "Verse 3 paced like verse 2; closing refrain like the opening refrain"
+}

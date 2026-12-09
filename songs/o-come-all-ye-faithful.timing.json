@@ -4,9 +4,9 @@
 "title": "O Come, All Ye Faithful",
 "recording": "o-come-all-ye-faithful.m4a",
 "engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
-"created": "2026-12-03T18:54:37",
+"created": "2026-12-09T17:20:27",
 "duration": 122.22,
-"lyrics": "7c820fb99d76",
+"lyrics": "cf2a60a03c1a",
 "edited": [],
 "slots": [
 {
@@ -576,15 +576,6 @@
 "line": 34,
 "kind": "word",
 "conf": 0.62
-},
-{
-"t": 61.6,
-"e": 61.68,
-"w": "all",
-"row": 9,
-"line": 34,
-"kind": "word",
-"conf": 0.24
 },
 {
 "t": 61.7,
@@ -1262,5 +1253,6 @@
 "repeat": true,
 "conf": 0.88
 }
-]
+],
+"pacing": "whole song recorded"
 }

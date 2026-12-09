@@ -300,7 +300,8 @@ function renderSong(song) {
 }
 
 // Lines on screen that aren't sung: "(piano)", "(piano + fiddle)", "Interlude:"
-function isDirection(text) { const t = text.trim(); return /^\(.*\)$/.test(t) || /^[A-Za-z][\w ]*:$/.test(t); }
+// 'Interlude:' or 'Verse 1:' is a direction; a lyric that happens to end in a colon ('...harps of gold:') is not, so at most two words
+function isDirection(text) { const t = text.trim(); return /^\(.*\)$/.test(t) || /^[A-Za-z]\w*( \w+)?:$/.test(t); }
 // Chords on a line, with repeated groups counted in full: "D (Gm A) x3 D7" is 8 chords.
 function chordCount(chords) {
   let n = 0, group = 0, open = false;
@@ -779,7 +780,13 @@ function renderSongList() {
   for (const s of shown) {
     const li = el('li', '', s.title);
     li.appendChild(el('span', 'artist', s.artist));
-    li.addEventListener('click', async () => { closePicker(); await loadSong(s.file); });
+    // Keep the picker up until the new song is drawn, so the old song never flashes in between
+    li.addEventListener('click', async () => {
+      li.classList.add('loading');
+      try { await loadSong(s.file); } catch (e) { li.classList.remove('loading'); return; }
+      if (currentSong && currentSong.file === s.file) closePicker();
+      li.classList.remove('loading');
+    });
     list.appendChild(li);
   }
 }
@@ -853,12 +860,21 @@ function unlock() {
 
 let currentSong = null;
 
+let loadToken = 0;       // a tap on another song while one is loading wins; the older load is dropped
+
 async function loadSong(filename) {
-  const res = await fetch('songs/' + filename, { cache: 'no-cache' });
+  const token = ++loadToken;
+  // Fetch the song and its timing together, and swap nothing on screen until both are in
+  const [res, newTiming] = await Promise.all([
+    fetch('songs/' + filename, { cache: 'no-cache' }),
+    loadTiming(filename),
+  ]);
   if (!res.ok) throw new Error('Could not load ' + filename);
-  currentSong = parseSong(await res.text());
+  const text = await res.text();
+  if (token !== loadToken) return;
+  currentSong = parseSong(text);
   currentSong.file = filename;
-  timingFile = await loadTiming(filename);
+  timingFile = newTiming;
   try { preferEven = localStorage.getItem('pace:' + filename) === 'even'; } catch (e) { preferEven = false; }
   progress = 0;
   flingVelocity = 0;

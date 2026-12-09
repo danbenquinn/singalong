@@ -12,17 +12,17 @@ speed: 6
 O come, all ye faithful, joyful and triumphant,
   Em         D          A7    D
 O come ye, O come ye to Bethlehem.
-G          C    G    Em               D
+G          C    G    Em       C       D
 Come and behold him, born the King of angels;
 
 [Refrain]
   G
 O come, let us adore him,
-  G
+  G             Em   D
 O come, let us adore him,
-  C             G    D
+  C         Am   D    C
 O come, let us adore him,
-G      D7  G
+G   D      G
 Christ the Lord.
 
 [Verse 2]
@@ -30,8 +30,8 @@ G               D       G           D
 Sing, choirs of angels, sing in exultation,
 Em           D           A7      D
 Sing, all ye citizens of heaven above!
-G        C    G   Em           D
-Glory to God, all glory in the highest;
+G        C G  Em    C      D
+Glory to God, glory in the highest;
 
 [Refrain]
 
@@ -40,7 +40,7 @@ Glory to God, all glory in the highest;
 Yea, Lord, we greet thee, born this happy morning,
 Em        D       A7        D
 Jesus, to thee be all glory given;
-G           C G     Em             D
+G           C G     Em     C       D
 Word of the Father, now in flesh appearing;
 
 [Refrain]

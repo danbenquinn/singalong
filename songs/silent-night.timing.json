@@ -1,0 +1,873 @@
+{
+"version": 1,
+"song": "silent-night.txt",
+"title": "Silent Night",
+"recording": "silent-night.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T14:53:47",
+"duration": 72.68,
+"lyrics": "61e886989d87",
+"edited": [],
+"slots": [
+{
+"t": 1.38,
+"e": 3.02,
+"w": "Silent",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 3.34,
+"e": 4.52,
+"w": "night,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.51
+},
+{
+"t": 5.18,
+"e": 6.56,
+"w": "holy",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 7.08,
+"e": 8.24,
+"w": "night,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 9.18,
+"e": 10.0,
+"w": "All",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 10.54,
+"e": 10.86,
+"w": "is",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 11.08,
+"e": 11.9,
+"w": "calm,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 13.16,
+"e": 13.86,
+"w": "all",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 14.42,
+"e": 14.76,
+"w": "is",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 15.02,
+"e": 16.1,
+"w": "bright",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 16.94,
+"e": 18.12,
+"w": "Round",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 18.16,
+"e": 18.46,
+"w": "yon",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 18.72,
+"e": 20.3,
+"w": "virgin",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 20.58,
+"e": 21.78,
+"w": "mother",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 22.0,
+"e": 22.32,
+"w": "and",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 22.6,
+"e": 23.72,
+"w": "child,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 24.68,
+"e": 26.0,
+"w": "Holy",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 26.58,
+"e": 27.72,
+"w": "infant",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.54
+},
+{
+"t": 27.82,
+"e": 27.96,
+"w": "so",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 28.38,
+"e": 29.56,
+"w": "tender",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 29.82,
+"e": 30.14,
+"w": "and",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 30.4,
+"e": 31.24,
+"w": "mild,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 32.1,
+"e": 33.5,
+"w": "Sleep",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 33.56,
+"e": 33.78,
+"w": "in",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 34.08,
+"e": 35.52,
+"w": "heavenly",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 36.04,
+"e": 39.18,
+"w": "peace,",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.3
+},
+{
+"t": 39.8,
+"e": 41.26,
+"w": "Sleep",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.46
+},
+{
+"t": 41.32,
+"e": 41.48,
+"w": "in",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 41.88,
+"e": 43.36,
+"w": "heavenly",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.53
+},
+{
+"t": 44.81,
+"e": 46.64,
+"w": "peace.",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.18,
+"est": true
+},
+{
+"t": 47.9,
+"e": 49.58,
+"w": "Silent",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 49.88,
+"e": 51.26,
+"w": "night,",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 51.92,
+"e": 53.44,
+"w": "holy",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 53.92,
+"e": 55.38,
+"w": "night,",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 56.08,
+"e": 57.96,
+"w": "Shepherds",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.31
+},
+{
+"t": 58.88,
+"e": 60.44,
+"w": "quake",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.05,
+"est": true
+},
+{
+"t": 60.44,
+"e": 61.22,
+"w": "at",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 61.64,
+"e": 61.78,
+"w": "the",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 62.34,
+"e": 63.08,
+"w": "sight;",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 64.22,
+"e": 65.98,
+"w": "Glories",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 66.12,
+"e": 67.12,
+"w": "stream",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 67.6,
+"e": 67.88,
+"w": "from",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 68.34,
+"e": 69.72,
+"w": "heaven",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 69.82,
+"e": 71.26,
+"w": "afar,",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 71.96,
+"e": 74.06,
+"w": "Heavenly",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.06,
+"e": 75.37,
+"w": "hosts",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.37,
+"e": 76.42,
+"w": "sing",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.42,
+"e": 78.52,
+"w": "Alleluia,",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.38,
+"e": 81.4,
+"w": "Christ",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.4,
+"e": 82.41,
+"w": "the",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.41,
+"e": 84.44,
+"w": "Savior",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.44,
+"e": 85.11,
+"w": "is",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.11,
+"e": 86.46,
+"w": "born,",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.08,
+"e": 89.03,
+"w": "Christ",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.03,
+"e": 90.01,
+"w": "the",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.01,
+"e": 91.97,
+"w": "Savior",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.97,
+"e": 92.62,
+"w": "is",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.62,
+"e": 93.92,
+"w": "born.",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.18,
+"e": 97.24,
+"w": "Silent",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.24,
+"e": 98.95,
+"w": "night,",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.95,
+"e": 100.32,
+"w": "holy",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.32,
+"e": 102.04,
+"w": "night,",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.98,
+"e": 103.92,
+"w": "Son",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.92,
+"e": 104.55,
+"w": "of",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 104.55,
+"e": 105.5,
+"w": "God,",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.5,
+"e": 107.07,
+"w": "love's",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.07,
+"e": 108.33,
+"w": "pure",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.33,
+"e": 109.9,
+"w": "light",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.74,
+"e": 112.5,
+"w": "Radiant",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.5,
+"e": 113.75,
+"w": "beams",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.75,
+"e": 114.76,
+"w": "from",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.76,
+"e": 115.51,
+"w": "thy",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.51,
+"e": 116.52,
+"w": "holy",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.52,
+"e": 117.52,
+"w": "face,",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.48,
+"e": 119.45,
+"w": "With",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 119.45,
+"e": 120.18,
+"w": "the",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 120.18,
+"e": 121.15,
+"w": "dawn",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 121.15,
+"e": 121.64,
+"w": "of",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 121.64,
+"e": 123.83,
+"w": "redeeming",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 123.83,
+"e": 125.04,
+"w": "grace,",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.9,
+"e": 127.76,
+"w": "Jesus,",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 127.76,
+"e": 129.25,
+"w": "Lord,",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 129.25,
+"e": 130.0,
+"w": "at",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 130.0,
+"e": 131.12,
+"w": "thy",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 131.12,
+"e": 132.98,
+"w": "birth,",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 133.6,
+"e": 135.4,
+"w": "Jesus,",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.4,
+"e": 136.84,
+"w": "Lord,",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 136.84,
+"e": 137.56,
+"w": "at",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 137.56,
+"e": 138.64,
+"w": "thy",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 138.64,
+"e": 140.44,
+"w": "birth.",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 9,
+"pacing": "Rest of verse 2 and verse 3 paced like verse 1"
+}

@@ -1,0 +1,1070 @@
+{
+"version": 1,
+"song": "once-in-royal-davids-city.txt",
+"title": "Once in Royal David's City",
+"recording": "once-in-royal-davids-city.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T14:50:12",
+"duration": 52.78,
+"lyrics": "4d3862da8d25",
+"edited": [],
+"slots": [
+{
+"t": 1.72,
+"e": 2.38,
+"w": "Once",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 2.46,
+"e": 2.72,
+"w": "in",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 3.16,
+"e": 4.64,
+"w": "royal",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 4.84,
+"e": 6.4,
+"w": "David's",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 6.72,
+"e": 7.98,
+"w": "city",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.08,
+"est": true
+},
+{
+"t": 7.98,
+"e": 8.84,
+"w": "stood",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 8.92,
+"e": 8.94,
+"w": "a",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 9.64,
+"e": 10.88,
+"w": "lowly",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 11.1,
+"e": 12.08,
+"w": "cattle",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 12.7,
+"e": 13.36,
+"w": "shed,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 14.28,
+"e": 15.18,
+"w": "Where",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 15.22,
+"e": 15.24,
+"w": "a",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 15.9,
+"e": 17.28,
+"w": "mother",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 17.46,
+"e": 18.16,
+"w": "laid",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 18.28,
+"e": 18.7,
+"w": "her",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 19.08,
+"e": 19.98,
+"w": "baby",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 20.78,
+"e": 21.42,
+"w": "in",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 21.58,
+"e": 21.6,
+"w": "a",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 22.24,
+"e": 23.62,
+"w": "manger",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 23.84,
+"e": 24.22,
+"w": "for",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 24.66,
+"e": 25.12,
+"w": "his",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 25.42,
+"e": 26.0,
+"w": "bed:",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 27.08,
+"e": 28.06,
+"w": "Mary",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 28.62,
+"e": 29.2,
+"w": "was",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 29.38,
+"e": 29.7,
+"w": "that",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 30.2,
+"e": 31.3,
+"w": "mother",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 31.76,
+"e": 32.52,
+"w": "mild,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 33.34,
+"e": 34.64,
+"w": "Jesus",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 34.86,
+"e": 35.68,
+"w": "Christ,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 36.1,
+"e": 36.28,
+"w": "her",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 36.5,
+"e": 37.48,
+"w": "little",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.51
+},
+{
+"t": 38.2,
+"e": 39.06,
+"w": "child.",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 40.92,
+"e": 41.04,
+"w": "He",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 41.66,
+"e": 42.22,
+"w": "came",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 42.46,
+"e": 43.0,
+"w": "down",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.54,
+"e": 43.68,
+"w": "to",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.08,
+"e": 44.66,
+"w": "earth",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 44.76,
+"e": 45.34,
+"w": "from",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 45.56,
+"e": 46.52,
+"w": "heaven,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 47.08,
+"e": 47.24,
+"w": "who",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 47.9,
+"e": 48.34,
+"w": "is",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 48.54,
+"e": 49.42,
+"w": "God",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.72,
+"e": 49.9,
+"w": "and",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 50.06,
+"e": 50.78,
+"w": "Lord",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 51.24,
+"e": 51.42,
+"w": "of",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 51.72,
+"e": 52.16,
+"w": "all,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 53.48,
+"e": 54.28,
+"w": "And",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.28,
+"e": 55.08,
+"w": "his",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.08,
+"e": 56.94,
+"w": "shelter",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.94,
+"e": 57.74,
+"w": "was",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.74,
+"e": 58.01,
+"w": "a",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.01,
+"e": 59.61,
+"w": "stable,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.61,
+"e": 60.41,
+"w": "and",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.41,
+"e": 61.2,
+"w": "his",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.2,
+"e": 62.8,
+"w": "cradle",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.8,
+"e": 63.6,
+"w": "was",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.6,
+"e": 63.87,
+"w": "a",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.87,
+"e": 65.2,
+"w": "stall:",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.28,
+"e": 67.22,
+"w": "With",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.22,
+"e": 67.92,
+"w": "the",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.92,
+"e": 68.86,
+"w": "poor,",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.86,
+"e": 69.57,
+"w": "and",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.57,
+"e": 70.51,
+"w": "mean,",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.51,
+"e": 71.21,
+"w": "and",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.21,
+"e": 72.39,
+"w": "lowly,",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.39,
+"e": 73.56,
+"w": "lived",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.56,
+"e": 74.03,
+"w": "on",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.03,
+"e": 75.21,
+"w": "earth",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.21,
+"e": 75.91,
+"w": "our",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.91,
+"e": 77.32,
+"w": "Savior",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.32,
+"e": 78.26,
+"w": "holy.",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.12,
+"e": 80.78,
+"w": "And",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.78,
+"e": 81.44,
+"w": "our",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.44,
+"e": 82.32,
+"w": "eyes",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.32,
+"e": 82.76,
+"w": "at",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.76,
+"e": 83.63,
+"w": "last",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.63,
+"e": 84.73,
+"w": "shall",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.73,
+"e": 85.39,
+"w": "see",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.39,
+"e": 86.05,
+"w": "him,",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.05,
+"e": 87.59,
+"w": "through",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.59,
+"e": 88.25,
+"w": "his",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.25,
+"e": 88.9,
+"w": "own",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.9,
+"e": 90.88,
+"w": "redeeming",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.88,
+"e": 91.76,
+"w": "love;",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.68,
+"e": 93.4,
+"w": "For",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.4,
+"e": 94.35,
+"w": "that",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.35,
+"e": 95.55,
+"w": "child",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.55,
+"e": 96.03,
+"w": "so",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.03,
+"e": 96.99,
+"w": "dear",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.99,
+"e": 97.7,
+"w": "and",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.7,
+"e": 99.14,
+"w": "gentle",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.14,
+"e": 99.62,
+"w": "is",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.62,
+"e": 100.33,
+"w": "our",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.33,
+"e": 101.29,
+"w": "Lord",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.29,
+"e": 101.77,
+"w": "in",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.77,
+"e": 103.2,
+"w": "heaven",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.2,
+"e": 104.4,
+"w": "above,",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.48,
+"e": 106.26,
+"w": "And",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.26,
+"e": 106.78,
+"w": "he",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.78,
+"e": 108.08,
+"w": "leads",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.08,
+"e": 108.87,
+"w": "his",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.87,
+"e": 110.95,
+"w": "children",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.95,
+"e": 111.47,
+"w": "on",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.47,
+"e": 111.99,
+"w": "to",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.99,
+"e": 112.77,
+"w": "the",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.77,
+"e": 114.07,
+"w": "place",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.07,
+"e": 115.38,
+"w": "where",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.38,
+"e": 115.9,
+"w": "he",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.9,
+"e": 116.42,
+"w": "is",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.42,
+"e": 117.46,
+"w": "gone.",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 4,
+"pacing": "Verses 2-3 paced like verse 1"
+}

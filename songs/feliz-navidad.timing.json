@@ -1,0 +1,451 @@
+{
+"version": 1,
+"song": "feliz-navidad.txt",
+"title": "Feliz Navidad",
+"recording": "feliz-navidad.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T14:38:48",
+"duration": 41.13,
+"lyrics": "f80e0c4b025b",
+"edited": [],
+"slots": [
+{
+"t": 0.0,
+"e": 1.18,
+"w": "Refrain:",
+"row": 0,
+"line": 10,
+"kind": "direction"
+},
+{
+"t": 1.18,
+"e": 1.76,
+"w": "Feliz",
+"row": 1,
+"line": 12,
+"kind": "word",
+"conf": 0.35
+},
+{
+"t": 1.82,
+"e": 2.72,
+"w": "Navidad",
+"row": 1,
+"line": 12,
+"kind": "word",
+"conf": 0.16,
+"est": true
+},
+{
+"t": 4.6,
+"e": 5.18,
+"w": "Feliz",
+"row": 2,
+"line": 14,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 5.32,
+"e": 6.1,
+"w": "Navidad",
+"row": 2,
+"line": 14,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 8.02,
+"e": 8.56,
+"w": "Feliz",
+"row": 3,
+"line": 16,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 8.68,
+"e": 9.44,
+"w": "Navidad,",
+"row": 3,
+"line": 16,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 9.78,
+"e": 10.46,
+"w": "próspero",
+"row": 3,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 10.84,
+"e": 11.28,
+"w": "ano",
+"row": 3,
+"line": 16,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 11.41,
+"e": 11.6,
+"w": "y",
+"row": 3,
+"line": 16,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 11.6,
+"e": 12.8,
+"w": "felicidad.",
+"row": 3,
+"line": 16,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 14.32,
+"e": 14.88,
+"w": "Feliz",
+"row": 4,
+"line": 18,
+"kind": "word",
+"conf": 0.3
+},
+{
+"t": 15.04,
+"e": 15.84,
+"w": "Navidad",
+"row": 4,
+"line": 18,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 17.56,
+"e": 18.08,
+"w": "Feliz",
+"row": 5,
+"line": 20,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 18.24,
+"e": 19.04,
+"w": "Navidad",
+"row": 5,
+"line": 20,
+"kind": "word",
+"conf": 0.35
+},
+{
+"t": 20.7,
+"e": 21.24,
+"w": "Feliz",
+"row": 6,
+"line": 22,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 21.38,
+"e": 22.1,
+"w": "Navidad,",
+"row": 6,
+"line": 22,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 22.42,
+"e": 23.02,
+"w": "próspero",
+"row": 6,
+"line": 22,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 23.42,
+"e": 23.84,
+"w": "ano",
+"row": 6,
+"line": 22,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 23.98,
+"e": 24.16,
+"w": "y",
+"row": 6,
+"line": 22,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 24.16,
+"e": 25.32,
+"w": "felicidad.",
+"row": 6,
+"line": 22,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 27.04,
+"e": 27.06,
+"w": "I",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 27.12,
+"e": 27.42,
+"w": "wanna",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 27.6,
+"e": 27.96,
+"w": "wish",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 28.06,
+"e": 28.18,
+"w": "you",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 28.3,
+"e": 28.32,
+"w": "a",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 28.5,
+"e": 29.04,
+"w": "Merry",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 29.16,
+"e": 29.92,
+"w": "Christmas,",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 30.68,
+"e": 30.7,
+"w": "I",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.11
+},
+{
+"t": 30.78,
+"e": 31.29,
+"w": "wanna",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.1,
+"est": true
+},
+{
+"t": 31.29,
+"e": 31.7,
+"w": "wish",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.16,
+"est": true
+},
+{
+"t": 31.7,
+"e": 31.82,
+"w": "you",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.22
+},
+{
+"t": 31.94,
+"e": 31.96,
+"w": "a",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.22
+},
+{
+"t": 32.12,
+"e": 32.66,
+"w": "Merry",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 32.78,
+"e": 33.5,
+"w": "Christmas,",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.22
+},
+{
+"t": 34.16,
+"e": 34.18,
+"w": "I",
+"row": 9,
+"line": 30,
+"kind": "word",
+"conf": 0.18
+},
+{
+"t": 34.25,
+"e": 34.72,
+"w": "wanna",
+"row": 9,
+"line": 30,
+"kind": "word",
+"conf": 0.13,
+"est": true
+},
+{
+"t": 34.72,
+"e": 35.08,
+"w": "wish",
+"row": 9,
+"line": 30,
+"kind": "word",
+"conf": 0.25
+},
+{
+"t": 35.2,
+"e": 35.32,
+"w": "you",
+"row": 9,
+"line": 30,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 35.44,
+"e": 35.46,
+"w": "a",
+"row": 9,
+"line": 30,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 35.62,
+"e": 36.18,
+"w": "Merry",
+"row": 9,
+"line": 30,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 36.32,
+"e": 36.94,
+"w": "Christmas,",
+"row": 9,
+"line": 30,
+"kind": "word",
+"conf": 0.51
+},
+{
+"t": 37.02,
+"e": 37.2,
+"w": "From",
+"row": 10,
+"line": 32,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 37.26,
+"e": 37.36,
+"w": "the",
+"row": 10,
+"line": 32,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 37.5,
+"e": 37.8,
+"w": "bottom",
+"row": 10,
+"line": 32,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 38.4,
+"e": 38.5,
+"w": "of",
+"row": 10,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 38.6,
+"e": 38.82,
+"w": "my",
+"row": 10,
+"line": 32,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 39.02,
+"e": 39.94,
+"w": "heart.",
+"row": 10,
+"line": 32,
+"kind": "word",
+"conf": 0.92
+}
+],
+"pacing": "whole song recorded"
+}

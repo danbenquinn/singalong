@@ -1,0 +1,2224 @@
+{
+"version": 1,
+"song": "the-holly-and-the-ivy.txt",
+"title": "The Holly and the Ivy",
+"recording": "the-holly-and-the-ivy.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T14:54:14",
+"duration": 46.46,
+"lyrics": "66540fb09a70",
+"edited": [],
+"slots": [
+{
+"t": 1.16,
+"e": 1.28,
+"w": "The",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 1.54,
+"e": 1.86,
+"w": "holly",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 2.06,
+"e": 2.26,
+"w": "and",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 2.38,
+"e": 2.5,
+"w": "the",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 3.06,
+"e": 3.32,
+"w": "ivy,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 3.7,
+"e": 3.88,
+"w": "when",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 4.06,
+"e": 4.22,
+"w": "they",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 4.3,
+"e": 4.42,
+"w": "are",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 4.48,
+"e": 4.74,
+"w": "both",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 4.9,
+"e": 5.2,
+"w": "full",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.33
+},
+{
+"t": 5.32,
+"e": 5.72,
+"w": "grown,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 6.26,
+"e": 6.62,
+"w": "Of",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 6.7,
+"e": 6.8,
+"w": "all",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 6.84,
+"e": 6.92,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 7.02,
+"e": 7.44,
+"w": "trees",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 7.48,
+"e": 7.64,
+"w": "that",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 7.7,
+"e": 7.84,
+"w": "are",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 7.94,
+"e": 8.04,
+"w": "in",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.1,
+"e": 8.2,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 8.32,
+"e": 8.5,
+"w": "wood,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.76,
+"e": 8.88,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 9.14,
+"e": 9.46,
+"w": "holly",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 9.62,
+"e": 9.98,
+"w": "bears",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 10.06,
+"e": 10.18,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 10.46,
+"e": 11.0,
+"w": "crown.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.04,
+"e": 12.16,
+"w": "The",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 12.46,
+"e": 12.88,
+"w": "rising",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.96,
+"e": 13.08,
+"w": "of",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 13.3,
+"e": 13.42,
+"w": "the",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 13.72,
+"e": 14.02,
+"w": "sun",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 14.26,
+"e": 14.44,
+"w": "and",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 14.6,
+"e": 14.74,
+"w": "the",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 15.0,
+"e": 15.36,
+"w": "running",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.5,
+"e": 15.64,
+"w": "of",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.84,
+"e": 15.94,
+"w": "the",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 16.28,
+"e": 16.6,
+"w": "deer,",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 17.16,
+"e": 17.28,
+"w": "The",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 17.52,
+"e": 18.02,
+"w": "playing",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.12,
+"e": 18.28,
+"w": "of",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 18.42,
+"e": 18.54,
+"w": "the",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 18.82,
+"e": 19.12,
+"w": "merry",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 19.3,
+"e": 19.58,
+"w": "organ,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 19.66,
+"e": 19.98,
+"w": "sweet",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 20.1,
+"e": 20.48,
+"w": "singing",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 20.6,
+"e": 20.76,
+"w": "in",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 20.98,
+"e": 21.1,
+"w": "the",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.25
+},
+{
+"t": 21.33,
+"e": 21.9,
+"w": "choir.",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 23.54,
+"e": 23.66,
+"w": "The",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.35
+},
+{
+"t": 23.94,
+"e": 24.24,
+"w": "holly",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 24.38,
+"e": 24.8,
+"w": "bears",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 24.9,
+"e": 24.92,
+"w": "a",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 25.18,
+"e": 25.84,
+"w": "blossom",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 26.12,
+"e": 26.32,
+"w": "as",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 26.46,
+"e": 26.72,
+"w": "white",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 26.74,
+"e": 26.82,
+"w": "as",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 26.83,
+"e": 26.96,
+"w": "the",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 26.96,
+"e": 27.42,
+"w": "lily",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 27.66,
+"e": 28.14,
+"w": "flower,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 28.66,
+"e": 28.94,
+"w": "And",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 29.02,
+"e": 29.3,
+"w": "Mary",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 29.44,
+"e": 29.74,
+"w": "bore",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 29.84,
+"e": 30.1,
+"w": "sweet",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 30.26,
+"e": 30.62,
+"w": "Jesus",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 30.68,
+"e": 31.04,
+"w": "Christ",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 31.12,
+"e": 31.24,
+"w": "to",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 31.56,
+"e": 31.64,
+"w": "be",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 31.8,
+"e": 31.9,
+"w": "our",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 31.94,
+"e": 32.22,
+"w": "sweet",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 32.36,
+"e": 33.22,
+"w": "Savior.",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 34.48,
+"e": 34.6,
+"w": "The",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.95
+},
+{
+"t": 34.86,
+"e": 35.3,
+"w": "rising",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 35.38,
+"e": 35.48,
+"w": "of",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 35.72,
+"e": 35.82,
+"w": "the",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.92
+},
+{
+"t": 36.1,
+"e": 36.56,
+"w": "sun",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.9
+},
+{
+"t": 36.68,
+"e": 36.86,
+"w": "and",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.95
+},
+{
+"t": 37.0,
+"e": 37.1,
+"w": "the",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.96
+},
+{
+"t": 37.38,
+"e": 37.82,
+"w": "running",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 37.9,
+"e": 38.04,
+"w": "of",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 38.22,
+"e": 38.34,
+"w": "the",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.92
+},
+{
+"t": 38.66,
+"e": 39.0,
+"w": "deer,",
+"row": 6,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"conf": 0.71
+},
+{
+"t": 39.48,
+"e": 39.6,
+"w": "The",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.21
+},
+{
+"t": 39.86,
+"e": 40.32,
+"w": "playing",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.74
+},
+{
+"t": 40.4,
+"e": 40.54,
+"w": "of",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 1.0
+},
+{
+"t": 40.72,
+"e": 40.82,
+"w": "the",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.94
+},
+{
+"t": 41.08,
+"e": 41.38,
+"w": "merry",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.66
+},
+{
+"t": 41.56,
+"e": 41.82,
+"w": "organ,",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.97
+},
+{
+"t": 41.92,
+"e": 42.2,
+"w": "sweet",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 42.32,
+"e": 42.72,
+"w": "singing",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.96
+},
+{
+"t": 42.82,
+"e": 42.96,
+"w": "in",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 43.2,
+"e": 43.3,
+"w": "the",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.96
+},
+{
+"t": 43.64,
+"e": 44.14,
+"w": "choir.",
+"row": 7,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.35
+},
+{
+"t": 45.86,
+"e": 46.27,
+"w": "The",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.27,
+"e": 46.94,
+"w": "holly",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.94,
+"e": 47.62,
+"w": "bears",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.62,
+"e": 47.75,
+"w": "a",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.75,
+"e": 48.43,
+"w": "berry",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.43,
+"e": 48.7,
+"w": "as",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.7,
+"e": 49.11,
+"w": "red",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.11,
+"e": 49.38,
+"w": "as",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.38,
+"e": 49.78,
+"w": "any",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.78,
+"e": 50.46,
+"w": "blood,",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.98,
+"e": 51.28,
+"w": "And",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.28,
+"e": 51.67,
+"w": "Mary",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.67,
+"e": 52.07,
+"w": "bore",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.07,
+"e": 52.57,
+"w": "sweet",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.57,
+"e": 53.06,
+"w": "Jesus",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.06,
+"e": 53.66,
+"w": "Christ",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.66,
+"e": 53.85,
+"w": "to",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.85,
+"e": 54.05,
+"w": "do",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.05,
+"e": 54.45,
+"w": "poor",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.45,
+"e": 55.14,
+"w": "sinners",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.14,
+"e": 55.54,
+"w": "good.",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.8,
+"e": 57.15,
+"w": "The",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 57.15,
+"e": 57.84,
+"w": "rising",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 57.84,
+"e": 58.07,
+"w": "of",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 58.07,
+"e": 58.42,
+"w": "the",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 58.42,
+"e": 58.77,
+"w": "sun",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 58.77,
+"e": 59.12,
+"w": "and",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 59.12,
+"e": 59.47,
+"w": "the",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 59.47,
+"e": 60.28,
+"w": "running",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 60.28,
+"e": 60.51,
+"w": "of",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 60.51,
+"e": 60.86,
+"w": "the",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 60.86,
+"e": 61.32,
+"w": "deer,",
+"row": 10,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 61.8,
+"e": 62.1,
+"w": "The",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 62.1,
+"e": 62.79,
+"w": "playing",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 62.79,
+"e": 62.99,
+"w": "of",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 62.99,
+"e": 63.29,
+"w": "the",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 63.29,
+"e": 63.78,
+"w": "merry",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 63.78,
+"e": 64.28,
+"w": "organ,",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 64.28,
+"e": 64.77,
+"w": "sweet",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 64.77,
+"e": 65.47,
+"w": "singing",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 65.47,
+"e": 65.67,
+"w": "in",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 65.67,
+"e": 65.96,
+"w": "the",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 65.96,
+"e": 66.46,
+"w": "choir.",
+"row": 11,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 68.18,
+"e": 68.54,
+"w": "The",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.54,
+"e": 69.15,
+"w": "holly",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.15,
+"e": 69.75,
+"w": "bears",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.75,
+"e": 69.87,
+"w": "a",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.87,
+"e": 70.72,
+"w": "prickle",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.72,
+"e": 70.96,
+"w": "as",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.96,
+"e": 71.57,
+"w": "sharp",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.57,
+"e": 71.81,
+"w": "as",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.81,
+"e": 72.17,
+"w": "any",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.17,
+"e": 72.78,
+"w": "thorn,",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.3,
+"e": 73.57,
+"w": "And",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.57,
+"e": 73.94,
+"w": "Mary",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.94,
+"e": 74.3,
+"w": "bore",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.3,
+"e": 74.76,
+"w": "sweet",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.76,
+"e": 75.22,
+"w": "Jesus",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.22,
+"e": 75.76,
+"w": "Christ",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.76,
+"e": 75.94,
+"w": "on",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.94,
+"e": 76.77,
+"w": "Christmas",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.77,
+"e": 77.04,
+"w": "Day",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.04,
+"e": 77.22,
+"w": "in",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.22,
+"e": 77.5,
+"w": "the",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.5,
+"e": 77.86,
+"w": "morn.",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.12,
+"e": 79.47,
+"w": "The",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 79.47,
+"e": 80.16,
+"w": "rising",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 80.16,
+"e": 80.39,
+"w": "of",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 80.39,
+"e": 80.74,
+"w": "the",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 80.74,
+"e": 81.09,
+"w": "sun",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.09,
+"e": 81.44,
+"w": "and",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.44,
+"e": 81.79,
+"w": "the",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.79,
+"e": 82.6,
+"w": "running",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 82.6,
+"e": 82.83,
+"w": "of",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 82.83,
+"e": 83.18,
+"w": "the",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 83.18,
+"e": 83.64,
+"w": "deer,",
+"row": 14,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 84.12,
+"e": 84.42,
+"w": "The",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 84.42,
+"e": 85.11,
+"w": "playing",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 85.11,
+"e": 85.31,
+"w": "of",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 85.31,
+"e": 85.61,
+"w": "the",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 85.61,
+"e": 86.1,
+"w": "merry",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 86.1,
+"e": 86.6,
+"w": "organ,",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 86.6,
+"e": 87.09,
+"w": "sweet",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 87.09,
+"e": 87.79,
+"w": "singing",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 87.79,
+"e": 87.99,
+"w": "in",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 87.99,
+"e": 88.28,
+"w": "the",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 88.28,
+"e": 88.78,
+"w": "choir.",
+"row": 15,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 90.5,
+"e": 90.89,
+"w": "The",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.89,
+"e": 91.55,
+"w": "holly",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.55,
+"e": 92.21,
+"w": "bears",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.21,
+"e": 92.34,
+"w": "a",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.34,
+"e": 92.87,
+"w": "bark",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.87,
+"e": 93.13,
+"w": "as",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.13,
+"e": 93.92,
+"w": "bitter",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.92,
+"e": 94.18,
+"w": "as",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.18,
+"e": 94.57,
+"w": "any",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.57,
+"e": 95.1,
+"w": "gall,",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.62,
+"e": 95.94,
+"w": "And",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.94,
+"e": 96.36,
+"w": "Mary",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.36,
+"e": 96.79,
+"w": "bore",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.79,
+"e": 97.32,
+"w": "sweet",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.32,
+"e": 97.85,
+"w": "Jesus",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.85,
+"e": 98.48,
+"w": "Christ",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.48,
+"e": 98.8,
+"w": "for",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.8,
+"e": 99.01,
+"w": "to",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.01,
+"e": 99.65,
+"w": "redeem",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.65,
+"e": 99.86,
+"w": "us",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.86,
+"e": 100.18,
+"w": "all.",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.44,
+"e": 101.79,
+"w": "The",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 101.79,
+"e": 102.48,
+"w": "rising",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 102.48,
+"e": 102.71,
+"w": "of",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 102.71,
+"e": 103.06,
+"w": "the",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 103.06,
+"e": 103.41,
+"w": "sun",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 103.41,
+"e": 103.76,
+"w": "and",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 103.76,
+"e": 104.11,
+"w": "the",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 104.11,
+"e": 104.92,
+"w": "running",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 104.92,
+"e": 105.15,
+"w": "of",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 105.15,
+"e": 105.5,
+"w": "the",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 105.5,
+"e": 105.96,
+"w": "deer,",
+"row": 18,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 106.44,
+"e": 106.74,
+"w": "The",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 106.74,
+"e": 107.43,
+"w": "playing",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 107.43,
+"e": 107.63,
+"w": "of",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 107.63,
+"e": 107.93,
+"w": "the",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 107.93,
+"e": 108.42,
+"w": "merry",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 108.42,
+"e": 108.92,
+"w": "organ,",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 108.92,
+"e": 109.41,
+"w": "sweet",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 109.41,
+"e": 110.11,
+"w": "singing",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 110.11,
+"e": 110.31,
+"w": "in",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 110.31,
+"e": 110.6,
+"w": "the",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 110.6,
+"e": 111.1,
+"w": "choir.",
+"row": 19,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 8,
+"pacing": "Verses 3-5 and choruses paced like verse 2 and its chorus"
+}

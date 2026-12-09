@@ -1,0 +1,2346 @@
+{
+"version": 1,
+"song": "frosty-the-snowman.txt",
+"title": "Frosty the Snowman",
+"recording": "frosty-the-snowman.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T14:39:13",
+"duration": 89.75,
+"lyrics": "b9a182292c21",
+"edited": [],
+"slots": [
+{
+"t": 1.2,
+"e": 1.64,
+"w": "Thumpety",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 1.77,
+"e": 2.12,
+"w": "thump",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 2.12,
+"e": 2.48,
+"w": "thump,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 2.48,
+"e": 3.05,
+"w": "thumpety",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 3.05,
+"e": 3.4,
+"w": "thump",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.07,
+"est": true
+},
+{
+"t": 3.4,
+"e": 3.76,
+"w": "thump,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 3.94,
+"e": 4.14,
+"w": "Look",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 4.32,
+"e": 4.44,
+"w": "at",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 4.58,
+"e": 5.04,
+"w": "Frosty",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 5.3,
+"e": 5.42,
+"w": "go.",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 6.58,
+"e": 6.98,
+"w": "Thumpety",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.12
+},
+{
+"t": 7.16,
+"e": 7.53,
+"w": "thump",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 7.53,
+"e": 7.89,
+"w": "thump,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 7.89,
+"e": 8.48,
+"w": "thumpety",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.03,
+"est": true
+},
+{
+"t": 8.48,
+"e": 8.84,
+"w": "thump",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 8.84,
+"e": 9.02,
+"w": "thump,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 9.22,
+"e": 9.52,
+"w": "over",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.39
+},
+{
+"t": 9.72,
+"e": 9.8,
+"w": "the",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.31
+},
+{
+"t": 9.84,
+"e": 10.14,
+"w": "hills",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 10.26,
+"e": 10.36,
+"w": "of",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 10.5,
+"e": 12.3,
+"w": "snow...Oh...Oh...over",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 12.5,
+"e": 12.58,
+"w": "the",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 12.62,
+"e": 12.96,
+"w": "hills",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 13.02,
+"e": 13.16,
+"w": "of",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 13.28,
+"e": 13.52,
+"w": "snow.",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 14.66,
+"e": 15.52,
+"w": "Frosty",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 15.86,
+"e": 15.96,
+"w": "the",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 16.02,
+"e": 16.26,
+"w": "Snow",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 16.4,
+"e": 16.74,
+"w": "Man,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 17.1,
+"e": 17.28,
+"w": "was",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 17.34,
+"e": 17.36,
+"w": "a",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 17.42,
+"e": 17.88,
+"w": "jolly",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 18.1,
+"e": 18.52,
+"w": "happy",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 18.78,
+"e": 19.18,
+"w": "soul",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 19.82,
+"e": 20.08,
+"w": "With",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 20.09,
+"e": 20.16,
+"w": "a",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 20.16,
+"e": 20.7,
+"w": "corn-cob",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 20.8,
+"e": 21.08,
+"w": "pipe",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 21.2,
+"e": 21.32,
+"w": "and",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 21.34,
+"e": 21.36,
+"w": "a",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 21.48,
+"e": 21.84,
+"w": "button",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 21.98,
+"e": 22.52,
+"w": "nose",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 22.56,
+"e": 22.66,
+"w": "and",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 22.7,
+"e": 22.84,
+"w": "two",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 22.9,
+"e": 23.1,
+"w": "eyes",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 23.16,
+"e": 23.38,
+"w": "made",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 23.54,
+"e": 23.7,
+"w": "out",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 23.84,
+"e": 23.98,
+"w": "of",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 24.16,
+"e": 24.62,
+"w": "coal.",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 25.54,
+"e": 26.4,
+"w": "Frosty",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 26.76,
+"e": 26.84,
+"w": "the",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 26.9,
+"e": 27.14,
+"w": "Snow",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 27.28,
+"e": 27.58,
+"w": "Man,",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 27.98,
+"e": 28.14,
+"w": "is",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 28.2,
+"e": 28.22,
+"w": "a",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 28.28,
+"e": 28.7,
+"w": "fairy",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 28.94,
+"e": 29.2,
+"w": "tale",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 29.26,
+"e": 29.4,
+"w": "they",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 29.62,
+"e": 29.94,
+"w": "say",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 30.64,
+"e": 30.72,
+"w": "He",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 30.82,
+"e": 30.94,
+"w": "was",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 31.0,
+"e": 31.34,
+"w": "made",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 31.36,
+"e": 31.46,
+"w": "of",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 31.6,
+"e": 31.86,
+"w": "snow",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 31.98,
+"e": 32.1,
+"w": "but",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 32.16,
+"e": 32.22,
+"w": "the",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 32.28,
+"e": 32.78,
+"w": "children",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 32.9,
+"e": 33.16,
+"w": "know",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 33.28,
+"e": 33.4,
+"w": "how",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 33.46,
+"e": 33.52,
+"w": "he",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 33.6,
+"e": 33.84,
+"w": "came",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 33.92,
+"e": 34.02,
+"w": "to",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 34.24,
+"e": 34.5,
+"w": "life",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 34.64,
+"e": 34.82,
+"w": "one",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 34.92,
+"e": 35.22,
+"w": "day.",
+"row": 9,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 35.94,
+"e": 36.18,
+"w": "There",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 36.28,
+"e": 36.58,
+"w": "must",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 36.64,
+"e": 36.84,
+"w": "have",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 36.94,
+"e": 37.12,
+"w": "been",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.26,
+"e": 37.5,
+"w": "some",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.58,
+"e": 38.14,
+"w": "magic",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 38.36,
+"e": 38.48,
+"w": "in",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 38.62,
+"e": 38.8,
+"w": "that",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.0,
+"e": 39.18,
+"w": "old",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 39.28,
+"e": 39.5,
+"w": "silk",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.6,
+"e": 39.8,
+"w": "hat",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 39.92,
+"e": 40.06,
+"w": "they",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 40.24,
+"e": 40.8,
+"w": "found,",
+"row": 10,
+"line": 37,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 41.32,
+"e": 41.54,
+"w": "For",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 41.66,
+"e": 41.84,
+"w": "when",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 42.0,
+"e": 42.14,
+"w": "they",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 42.32,
+"e": 42.52,
+"w": "put",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 42.68,
+"e": 42.8,
+"w": "it",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.04,
+"e": 43.16,
+"w": "on",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.3,
+"e": 43.52,
+"w": "his",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 43.62,
+"e": 43.86,
+"w": "head",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 43.96,
+"e": 44.04,
+"w": "he",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.12,
+"e": 44.46,
+"w": "began",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.58,
+"e": 44.68,
+"w": "to",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.9,
+"e": 45.28,
+"w": "dance",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 45.34,
+"e": 45.88,
+"w": "around.",
+"row": 11,
+"line": 39,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 46.36,
+"e": 46.52,
+"w": "Oh,",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 46.96,
+"e": 47.82,
+"w": "Frosty",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 48.18,
+"e": 48.26,
+"w": "the",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 48.32,
+"e": 48.56,
+"w": "Snow",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 48.7,
+"e": 48.96,
+"w": "Man",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.4,
+"e": 49.54,
+"w": "was",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.6,
+"e": 50.04,
+"w": "alive",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 50.1,
+"e": 50.26,
+"w": "as",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 50.34,
+"e": 50.42,
+"w": "he",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 50.62,
+"e": 50.84,
+"w": "could",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 51.0,
+"e": 51.1,
+"w": "be,",
+"row": 12,
+"line": 43,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 52.02,
+"e": 52.12,
+"w": "And",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 52.16,
+"e": 52.24,
+"w": "the",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 52.28,
+"e": 52.76,
+"w": "children",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 52.92,
+"e": 53.12,
+"w": "say",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 53.24,
+"e": 53.3,
+"w": "he",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 53.38,
+"e": 53.52,
+"w": "could",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 53.56,
+"e": 53.84,
+"w": "laugh",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 0.23
+},
+{
+"t": 53.94,
+"e": 54.08,
+"w": "and",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 54.16,
+"e": 54.4,
+"w": "play",
+"row": 13,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 54.52,
+"e": 54.68,
+"w": "just",
+"row": 14,
+"line": 47,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 54.7,
+"e": 54.78,
+"w": "the",
+"row": 14,
+"line": 47,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 54.84,
+"e": 55.1,
+"w": "same",
+"row": 14,
+"line": 47,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 55.24,
+"e": 55.42,
+"w": "as",
+"row": 14,
+"line": 47,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 55.52,
+"e": 55.64,
+"w": "you",
+"row": 14,
+"line": 47,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 55.88,
+"e": 56.06,
+"w": "and",
+"row": 14,
+"line": 47,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 56.18,
+"e": 56.28,
+"w": "me.",
+"row": 14,
+"line": 47,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 57.54,
+"e": 58.36,
+"w": "Frosty",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.07
+},
+{
+"t": 58.42,
+"e": 58.86,
+"w": "the",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.03,
+"est": true
+},
+{
+"t": 58.86,
+"e": 59.44,
+"w": "Snow",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 59.44,
+"e": 59.88,
+"w": "Man,'",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.05,
+"est": true
+},
+{
+"t": 59.88,
+"e": 60.02,
+"w": "knew",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.26
+},
+{
+"t": 60.06,
+"e": 60.14,
+"w": "the",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 60.2,
+"e": 60.4,
+"w": "sun",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 60.54,
+"e": 60.74,
+"w": "was",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 60.86,
+"e": 61.08,
+"w": "hot",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 61.18,
+"e": 61.38,
+"w": "that",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 61.54,
+"e": 61.82,
+"w": "day,",
+"row": 15,
+"line": 51,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 62.54,
+"e": 62.62,
+"w": "So",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 62.7,
+"e": 62.76,
+"w": "he",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 62.84,
+"e": 63.04,
+"w": "said,",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 63.18,
+"e": 63.4,
+"w": "\"Let's",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 63.5,
+"e": 63.7,
+"w": "run",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 63.86,
+"e": 63.96,
+"w": "and",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 63.98,
+"e": 64.1,
+"w": "we'll",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 64.14,
+"e": 64.3,
+"w": "have",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 64.42,
+"e": 64.62,
+"w": "some",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 64.74,
+"e": 64.94,
+"w": "fun",
+"row": 16,
+"line": 53,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 65.04,
+"e": 65.2,
+"w": "now",
+"row": 17,
+"line": 55,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 65.26,
+"e": 65.62,
+"w": "before",
+"row": 17,
+"line": 55,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 65.88,
+"e": 65.9,
+"w": "I",
+"row": 17,
+"line": 55,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 66.02,
+"e": 66.36,
+"w": "melt",
+"row": 17,
+"line": 55,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 66.46,
+"e": 67.0,
+"w": "away.\"",
+"row": 17,
+"line": 55,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 68.14,
+"e": 68.5,
+"w": "Down",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.54
+},
+{
+"t": 68.78,
+"e": 68.88,
+"w": "to",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 69.28,
+"e": 69.36,
+"w": "the",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 69.42,
+"e": 70.06,
+"w": "village,",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 70.4,
+"e": 70.54,
+"w": "with",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 70.64,
+"e": 70.7,
+"w": "a",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 70.7,
+"e": 71.2,
+"w": "broomstick",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 71.38,
+"e": 71.48,
+"w": "in",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 71.64,
+"e": 71.86,
+"w": "his",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 71.98,
+"e": 72.56,
+"w": "hand,",
+"row": 18,
+"line": 59,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 72.98,
+"e": 73.28,
+"w": "Running",
+"row": 19,
+"line": 61,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 73.32,
+"e": 73.52,
+"w": "here",
+"row": 19,
+"line": 61,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 73.7,
+"e": 73.88,
+"w": "and",
+"row": 19,
+"line": 61,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 73.98,
+"e": 74.22,
+"w": "there",
+"row": 19,
+"line": 61,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 74.36,
+"e": 74.5,
+"w": "all",
+"row": 19,
+"line": 61,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 74.56,
+"e": 74.9,
+"w": "around",
+"row": 19,
+"line": 61,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 74.96,
+"e": 75.04,
+"w": "the",
+"row": 19,
+"line": 61,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 75.2,
+"e": 75.58,
+"w": "square,",
+"row": 19,
+"line": 61,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 75.64,
+"e": 75.9,
+"w": "saying",
+"row": 20,
+"line": 63,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 75.96,
+"e": 76.22,
+"w": "\"Catch",
+"row": 20,
+"line": 63,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 76.3,
+"e": 76.36,
+"w": "me",
+"row": 20,
+"line": 63,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 76.66,
+"e": 76.78,
+"w": "if",
+"row": 20,
+"line": 63,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 76.94,
+"e": 77.06,
+"w": "you",
+"row": 20,
+"line": 63,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 77.28,
+"e": 77.72,
+"w": "can.\"",
+"row": 20,
+"line": 63,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 78.36,
+"e": 78.44,
+"w": "He",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 78.7,
+"e": 78.9,
+"w": "led",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 79.02,
+"e": 79.18,
+"w": "them",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 79.38,
+"e": 79.6,
+"w": "down",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 79.7,
+"e": 79.8,
+"w": "the",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 79.96,
+"e": 80.44,
+"w": "streets",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 80.48,
+"e": 80.58,
+"w": "of",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 80.74,
+"e": 81.0,
+"w": "town",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 81.08,
+"e": 81.32,
+"w": "right",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 81.44,
+"e": 81.54,
+"w": "to",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 81.78,
+"e": 81.88,
+"w": "the",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 82.08,
+"e": 82.58,
+"w": "traffic",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 82.62,
+"e": 83.06,
+"w": "cop,",
+"row": 21,
+"line": 67,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 83.92,
+"e": 84.06,
+"w": "And",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 84.1,
+"e": 84.16,
+"w": "he",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 84.26,
+"e": 84.56,
+"w": "only",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 84.78,
+"e": 85.16,
+"w": "paused",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 85.22,
+"e": 85.24,
+"w": "a",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 85.46,
+"e": 85.96,
+"w": "moment",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 86.1,
+"e": 86.38,
+"w": "when",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 86.6,
+"e": 86.68,
+"w": "he",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 86.74,
+"e": 87.0,
+"w": "heard",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 87.06,
+"e": 87.2,
+"w": "him",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 87.38,
+"e": 87.86,
+"w": "holler,",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 88.0,
+"e": 88.32,
+"w": "\"Stop!\"",
+"row": 22,
+"line": 69,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 88.96,
+"e": 89.74,
+"w": "Frosty",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.74,
+"e": 90.13,
+"w": "the",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.13,
+"e": 90.65,
+"w": "Snow",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.65,
+"e": 91.04,
+"w": "Man",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.04,
+"e": 91.43,
+"w": "had",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.43,
+"e": 91.69,
+"w": "to",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.69,
+"e": 92.34,
+"w": "hurry",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.34,
+"e": 92.6,
+"w": "on",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.6,
+"e": 92.99,
+"w": "his",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.99,
+"e": 93.38,
+"w": "way,",
+"row": 23,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.8,
+"e": 94.04,
+"w": "But",
+"row": 24,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.04,
+"e": 94.19,
+"w": "he",
+"row": 24,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.19,
+"e": 94.59,
+"w": "waved",
+"row": 24,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.59,
+"e": 95.14,
+"w": "good-bye,",
+"row": 24,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.14,
+"e": 95.61,
+"w": "saying,",
+"row": 24,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.61,
+"e": 95.93,
+"w": "\"Don't",
+"row": 24,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.93,
+"e": 96.16,
+"w": "you",
+"row": 24,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.16,
+"e": 96.4,
+"w": "cry;",
+"row": 24,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.46,
+"e": 96.76,
+"w": "I'll",
+"row": 25,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.76,
+"e": 96.96,
+"w": "be",
+"row": 25,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.96,
+"e": 97.35,
+"w": "back",
+"row": 25,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.35,
+"e": 97.85,
+"w": "again",
+"row": 25,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.85,
+"e": 98.24,
+"w": "some",
+"row": 25,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.24,
+"e": 98.54,
+"w": "day.\"",
+"row": 25,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.18,
+"e": 99.75,
+"w": "Thumpety",
+"row": 26,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.75,
+"e": 100.1,
+"w": "thump",
+"row": 26,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.1,
+"e": 100.46,
+"w": "thump,",
+"row": 26,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.46,
+"e": 101.03,
+"w": "thumpety",
+"row": 26,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.03,
+"e": 101.38,
+"w": "thump",
+"row": 26,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.38,
+"e": 101.74,
+"w": "thump,",
+"row": 26,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.92,
+"e": 102.34,
+"w": "Look",
+"row": 27,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.34,
+"e": 102.55,
+"w": "at",
+"row": 27,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.55,
+"e": 103.19,
+"w": "Frosty",
+"row": 27,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.19,
+"e": 103.4,
+"w": "go.",
+"row": 27,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 104.56,
+"e": 105.1,
+"w": "Thumpety",
+"row": 28,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.1,
+"e": 105.44,
+"w": "thump",
+"row": 28,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.44,
+"e": 105.78,
+"w": "thump,",
+"row": 28,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.78,
+"e": 106.32,
+"w": "thumpety",
+"row": 28,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.32,
+"e": 106.66,
+"w": "thump",
+"row": 28,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.66,
+"e": 107.0,
+"w": "thump,",
+"row": 28,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.2,
+"e": 107.63,
+"w": "over",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.63,
+"e": 107.95,
+"w": "the",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.95,
+"e": 108.49,
+"w": "hills",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.49,
+"e": 108.7,
+"w": "of",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.7,
+"e": 110.0,
+"w": "snow...Oh...Oh...over",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.0,
+"e": 110.32,
+"w": "the",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.32,
+"e": 110.86,
+"w": "hills",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.86,
+"e": 111.07,
+"w": "of",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.07,
+"e": 111.5,
+"w": "snow.",
+"row": 29,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 23,
+"pacing": "Verse 6 paced like verse 5; ending like the intro"
+}

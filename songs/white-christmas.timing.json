@@ -1,0 +1,519 @@
+{
+"version": 1,
+"song": "white-christmas.txt",
+"title": "White Christmas",
+"recording": "white-christmas.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T17:16:05",
+"duration": 70.97,
+"lyrics": "d863e1b65d71",
+"edited": [],
+"slots": [
+{
+"t": 2.4,
+"e": 3.12,
+"w": "I’m",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 3.76,
+"e": 4.74,
+"w": "dreaming",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 5.8,
+"e": 5.96,
+"w": "of",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 6.04,
+"e": 6.06,
+"w": "a",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 6.26,
+"e": 8.28,
+"w": "white",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 8.48,
+"e": 10.3,
+"w": "Christmas,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 11.42,
+"e": 11.86,
+"w": "Just",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 12.02,
+"e": 12.36,
+"w": "like",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.5,
+"e": 12.62,
+"w": "the",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 13.16,
+"e": 13.62,
+"w": "ones",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 13.98,
+"e": 14.0,
+"w": "I",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 14.24,
+"e": 14.64,
+"w": "used",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 14.72,
+"e": 14.86,
+"w": "to",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 15.22,
+"e": 15.82,
+"w": "know.",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 18.32,
+"e": 18.7,
+"w": "Where",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 18.86,
+"e": 19.0,
+"w": "the",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 19.32,
+"e": 19.8,
+"w": "tree",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 20.42,
+"e": 21.04,
+"w": "tops",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 21.42,
+"e": 22.04,
+"w": "glisten,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 23.02,
+"e": 23.22,
+"w": "And",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 23.48,
+"e": 24.9,
+"w": "Children",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 25.44,
+"e": 26.04,
+"w": "listen,",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 27.08,
+"e": 27.22,
+"w": "To",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 27.66,
+"e": 28.32,
+"w": "hear",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 28.77,
+"e": 29.6,
+"w": "the",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 29.6,
+"e": 30.12,
+"w": "sleigh",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.34
+},
+{
+"t": 30.3,
+"e": 31.04,
+"w": "bells",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 31.38,
+"e": 31.5,
+"w": "in",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 31.58,
+"e": 31.68,
+"w": "the",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 31.86,
+"e": 32.46,
+"w": "snow.",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 36.86,
+"e": 37.24,
+"w": "I’m",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 38.32,
+"e": 39.3,
+"w": "dreaming",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 40.06,
+"e": 40.22,
+"w": "of",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 40.28,
+"e": 40.3,
+"w": "a",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 40.5,
+"e": 42.66,
+"w": "white",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.34
+},
+{
+"t": 42.76,
+"e": 44.56,
+"w": "Christmas,",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 45.64,
+"e": 45.98,
+"w": "With",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 46.24,
+"e": 46.82,
+"w": "every",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 47.06,
+"e": 47.98,
+"w": "Christmas",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 48.2,
+"e": 48.64,
+"w": "card",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 48.98,
+"e": 49.0,
+"w": "I",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 49.04,
+"e": 51.76,
+"w": "write.",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.39
+},
+{
+"t": 52.78,
+"e": 53.06,
+"w": "May",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 53.36,
+"e": 53.64,
+"w": "your",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 53.92,
+"e": 54.84,
+"w": "days",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 55.04,
+"e": 55.16,
+"w": "be",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 56.12,
+"e": 56.62,
+"w": "merry",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 57.8,
+"e": 58.14,
+"w": "and",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 58.34,
+"e": 61.42,
+"w": "bright,",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 62.28,
+"e": 62.64,
+"w": "And",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 62.84,
+"e": 63.1,
+"w": "may",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 63.54,
+"e": 63.98,
+"w": "all",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 64.78,
+"e": 65.2,
+"w": "your",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 65.94,
+"e": 68.02,
+"w": "Christmas‘s",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 68.46,
+"e": 68.58,
+"w": "be",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 69.18,
+"e": 70.52,
+"w": "white.",
+"row": 8,
+"line": 28,
+"kind": "word",
+"conf": 0.71
+}
+],
+"pacing": "whole song recorded"
+}

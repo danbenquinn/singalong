@@ -1,0 +1,1802 @@
+{
+"version": 1,
+"song": "god-rest-ye-merry-gentlemen.txt",
+"title": "God Rest Ye Merry, Gentlemen",
+"recording": "god-rest-ye-merry-gentlemen.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T17:16:25",
+"duration": 72.7,
+"lyrics": "35f527a86632",
+"edited": [],
+"slots": [
+{
+"t": 1.78,
+"e": 2.08,
+"w": "God",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.18,
+"e": 2.52,
+"w": "rest",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 2.66,
+"e": 2.9,
+"w": "ye",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.05,
+"est": true
+},
+{
+"t": 2.9,
+"e": 3.42,
+"w": "merry,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 3.68,
+"e": 4.66,
+"w": "gentlemen,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 4.82,
+"e": 5.02,
+"w": "let",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.24,
+"e": 5.88,
+"w": "nothing",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 6.02,
+"e": 6.18,
+"w": "you",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 6.38,
+"e": 7.34,
+"w": "dismay,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.04,
+"e": 8.94,
+"w": "Remember",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 9.16,
+"e": 9.58,
+"w": "Christ",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 9.68,
+"e": 9.82,
+"w": "our",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 9.96,
+"e": 10.94,
+"w": "Savior",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 11.16,
+"e": 11.4,
+"w": "was",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 11.54,
+"e": 11.94,
+"w": "born",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.06,
+"e": 12.18,
+"w": "on",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.34,
+"e": 12.94,
+"w": "Christmas",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 13.14,
+"e": 13.6,
+"w": "day,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.36,
+"e": 14.46,
+"w": "To",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.76,
+"e": 15.18,
+"w": "save",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.24,
+"e": 15.52,
+"w": "us",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 15.6,
+"e": 15.82,
+"w": "all",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 15.94,
+"e": 16.12,
+"w": "from",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.3,
+"e": 16.98,
+"w": "Satan's",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 17.08,
+"e": 17.5,
+"w": "power",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.58,
+"e": 17.76,
+"w": "when",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 17.94,
+"e": 18.06,
+"w": "we",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 18.32,
+"e": 18.56,
+"w": "were",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 18.74,
+"e": 19.16,
+"w": "gone",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 19.2,
+"e": 19.74,
+"w": "astray.",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 20.42,
+"e": 20.44,
+"w": "O",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 21.12,
+"e": 22.36,
+"w": "tidings",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 22.44,
+"e": 22.56,
+"w": "of",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 22.72,
+"e": 23.88,
+"w": "comfort",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 24.04,
+"e": 24.2,
+"w": "and",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 24.34,
+"e": 24.7,
+"w": "joy,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 25.12,
+"e": 25.46,
+"w": "comfort",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 25.56,
+"e": 25.74,
+"w": "and",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 25.88,
+"e": 26.28,
+"w": "joy,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 26.78,
+"e": 26.8,
+"w": "O",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 27.48,
+"e": 28.68,
+"w": "tidings",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 28.76,
+"e": 28.9,
+"w": "of",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 29.08,
+"e": 30.18,
+"w": "comfort",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.53
+},
+{
+"t": 30.3,
+"e": 30.46,
+"w": "and",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 30.62,
+"e": 31.46,
+"w": "joy.",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.34
+},
+{
+"t": 33.6,
+"e": 33.84,
+"w": "From",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 34.02,
+"e": 34.42,
+"w": "God",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 34.5,
+"e": 34.68,
+"w": "our",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 34.78,
+"e": 35.36,
+"w": "heavenly",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 35.6,
+"e": 36.6,
+"w": "Father",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 36.94,
+"e": 36.96,
+"w": "a",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 37.24,
+"e": 37.92,
+"w": "blessed",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 38.2,
+"e": 38.72,
+"w": "angel",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 39.2,
+"e": 40.0,
+"w": "came,",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.16,
+"est": true
+},
+{
+"t": 40.22,
+"e": 40.4,
+"w": "And",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 40.6,
+"e": 41.06,
+"w": "unto",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 41.36,
+"e": 41.94,
+"w": "certain",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 42.16,
+"e": 43.3,
+"w": "shepherds",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 43.4,
+"e": 43.66,
+"w": "brought",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 43.8,
+"e": 44.64,
+"w": "tidings",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 44.7,
+"e": 44.82,
+"w": "of",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 45.0,
+"e": 45.12,
+"w": "the",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 45.42,
+"e": 46.24,
+"w": "same,",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 46.68,
+"e": 46.92,
+"w": "How",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 47.08,
+"e": 47.48,
+"w": "that",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 47.58,
+"e": 47.68,
+"w": "in",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 47.9,
+"e": 48.96,
+"w": "Bethlehem",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 49.18,
+"e": 49.4,
+"w": "was",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.58,
+"e": 49.92,
+"w": "born",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 50.0,
+"e": 50.1,
+"w": "the",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 50.4,
+"e": 50.68,
+"w": "Son",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 50.9,
+"e": 51.06,
+"w": "of",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 51.24,
+"e": 51.48,
+"w": "God",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 51.62,
+"e": 51.84,
+"w": "by",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 52.02,
+"e": 52.32,
+"w": "name.",
+"row": 7,
+"line": 30,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 52.9,
+"e": 52.92,
+"w": "O",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.93
+},
+{
+"t": 53.66,
+"e": 54.94,
+"w": "tidings",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.93
+},
+{
+"t": 55.02,
+"e": 55.16,
+"w": "of",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.97
+},
+{
+"t": 55.34,
+"e": 56.42,
+"w": "comfort",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.85
+},
+{
+"t": 56.62,
+"e": 56.8,
+"w": "and",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 56.96,
+"e": 57.34,
+"w": "joy,",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 1.0
+},
+{
+"t": 57.74,
+"e": 58.1,
+"w": "comfort",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 1.0
+},
+{
+"t": 58.2,
+"e": 58.36,
+"w": "and",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.98
+},
+{
+"t": 58.5,
+"e": 58.86,
+"w": "joy,",
+"row": 8,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 59.38,
+"e": 59.4,
+"w": "O",
+"row": 9,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"conf": 0.91
+},
+{
+"t": 60.08,
+"e": 61.34,
+"w": "tidings",
+"row": 9,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"conf": 0.95
+},
+{
+"t": 61.42,
+"e": 61.56,
+"w": "of",
+"row": 9,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"conf": 0.95
+},
+{
+"t": 61.76,
+"e": 62.94,
+"w": "comfort",
+"row": 9,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"conf": 0.87
+},
+{
+"t": 63.04,
+"e": 63.2,
+"w": "and",
+"row": 9,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"conf": 0.84
+},
+{
+"t": 63.36,
+"e": 64.06,
+"w": "joy.",
+"row": 9,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"conf": 0.99
+},
+{
+"t": 66.14,
+"e": 66.4,
+"w": "\"Fear",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 66.54,
+"e": 66.78,
+"w": "not,\"",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 66.94,
+"e": 67.12,
+"w": "then",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 67.32,
+"e": 67.54,
+"w": "said",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 67.68,
+"e": 67.8,
+"w": "the",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 68.2,
+"e": 69.08,
+"w": "angel,",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 69.38,
+"e": 69.56,
+"w": "\"let",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 69.72,
+"e": 70.38,
+"w": "nothing",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 70.54,
+"e": 70.68,
+"w": "you",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 70.96,
+"e": 72.06,
+"w": "affright;",
+"row": 10,
+"line": 36,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 72.76,
+"e": 73.38,
+"w": "This",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.38,
+"e": 73.84,
+"w": "day",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.84,
+"e": 74.15,
+"w": "is",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.15,
+"e": 74.77,
+"w": "born",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.77,
+"e": 74.92,
+"w": "a",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.92,
+"e": 75.85,
+"w": "Savior",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.85,
+"e": 76.16,
+"w": "of",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.16,
+"e": 76.31,
+"w": "a",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.31,
+"e": 76.93,
+"w": "pure",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.93,
+"e": 77.85,
+"w": "virgin",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.85,
+"e": 78.78,
+"w": "bright,",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.22,
+"e": 79.45,
+"w": "To",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.45,
+"e": 79.9,
+"w": "free",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.9,
+"e": 80.24,
+"w": "all",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.24,
+"e": 80.8,
+"w": "those",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.8,
+"e": 81.14,
+"w": "who",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.14,
+"e": 81.7,
+"w": "trust",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.7,
+"e": 81.93,
+"w": "in",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.93,
+"e": 82.27,
+"w": "him",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.27,
+"e": 82.72,
+"w": "from",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.72,
+"e": 83.39,
+"w": "Satan's",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.39,
+"e": 83.96,
+"w": "power",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.96,
+"e": 84.3,
+"w": "and",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.3,
+"e": 84.86,
+"w": "might.\"",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.44,
+"e": 85.61,
+"w": "O",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 85.61,
+"e": 86.76,
+"w": "tidings",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 86.76,
+"e": 87.1,
+"w": "of",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 87.1,
+"e": 88.25,
+"w": "comfort",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 88.25,
+"e": 88.75,
+"w": "and",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 88.75,
+"e": 89.25,
+"w": "joy,",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 89.25,
+"e": 90.41,
+"w": "comfort",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 90.41,
+"e": 90.9,
+"w": "and",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 90.9,
+"e": 91.4,
+"w": "joy,",
+"row": 13,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 91.92,
+"e": 92.12,
+"w": "O",
+"row": 14,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 92.12,
+"e": 93.55,
+"w": "tidings",
+"row": 14,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 93.55,
+"e": 93.95,
+"w": "of",
+"row": 14,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 93.95,
+"e": 95.38,
+"w": "comfort",
+"row": 14,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 95.38,
+"e": 95.99,
+"w": "and",
+"row": 14,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 95.99,
+"e": 96.6,
+"w": "joy.",
+"row": 14,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 98.68,
+"e": 99.08,
+"w": "Now",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.08,
+"e": 99.35,
+"w": "to",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.35,
+"e": 99.76,
+"w": "the",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.76,
+"e": 100.29,
+"w": "Lord",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.29,
+"e": 100.83,
+"w": "sing",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.83,
+"e": 101.77,
+"w": "praises,",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.77,
+"e": 102.18,
+"w": "all",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.18,
+"e": 102.58,
+"w": "you",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.58,
+"e": 103.39,
+"w": "within",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.39,
+"e": 103.93,
+"w": "this",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.93,
+"e": 104.6,
+"w": "place,",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.3,
+"e": 105.68,
+"w": "And",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.68,
+"e": 106.18,
+"w": "with",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.18,
+"e": 106.68,
+"w": "true",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.68,
+"e": 107.18,
+"w": "love",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.18,
+"e": 107.56,
+"w": "and",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.56,
+"e": 108.94,
+"w": "brotherhood",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.94,
+"e": 109.44,
+"w": "each",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.44,
+"e": 110.07,
+"w": "other",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.07,
+"e": 110.44,
+"w": "now",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.44,
+"e": 111.32,
+"w": "embrace;",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.76,
+"e": 112.3,
+"w": "This",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.3,
+"e": 112.83,
+"w": "holy",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.83,
+"e": 113.37,
+"w": "tide",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.37,
+"e": 113.64,
+"w": "of",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.64,
+"e": 114.85,
+"w": "Christmas",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.85,
+"e": 115.25,
+"w": "all",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.25,
+"e": 116.06,
+"w": "others",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.06,
+"e": 116.59,
+"w": "doth",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.59,
+"e": 117.4,
+"w": "deface.",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.98,
+"e": 118.15,
+"w": "O",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 118.15,
+"e": 119.3,
+"w": "tidings",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 119.3,
+"e": 119.64,
+"w": "of",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 119.64,
+"e": 120.79,
+"w": "comfort",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 120.79,
+"e": 121.29,
+"w": "and",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 121.29,
+"e": 121.79,
+"w": "joy,",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 121.79,
+"e": 122.95,
+"w": "comfort",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 122.95,
+"e": 123.44,
+"w": "and",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 123.44,
+"e": 123.94,
+"w": "joy,",
+"row": 18,
+"line": 20,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 124.46,
+"e": 124.66,
+"w": "O",
+"row": 19,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 124.66,
+"e": 126.09,
+"w": "tidings",
+"row": 19,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 126.09,
+"e": 126.49,
+"w": "of",
+"row": 19,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 126.49,
+"e": 127.92,
+"w": "comfort",
+"row": 19,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 127.92,
+"e": 128.53,
+"w": "and",
+"row": 19,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 128.53,
+"e": 129.14,
+"w": "joy.",
+"row": 19,
+"line": 22,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 11,
+"pacing": "Verses 3-4 and refrains paced like verse 2 and its refrain"
+}

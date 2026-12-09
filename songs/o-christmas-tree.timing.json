@@ -1,0 +1,1823 @@
+{
+"version": 1,
+"song": "o-christmas-tree.txt",
+"title": "O Christmas Tree",
+"recording": "o-christmas-tree.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-09T14:49:42",
+"duration": 65.21,
+"lyrics": "33c3a03b3c89",
+"edited": [],
+"slots": [
+{
+"t": 1.26,
+"e": 1.28,
+"w": "O",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 1.68,
+"e": 2.22,
+"w": "Christmas",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 2.28,
+"e": 2.56,
+"w": "tree,",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 2.9,
+"e": 2.92,
+"w": "O",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 3.36,
+"e": 3.9,
+"w": "Christmas",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 3.94,
+"e": 4.24,
+"w": "tree,",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 4.8,
+"e": 4.94,
+"w": "how",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 5.0,
+"e": 5.7,
+"w": "steadfast",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 5.78,
+"e": 6.14,
+"w": "are",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 6.26,
+"e": 6.6,
+"w": "thy",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 6.82,
+"e": 8.28,
+"w": "branches!",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 9.06,
+"e": 9.08,
+"w": "O",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 9.18,
+"e": 10.29,
+"w": "Christmas",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.1,
+"est": true
+},
+{
+"t": 10.29,
+"e": 10.78,
+"w": "tree,",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 10.78,
+"e": 10.8,
+"w": "O",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.33
+},
+{
+"t": 10.89,
+"e": 11.87,
+"w": "Christmas",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.18,
+"est": true
+},
+{
+"t": 11.87,
+"e": 12.31,
+"w": "tree,",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 12.31,
+"e": 12.64,
+"w": "how",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.14,
+"est": true
+},
+{
+"t": 12.64,
+"e": 13.62,
+"w": "steadfast",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.15,
+"est": true
+},
+{
+"t": 13.62,
+"e": 13.96,
+"w": "are",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.2
+},
+{
+"t": 14.12,
+"e": 14.62,
+"w": "thy",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 14.62,
+"e": 15.98,
+"w": "branches!",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 16.6,
+"e": 16.8,
+"w": "Your",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 16.88,
+"e": 17.18,
+"w": "boughs",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 17.26,
+"e": 17.42,
+"w": "are",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 17.5,
+"e": 18.14,
+"w": "green",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 18.44,
+"e": 18.54,
+"w": "in",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 18.68,
+"e": 19.2,
+"w": "summer's",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 19.3,
+"e": 19.72,
+"w": "glow,",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 20.22,
+"e": 20.32,
+"w": "and",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 20.4,
+"e": 20.64,
+"w": "stay",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.02,
+"e": 21.14,
+"w": "so",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.92,
+"e": 22.1,
+"w": "through",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 22.1,
+"e": 22.18,
+"w": "the",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 22.22,
+"e": 22.68,
+"w": "winter's",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 22.76,
+"e": 23.08,
+"w": "snow.",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 23.52,
+"e": 23.54,
+"w": "O",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 24.0,
+"e": 24.54,
+"w": "Christmas",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 24.6,
+"e": 24.78,
+"w": "tree,",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 25.24,
+"e": 25.26,
+"w": "O",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 25.68,
+"e": 26.22,
+"w": "Christmas",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 26.3,
+"e": 26.6,
+"w": "tree,",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 27.16,
+"e": 27.3,
+"w": "how",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 27.4,
+"e": 28.06,
+"w": "steadfast",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 28.2,
+"e": 28.48,
+"w": "are",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 28.62,
+"e": 29.0,
+"w": "thy",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 29.22,
+"e": 30.66,
+"w": "branches!",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 31.82,
+"e": 31.84,
+"w": "O",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 31.94,
+"e": 33.03,
+"w": "Christmas",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 33.03,
+"e": 33.52,
+"w": "tree,",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.18,
+"est": true
+},
+{
+"t": 33.52,
+"e": 33.54,
+"w": "O",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 33.96,
+"e": 34.48,
+"w": "Christmas",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 34.54,
+"e": 34.82,
+"w": "tree,",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 35.38,
+"e": 35.52,
+"w": "what",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 35.66,
+"e": 35.88,
+"w": "joy",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 35.94,
+"e": 36.1,
+"w": "thy",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 36.24,
+"e": 36.56,
+"w": "sight",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 36.8,
+"e": 37.06,
+"w": "can",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 37.32,
+"e": 37.76,
+"w": "bring",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 37.96,
+"e": 38.08,
+"w": "me!",
+"row": 4,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.42,
+"e": 39.44,
+"w": "O",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 39.54,
+"e": 40.62,
+"w": "Christmas",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 40.62,
+"e": 41.1,
+"w": "tree,",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.14,
+"est": true
+},
+{
+"t": 41.1,
+"e": 41.12,
+"w": "O",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 41.56,
+"e": 42.1,
+"w": "Christmas",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 42.16,
+"e": 42.42,
+"w": "tree,",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 42.98,
+"e": 43.12,
+"w": "what",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 43.26,
+"e": 43.46,
+"w": "joy",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.52,
+"e": 43.7,
+"w": "thy",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 43.82,
+"e": 44.14,
+"w": "sight",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 44.36,
+"e": 44.62,
+"w": "can",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 44.88,
+"e": 45.3,
+"w": "bring",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 45.5,
+"e": 45.62,
+"w": "me!",
+"row": 5,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 46.88,
+"e": 47.08,
+"w": "How",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.2,
+"e": 47.56,
+"w": "often",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.7,
+"e": 48.28,
+"w": "has",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 48.6,
+"e": 48.7,
+"w": "the",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 48.88,
+"e": 49.36,
+"w": "Christmas",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 49.46,
+"e": 49.8,
+"w": "tree",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 50.38,
+"e": 50.5,
+"w": "at",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 50.6,
+"e": 51.14,
+"w": "Yuletide",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 51.2,
+"e": 51.68,
+"w": "brought",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 52.04,
+"e": 52.54,
+"w": "delight",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 52.64,
+"e": 52.74,
+"w": "to",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 52.94,
+"e": 53.04,
+"w": "me!",
+"row": 6,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 53.62,
+"e": 53.64,
+"w": "O",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 54.08,
+"e": 54.62,
+"w": "Christmas",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.53
+},
+{
+"t": 54.66,
+"e": 54.88,
+"w": "tree,",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 55.3,
+"e": 55.32,
+"w": "O",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 55.76,
+"e": 56.24,
+"w": "Christmas",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 56.3,
+"e": 56.56,
+"w": "tree,",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 57.12,
+"e": 57.26,
+"w": "what",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 57.38,
+"e": 57.6,
+"w": "joy",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 57.66,
+"e": 57.82,
+"w": "thy",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 57.94,
+"e": 58.24,
+"w": "sight",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 58.48,
+"e": 58.72,
+"w": "can",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 59.04,
+"e": 59.4,
+"w": "bring",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 59.62,
+"e": 59.72,
+"w": "me!",
+"row": 7,
+"line": 29,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 61.42,
+"e": 61.44,
+"w": "O",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 61.9,
+"e": 62.42,
+"w": "Christmas",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 62.73,
+"e": 63.1,
+"w": "tree,",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.1,
+"est": true
+},
+{
+"t": 63.1,
+"e": 63.12,
+"w": "O",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 63.58,
+"e": 64.12,
+"w": "Christmas",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 64.16,
+"e": 64.31,
+"w": "tree,",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.25
+},
+{
+"t": 64.31,
+"e": 64.42,
+"w": "thy",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 64.42,
+"e": 64.61,
+"w": "dress",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 64.61,
+"e": 64.73,
+"w": "has",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 64.73,
+"e": 64.88,
+"w": "much",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 64.88,
+"e": 64.95,
+"w": "to",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 64.95,
+"e": 65.14,
+"w": "teach",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 65.14,
+"e": 65.22,
+"w": "me!",
+"row": 8,
+"line": 33,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 69.02,
+"e": 69.14,
+"w": "O",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.14,
+"e": 70.21,
+"w": "Christmas",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.21,
+"e": 70.69,
+"w": "tree,",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.69,
+"e": 70.81,
+"w": "O",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.81,
+"e": 71.88,
+"w": "Christmas",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.88,
+"e": 72.36,
+"w": "tree,",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.36,
+"e": 72.72,
+"w": "thy",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.72,
+"e": 73.31,
+"w": "dress",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.31,
+"e": 73.67,
+"w": "has",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.67,
+"e": 74.15,
+"w": "much",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.15,
+"e": 74.39,
+"w": "to",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.39,
+"e": 74.98,
+"w": "teach",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.98,
+"e": 75.22,
+"w": "me!",
+"row": 9,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.48,
+"e": 76.92,
+"w": "That",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.92,
+"e": 77.36,
+"w": "hope",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.36,
+"e": 77.69,
+"w": "and",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.69,
+"e": 78.68,
+"w": "constancy",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.68,
+"e": 79.12,
+"w": "will",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.12,
+"e": 79.56,
+"w": "lend",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.56,
+"e": 79.78,
+"w": "us",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.78,
+"e": 80.66,
+"w": "strength",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.66,
+"e": 80.99,
+"w": "and",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.99,
+"e": 81.76,
+"w": "comfort",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.76,
+"e": 81.98,
+"w": "to",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.98,
+"e": 82.31,
+"w": "the",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.31,
+"e": 82.64,
+"w": "end.",
+"row": 10,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.22,
+"e": 83.34,
+"w": "O",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.34,
+"e": 84.39,
+"w": "Christmas",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.39,
+"e": 84.86,
+"w": "tree,",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.86,
+"e": 84.98,
+"w": "O",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.98,
+"e": 86.04,
+"w": "Christmas",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.04,
+"e": 86.5,
+"w": "tree,",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.5,
+"e": 86.86,
+"w": "thy",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.86,
+"e": 87.44,
+"w": "dress",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.44,
+"e": 87.8,
+"w": "has",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.8,
+"e": 88.26,
+"w": "much",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.26,
+"e": 88.5,
+"w": "to",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.5,
+"e": 89.09,
+"w": "teach",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.09,
+"e": 89.32,
+"w": "me!",
+"row": 11,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.02,
+"e": 91.16,
+"w": "O",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.16,
+"e": 92.55,
+"w": "Tannenbaum,",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.55,
+"e": 92.69,
+"w": "o",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.69,
+"e": 94.08,
+"w": "Tannenbaum,",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.08,
+"e": 94.5,
+"w": "wie",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.5,
+"e": 95.05,
+"w": "treu",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.05,
+"e": 95.61,
+"w": "sind",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.61,
+"e": 96.31,
+"w": "deine",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.31,
+"e": 97.28,
+"w": "Blätter!",
+"row": 12,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.62,
+"e": 98.76,
+"w": "O",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.76,
+"e": 100.14,
+"w": "Tannenbaum,",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.14,
+"e": 100.27,
+"w": "o",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.27,
+"e": 101.65,
+"w": "Tannenbaum,",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.65,
+"e": 102.06,
+"w": "wie",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.06,
+"e": 102.62,
+"w": "treu",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.62,
+"e": 103.17,
+"w": "sind",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.17,
+"e": 103.86,
+"w": "deine",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.86,
+"e": 104.82,
+"w": "Blätter!",
+"row": 13,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.08,
+"e": 106.29,
+"w": "Du",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.29,
+"e": 106.93,
+"w": "grünst",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.93,
+"e": 107.46,
+"w": "nicht",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.46,
+"e": 107.78,
+"w": "nur",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.78,
+"e": 108.1,
+"w": "zur",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.1,
+"e": 109.16,
+"w": "Sommerzeit,",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.16,
+"e": 109.58,
+"w": "nein,",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.58,
+"e": 110.01,
+"w": "auch",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.01,
+"e": 110.22,
+"w": "im",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.22,
+"e": 110.86,
+"w": "Winter,",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.86,
+"e": 111.28,
+"w": "wenn",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.28,
+"e": 111.5,
+"w": "es",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.5,
+"e": 112.24,
+"w": "schneit.",
+"row": 14,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.82,
+"e": 112.96,
+"w": "O",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.96,
+"e": 114.31,
+"w": "Tannenbaum,",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.31,
+"e": 114.45,
+"w": "o",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.45,
+"e": 115.8,
+"w": "Tannenbaum,",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.8,
+"e": 116.21,
+"w": "wie",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.21,
+"e": 116.75,
+"w": "treu",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.75,
+"e": 117.29,
+"w": "sind",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.29,
+"e": 117.97,
+"w": "deine",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.97,
+"e": 118.92,
+"w": "Blätter!",
+"row": 15,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 9,
+"pacing": "Verses 3-4 paced like verse 2"
+}

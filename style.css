@@ -209,6 +209,7 @@ body {
 }
 #songlist li .artist { display: block; color: var(--dim); font-size: 15px; }
 #songlist li:active { background: #1a1a1f; }
+#songlist li.loading { background: #1a1a1f; opacity: 0.6; }   /* tapped; waiting for the song to load */
 #songlist .empty { color: var(--dim); padding: 20px 8px; }
 
 /* ---------- Password gate ---------- */
