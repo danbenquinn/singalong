@@ -1,15 +1,15 @@
 title: Gloucestershire Wassail
 artist: Unknown (Middle Ages)
 key: A
-low: 
-high: 
+low: E4
+high: E5
 tags: xmas
 speed: 6
-# key guessed from the last chord; fill in low/high
+# key guessed from the last chord
 ---
    A                  D        A
 Wassail, wassail, all over the town
-    E7                       A          E
+    E7                       A         E
 Our cup it is white, and our ale it is brown
     A          E         A         E
 Our bowl it is made of a old maple tree

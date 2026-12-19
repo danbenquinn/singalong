@@ -1,46 +1,45 @@
 title: Coventry Carol
 artist: Traditional English (16th century)
 key: Em
-low: 
-high: 
+low: D#4
+high: B4
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Refrain]
-Em        B7        Em          B7
-Lully, lullay, thou little tiny child,
+Em     B7 Em        F#  Am B7
+Lully, lullay, thou little child,
 Em       Am     B7 E
 Bye bye, lully, lullay.
 
 [Verse 1]
-  Em      B7       Em     B7
+Em   B7   Em       F#  Am B7
 O sisters too, how may we do
-    Em    Am         B7
+Em     Am       B7   Em
 For to preserve this day
-     Em        D        G          B7
+Em   D    A7   Bm   Em  Am         B7
 This poor youngling for whom we do sing,
- Em       Am     B7 E
+ Em          Am  B7 Em
 "Bye bye, lully, lullay"?
 
 [Verse 2]
-Em        B7       Em    B7
+Em    B7  Em       F#  Am B7
 Herod the king, in his raging,
-Em         Am        B7
+Em      Am      B7   Em
 Charged he hath this day
-    Em     D        G       B7
+Em  D   A7 Bm    Em Am      B7
 His men of might in his own sight
-    Em        Am   B7 E
+Em        Am       B7 Em
 All young children to slay.
 
 [Verse 3]
-     Em     B7       Em         B7
+Em       B7 Em       F#     Am  B7
 That woe is me, poor child, for thee,
-    Em   Am        B7
+Em   Am        B7  Em
 And ever mourn and may
-    Em      D           G       B7
+Em  D   A7 Bm   Em Am           B7
 For thy parting neither say nor sing,
- Em       Am     B7 E
+ Em          Am  B7 Em
 "Bye bye, lully, lullay."
 
 [Refrain]

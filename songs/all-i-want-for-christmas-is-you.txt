@@ -1,11 +1,11 @@
 title: All I Want For Christmas Is You
 artist: Mariah Carey
 key: C
-low: 
-high: 
+low: G3
+high: E5
 tags: xmas
 speed: 6
-# key guessed from the last chord; fill in low/high
+# key guessed from the last chord
 ---
 G                                 G/B
 I don't want a lot for Christmas; there is just one thing I need

@@ -1,11 +1,10 @@
 title: Frosty the Snowman
 artist: Walter Rollins & Steve Nelson
 key: G
-low: 
-high: 
+low: G3
+high: A4
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 G
 Thumpety thump thump, thumpety thump thump,
@@ -13,8 +12,8 @@ Thumpety thump thump, thumpety thump thump,
 Look at Frosty go.
 
 Thumpety thump thump, thumpety thump thump,
-                                               G
-over the hills of snow...Oh...Oh...over the hills of snow.
+                  G       D
+over the hills of snow... Oh!
 
 [Verse 1]
 G                          C           G
@@ -33,9 +32,9 @@ He was made of snow but the children know
 how he came to life one day.
 
 [Bridge]
-      C                   Bm             Am                G
+      C                   Bm            Am                G
 There must have been some magic in that old silk hat they found,
-    D                Dbdim          Em             D
+    D                                 Em            D7
 For when they put it on his head he began to dance around.
 
 [Verse 3]
@@ -65,7 +64,7 @@ saying "Catch me if you can."
 [Bridge 2]
    C                 Bm                    Am             G
 He led them down the streets of town right to the traffic cop,
-       D             Dbdim          Em                 D
+       D                            Em                 D
 And he only paused a moment when he heard him holler, "Stop!"
 
 [Verse 6]
@@ -83,5 +82,5 @@ Thumpety thump thump, thumpety thump thump,
 Look at Frosty go.
 
 Thumpety thump thump, thumpety thump thump,
-                                               G
-over the hills of snow...Oh...Oh...over the hills of snow.
+                                                      G
+over the hills of over the hills of over the hills of snow! Ho!

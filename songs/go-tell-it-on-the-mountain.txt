@@ -10,7 +10,7 @@ speed: 6
 [Chorus]
 G                  C   G     D7                 G
 Go, tell it on the mountain, over the hills and everywhere;
-G                  Em            G     D7        G
+G                  Em            D7              G
 Go, tell it on the mountain that Jesus Christ is born.
 
 [Verse 1]

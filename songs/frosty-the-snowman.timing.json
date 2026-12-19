@@ -4,9 +4,9 @@
 "title": "Frosty the Snowman",
 "recording": "frosty-the-snowman.m4a",
 "engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
-"created": "2026-12-09T14:39:13",
+"created": "2026-12-19T13:33:06",
 "duration": 89.75,
-"lyrics": "b9a182292c21",
+"lyrics": "6c787c59f706",
 "edited": [],
 "slots": [
 {
@@ -14,7 +14,7 @@
 "e": 1.64,
 "w": "Thumpety",
 "row": 0,
-"line": 11,
+"line": 10,
 "kind": "word",
 "conf": 0.27
 },
@@ -23,7 +23,7 @@
 "e": 2.12,
 "w": "thump",
 "row": 0,
-"line": 11,
+"line": 10,
 "kind": "word",
 "conf": 0.01,
 "est": true
@@ -33,7 +33,7 @@
 "e": 2.48,
 "w": "thump,",
 "row": 0,
-"line": 11,
+"line": 10,
 "kind": "word",
 "conf": 0.02,
 "est": true
@@ -43,7 +43,7 @@
 "e": 3.05,
 "w": "thumpety",
 "row": 0,
-"line": 11,
+"line": 10,
 "kind": "word",
 "conf": 0.04,
 "est": true
@@ -53,7 +53,7 @@
 "e": 3.4,
 "w": "thump",
 "row": 0,
-"line": 11,
+"line": 10,
 "kind": "word",
 "conf": 0.07,
 "est": true
@@ -63,7 +63,7 @@
 "e": 3.76,
 "w": "thump,",
 "row": 0,
-"line": 11,
+"line": 10,
 "kind": "word",
 "conf": 0.04,
 "est": true
@@ -73,7 +73,7 @@
 "e": 4.14,
 "w": "Look",
 "row": 1,
-"line": 13,
+"line": 12,
 "kind": "word",
 "conf": 0.29
 },
@@ -82,7 +82,7 @@
 "e": 4.44,
 "w": "at",
 "row": 1,
-"line": 13,
+"line": 12,
 "kind": "word",
 "conf": 0.83
 },
@@ -91,7 +91,7 @@
 "e": 5.04,
 "w": "Frosty",
 "row": 1,
-"line": 13,
+"line": 12,
 "kind": "word",
 "conf": 0.71
 },
@@ -100,7 +100,7 @@
 "e": 5.42,
 "w": "go.",
 "row": 1,
-"line": 13,
+"line": 12,
 "kind": "word",
 "conf": 0.65
 },
@@ -109,110 +109,73 @@
 "e": 6.98,
 "w": "Thumpety",
 "row": 2,
-"line": 15,
+"line": 14,
 "kind": "word",
 "conf": 0.12
 },
 {
-"t": 7.16,
-"e": 7.53,
+"t": 7.28,
+"e": 7.71,
 "w": "thump",
 "row": 2,
-"line": 15,
+"line": 14,
 "kind": "word",
 "conf": 0.01,
 "est": true
 },
 {
-"t": 7.53,
-"e": 7.89,
+"t": 7.71,
+"e": 8.14,
 "w": "thump,",
 "row": 2,
-"line": 15,
+"line": 14,
 "kind": "word",
 "conf": 0.01,
 "est": true
 },
 {
-"t": 7.89,
-"e": 8.48,
+"t": 8.14,
+"e": 8.84,
 "w": "thumpety",
 "row": 2,
-"line": 15,
+"line": 14,
 "kind": "word",
 "conf": 0.03,
 "est": true
 },
 {
-"t": 8.48,
-"e": 8.84,
-"w": "thump",
-"row": 2,
-"line": 15,
-"kind": "word",
-"conf": 0.02,
-"est": true
-},
-{
 "t": 8.84,
 "e": 9.02,
-"w": "thump,",
+"w": "thump",
 "row": 2,
-"line": 15,
+"line": 14,
 "kind": "word",
 "conf": 0.73
 },
 {
-"t": 9.22,
-"e": 9.52,
+"t": 9.72,
+"e": 11.44,
+"w": "thump,",
+"row": 2,
+"line": 14,
+"kind": "word",
+"conf": 0.22
+},
+{
+"t": 12.02,
+"e": 12.3,
 "w": "over",
 "row": 3,
-"line": 17,
+"line": 16,
 "kind": "word",
-"conf": 0.39
-},
-{
-"t": 9.72,
-"e": 9.8,
-"w": "the",
-"row": 3,
-"line": 17,
-"kind": "word",
-"conf": 0.31
-},
-{
-"t": 9.84,
-"e": 10.14,
-"w": "hills",
-"row": 3,
-"line": 17,
-"kind": "word",
-"conf": 0.58
-},
-{
-"t": 10.26,
-"e": 10.36,
-"w": "of",
-"row": 3,
-"line": 17,
-"kind": "word",
-"conf": 0.62
-},
-{
-"t": 10.5,
-"e": 12.3,
-"w": "snow...Oh...Oh...over",
-"row": 3,
-"line": 17,
-"kind": "word",
-"conf": 0.4
+"conf": 0.64
 },
 {
 "t": 12.5,
 "e": 12.58,
 "w": "the",
 "row": 3,
-"line": 17,
+"line": 16,
 "kind": "word",
 "conf": 0.7
 },
@@ -221,7 +184,7 @@
 "e": 12.96,
 "w": "hills",
 "row": 3,
-"line": 17,
+"line": 16,
 "kind": "word",
 "conf": 0.79
 },
@@ -230,25 +193,35 @@
 "e": 13.16,
 "w": "of",
 "row": 3,
-"line": 17,
+"line": 16,
 "kind": "word",
 "conf": 0.79
 },
 {
 "t": 13.28,
-"e": 13.52,
-"w": "snow.",
+"e": 13.5,
+"w": "snow...",
 "row": 3,
-"line": 17,
+"line": 16,
 "kind": "word",
 "conf": 0.84
+},
+{
+"t": 14.2,
+"e": 14.66,
+"w": "Oh!",
+"row": 3,
+"line": 16,
+"kind": "word",
+"conf": 0.0,
+"est": true
 },
 {
 "t": 14.66,
 "e": 15.52,
 "w": "Frosty",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.74
 },
@@ -257,7 +230,7 @@
 "e": 15.96,
 "w": "the",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.92
 },
@@ -266,7 +239,7 @@
 "e": 16.26,
 "w": "Snow",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.86
 },
@@ -275,7 +248,7 @@
 "e": 16.74,
 "w": "Man,",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.99
 },
@@ -284,7 +257,7 @@
 "e": 17.28,
 "w": "was",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.97
 },
@@ -293,7 +266,7 @@
 "e": 17.36,
 "w": "a",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.92
 },
@@ -302,7 +275,7 @@
 "e": 17.88,
 "w": "jolly",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.55
 },
@@ -311,7 +284,7 @@
 "e": 18.52,
 "w": "happy",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.9
 },
@@ -320,7 +293,7 @@
 "e": 19.18,
 "w": "soul",
 "row": 4,
-"line": 21,
+"line": 20,
 "kind": "word",
 "conf": 0.61
 },
@@ -329,7 +302,7 @@
 "e": 20.08,
 "w": "With",
 "row": 5,
-"line": 23,
+"line": 22,
 "kind": "word",
 "conf": 0.56
 },
@@ -338,7 +311,7 @@
 "e": 20.16,
 "w": "a",
 "row": 5,
-"line": 23,
+"line": 22,
 "kind": "word",
 "conf": 0.02,
 "est": true
@@ -348,7 +321,7 @@
 "e": 20.7,
 "w": "corn-cob",
 "row": 5,
-"line": 23,
+"line": 22,
 "kind": "word",
 "conf": 0.93
 },
@@ -357,7 +330,7 @@
 "e": 21.08,
 "w": "pipe",
 "row": 5,
-"line": 23,
+"line": 22,
 "kind": "word",
 "conf": 0.9
 },
@@ -366,7 +339,7 @@
 "e": 21.32,
 "w": "and",
 "row": 5,
-"line": 23,
+"line": 22,
 "kind": "word",
 "conf": 0.6
 },
@@ -375,7 +348,7 @@
 "e": 21.36,
 "w": "a",
 "row": 5,
-"line": 23,
+"line": 22,
 "kind": "word",
 "conf": 0.89
 },
@@ -384,7 +357,7 @@
 "e": 21.84,
 "w": "button",
 "row": 5,
-"line": 23,
+"line": 22,
 "kind": "word",
 "conf": 0.88
 },
@@ -393,7 +366,7 @@
 "e": 22.52,
 "w": "nose",
 "row": 5,
-"line": 23,
+"line": 22,
 "kind": "word",
 "conf": 0.93
 },
@@ -402,7 +375,7 @@
 "e": 22.66,
 "w": "and",
 "row": 6,
-"line": 25,
+"line": 24,
 "kind": "word",
 "conf": 0.99
 },
@@ -411,7 +384,7 @@
 "e": 22.84,
 "w": "two",
 "row": 6,
-"line": 25,
+"line": 24,
 "kind": "word",
 "conf": 0.92
 },
@@ -420,7 +393,7 @@
 "e": 23.1,
 "w": "eyes",
 "row": 6,
-"line": 25,
+"line": 24,
 "kind": "word",
 "conf": 0.98
 },
@@ -429,7 +402,7 @@
 "e": 23.38,
 "w": "made",
 "row": 6,
-"line": 25,
+"line": 24,
 "kind": "word",
 "conf": 1.0
 },
@@ -438,7 +411,7 @@
 "e": 23.7,
 "w": "out",
 "row": 6,
-"line": 25,
+"line": 24,
 "kind": "word",
 "conf": 1.0
 },
@@ -447,7 +420,7 @@
 "e": 23.98,
 "w": "of",
 "row": 6,
-"line": 25,
+"line": 24,
 "kind": "word",
 "conf": 1.0
 },
@@ -456,7 +429,7 @@
 "e": 24.62,
 "w": "coal.",
 "row": 6,
-"line": 25,
+"line": 24,
 "kind": "word",
 "conf": 0.61
 },
@@ -465,7 +438,7 @@
 "e": 26.4,
 "w": "Frosty",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.79
 },
@@ -474,7 +447,7 @@
 "e": 26.84,
 "w": "the",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.91
 },
@@ -483,7 +456,7 @@
 "e": 27.14,
 "w": "Snow",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.96
 },
@@ -492,7 +465,7 @@
 "e": 27.58,
 "w": "Man,",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 1.0
 },
@@ -501,7 +474,7 @@
 "e": 28.14,
 "w": "is",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.95
 },
@@ -510,7 +483,7 @@
 "e": 28.22,
 "w": "a",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.97
 },
@@ -519,7 +492,7 @@
 "e": 28.7,
 "w": "fairy",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.75
 },
@@ -528,7 +501,7 @@
 "e": 29.2,
 "w": "tale",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.52
 },
@@ -537,7 +510,7 @@
 "e": 29.4,
 "w": "they",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.95
 },
@@ -546,7 +519,7 @@
 "e": 29.94,
 "w": "say",
 "row": 7,
-"line": 29,
+"line": 28,
 "kind": "word",
 "conf": 0.99
 },
@@ -555,7 +528,7 @@
 "e": 30.72,
 "w": "He",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 0.87
 },
@@ -564,7 +537,7 @@
 "e": 30.94,
 "w": "was",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 1.0
 },
@@ -573,7 +546,7 @@
 "e": 31.34,
 "w": "made",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 1.0
 },
@@ -582,7 +555,7 @@
 "e": 31.46,
 "w": "of",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 1.0
 },
@@ -591,7 +564,7 @@
 "e": 31.86,
 "w": "snow",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 1.0
 },
@@ -600,7 +573,7 @@
 "e": 32.1,
 "w": "but",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 1.0
 },
@@ -609,7 +582,7 @@
 "e": 32.22,
 "w": "the",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 1.0
 },
@@ -618,7 +591,7 @@
 "e": 32.78,
 "w": "children",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 1.0
 },
@@ -627,7 +600,7 @@
 "e": 33.16,
 "w": "know",
 "row": 8,
-"line": 31,
+"line": 30,
 "kind": "word",
 "conf": 0.98
 },
@@ -636,7 +609,7 @@
 "e": 33.4,
 "w": "how",
 "row": 9,
-"line": 33,
+"line": 32,
 "kind": "word",
 "conf": 0.99
 },
@@ -645,7 +618,7 @@
 "e": 33.52,
 "w": "he",
 "row": 9,
-"line": 33,
+"line": 32,
 "kind": "word",
 "conf": 0.96
 },
@@ -654,7 +627,7 @@
 "e": 33.84,
 "w": "came",
 "row": 9,
-"line": 33,
+"line": 32,
 "kind": "word",
 "conf": 1.0
 },
@@ -663,7 +636,7 @@
 "e": 34.02,
 "w": "to",
 "row": 9,
-"line": 33,
+"line": 32,
 "kind": "word",
 "conf": 0.99
 },
@@ -672,7 +645,7 @@
 "e": 34.5,
 "w": "life",
 "row": 9,
-"line": 33,
+"line": 32,
 "kind": "word",
 "conf": 1.0
 },
@@ -681,7 +654,7 @@
 "e": 34.82,
 "w": "one",
 "row": 9,
-"line": 33,
+"line": 32,
 "kind": "word",
 "conf": 1.0
 },
@@ -690,7 +663,7 @@
 "e": 35.22,
 "w": "day.",
 "row": 9,
-"line": 33,
+"line": 32,
 "kind": "word",
 "conf": 1.0
 },
@@ -699,7 +672,7 @@
 "e": 36.18,
 "w": "There",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 0.95
 },
@@ -708,7 +681,7 @@
 "e": 36.58,
 "w": "must",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 0.98
 },
@@ -717,7 +690,7 @@
 "e": 36.84,
 "w": "have",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 0.99
 },
@@ -726,7 +699,7 @@
 "e": 37.12,
 "w": "been",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 1.0
 },
@@ -735,7 +708,7 @@
 "e": 37.5,
 "w": "some",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 1.0
 },
@@ -744,7 +717,7 @@
 "e": 38.14,
 "w": "magic",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 0.94
 },
@@ -753,7 +726,7 @@
 "e": 38.48,
 "w": "in",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 1.0
 },
@@ -762,7 +735,7 @@
 "e": 38.8,
 "w": "that",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 1.0
 },
@@ -771,7 +744,7 @@
 "e": 39.18,
 "w": "old",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 0.95
 },
@@ -780,7 +753,7 @@
 "e": 39.5,
 "w": "silk",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 1.0
 },
@@ -789,7 +762,7 @@
 "e": 39.8,
 "w": "hat",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 0.99
 },
@@ -798,7 +771,7 @@
 "e": 40.06,
 "w": "they",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 0.99
 },
@@ -807,7 +780,7 @@
 "e": 40.8,
 "w": "found,",
 "row": 10,
-"line": 37,
+"line": 36,
 "kind": "word",
 "conf": 0.94
 },
@@ -816,7 +789,7 @@
 "e": 41.54,
 "w": "For",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 0.98
 },
@@ -825,7 +798,7 @@
 "e": 41.84,
 "w": "when",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 0.99
 },
@@ -834,7 +807,7 @@
 "e": 42.14,
 "w": "they",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 1.0
 },
@@ -843,7 +816,7 @@
 "e": 42.52,
 "w": "put",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 1.0
 },
@@ -852,7 +825,7 @@
 "e": 42.8,
 "w": "it",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 1.0
 },
@@ -861,7 +834,7 @@
 "e": 43.16,
 "w": "on",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 1.0
 },
@@ -870,7 +843,7 @@
 "e": 43.52,
 "w": "his",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 0.97
 },
@@ -879,7 +852,7 @@
 "e": 43.86,
 "w": "head",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 0.97
 },
@@ -888,7 +861,7 @@
 "e": 44.04,
 "w": "he",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 1.0
 },
@@ -897,7 +870,7 @@
 "e": 44.46,
 "w": "began",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 1.0
 },
@@ -906,7 +879,7 @@
 "e": 44.68,
 "w": "to",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 1.0
 },
@@ -915,7 +888,7 @@
 "e": 45.28,
 "w": "dance",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 1.0
 },
@@ -924,7 +897,7 @@
 "e": 45.88,
 "w": "around.",
 "row": 11,
-"line": 39,
+"line": 38,
 "kind": "word",
 "conf": 0.95
 },
@@ -933,7 +906,7 @@
 "e": 46.52,
 "w": "Oh,",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 0.47
 },
@@ -942,7 +915,7 @@
 "e": 47.82,
 "w": "Frosty",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 0.6
 },
@@ -951,7 +924,7 @@
 "e": 48.26,
 "w": "the",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 0.98
 },
@@ -960,7 +933,7 @@
 "e": 48.56,
 "w": "Snow",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 0.85
 },
@@ -969,7 +942,7 @@
 "e": 48.96,
 "w": "Man",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 1.0
 },
@@ -978,7 +951,7 @@
 "e": 49.54,
 "w": "was",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 1.0
 },
@@ -987,7 +960,7 @@
 "e": 50.04,
 "w": "alive",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 1.0
 },
@@ -996,7 +969,7 @@
 "e": 50.26,
 "w": "as",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 0.99
 },
@@ -1005,7 +978,7 @@
 "e": 50.42,
 "w": "he",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 0.99
 },
@@ -1014,7 +987,7 @@
 "e": 50.84,
 "w": "could",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 0.98
 },
@@ -1023,7 +996,7 @@
 "e": 51.1,
 "w": "be,",
 "row": 12,
-"line": 43,
+"line": 42,
 "kind": "word",
 "conf": 0.99
 },
@@ -1032,7 +1005,7 @@
 "e": 52.12,
 "w": "And",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 1.0
 },
@@ -1041,7 +1014,7 @@
 "e": 52.24,
 "w": "the",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 0.93
 },
@@ -1050,7 +1023,7 @@
 "e": 52.76,
 "w": "children",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 1.0
 },
@@ -1059,7 +1032,7 @@
 "e": 53.12,
 "w": "say",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 1.0
 },
@@ -1068,7 +1041,7 @@
 "e": 53.3,
 "w": "he",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 1.0
 },
@@ -1077,7 +1050,7 @@
 "e": 53.52,
 "w": "could",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 0.99
 },
@@ -1086,7 +1059,7 @@
 "e": 53.84,
 "w": "laugh",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 0.23
 },
@@ -1095,7 +1068,7 @@
 "e": 54.08,
 "w": "and",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 0.93
 },
@@ -1104,7 +1077,7 @@
 "e": 54.4,
 "w": "play",
 "row": 13,
-"line": 45,
+"line": 44,
 "kind": "word",
 "conf": 1.0
 },
@@ -1113,7 +1086,7 @@
 "e": 54.68,
 "w": "just",
 "row": 14,
-"line": 47,
+"line": 46,
 "kind": "word",
 "conf": 0.98
 },
@@ -1122,7 +1095,7 @@
 "e": 54.78,
 "w": "the",
 "row": 14,
-"line": 47,
+"line": 46,
 "kind": "word",
 "conf": 0.99
 },
@@ -1131,7 +1104,7 @@
 "e": 55.1,
 "w": "same",
 "row": 14,
-"line": 47,
+"line": 46,
 "kind": "word",
 "conf": 1.0
 },
@@ -1140,7 +1113,7 @@
 "e": 55.42,
 "w": "as",
 "row": 14,
-"line": 47,
+"line": 46,
 "kind": "word",
 "conf": 0.99
 },
@@ -1149,7 +1122,7 @@
 "e": 55.64,
 "w": "you",
 "row": 14,
-"line": 47,
+"line": 46,
 "kind": "word",
 "conf": 0.99
 },
@@ -1158,7 +1131,7 @@
 "e": 56.06,
 "w": "and",
 "row": 14,
-"line": 47,
+"line": 46,
 "kind": "word",
 "conf": 0.64
 },
@@ -1167,7 +1140,7 @@
 "e": 56.28,
 "w": "me.",
 "row": 14,
-"line": 47,
+"line": 46,
 "kind": "word",
 "conf": 0.99
 },
@@ -1176,7 +1149,7 @@
 "e": 58.36,
 "w": "Frosty",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.07
 },
@@ -1185,7 +1158,7 @@
 "e": 58.86,
 "w": "the",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.03,
 "est": true
@@ -1195,7 +1168,7 @@
 "e": 59.44,
 "w": "Snow",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.04,
 "est": true
@@ -1205,7 +1178,7 @@
 "e": 59.88,
 "w": "Man,'",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.05,
 "est": true
@@ -1215,7 +1188,7 @@
 "e": 60.02,
 "w": "knew",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.26
 },
@@ -1224,7 +1197,7 @@
 "e": 60.14,
 "w": "the",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.97
 },
@@ -1233,7 +1206,7 @@
 "e": 60.4,
 "w": "sun",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.95
 },
@@ -1242,7 +1215,7 @@
 "e": 60.74,
 "w": "was",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.98
 },
@@ -1251,7 +1224,7 @@
 "e": 61.08,
 "w": "hot",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.99
 },
@@ -1260,7 +1233,7 @@
 "e": 61.38,
 "w": "that",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 0.97
 },
@@ -1269,7 +1242,7 @@
 "e": 61.82,
 "w": "day,",
 "row": 15,
-"line": 51,
+"line": 50,
 "kind": "word",
 "conf": 1.0
 },
@@ -1278,7 +1251,7 @@
 "e": 62.62,
 "w": "So",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 1.0
 },
@@ -1287,7 +1260,7 @@
 "e": 62.76,
 "w": "he",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 0.97
 },
@@ -1296,7 +1269,7 @@
 "e": 63.04,
 "w": "said,",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 1.0
 },
@@ -1305,7 +1278,7 @@
 "e": 63.4,
 "w": "\"Let's",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 0.8
 },
@@ -1314,7 +1287,7 @@
 "e": 63.7,
 "w": "run",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 1.0
 },
@@ -1323,7 +1296,7 @@
 "e": 63.96,
 "w": "and",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 0.99
 },
@@ -1332,7 +1305,7 @@
 "e": 64.1,
 "w": "we'll",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 0.59
 },
@@ -1341,7 +1314,7 @@
 "e": 64.3,
 "w": "have",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 1.0
 },
@@ -1350,7 +1323,7 @@
 "e": 64.62,
 "w": "some",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 1.0
 },
@@ -1359,7 +1332,7 @@
 "e": 64.94,
 "w": "fun",
 "row": 16,
-"line": 53,
+"line": 52,
 "kind": "word",
 "conf": 0.74
 },
@@ -1368,7 +1341,7 @@
 "e": 65.2,
 "w": "now",
 "row": 17,
-"line": 55,
+"line": 54,
 "kind": "word",
 "conf": 0.99
 },
@@ -1377,7 +1350,7 @@
 "e": 65.62,
 "w": "before",
 "row": 17,
-"line": 55,
+"line": 54,
 "kind": "word",
 "conf": 0.97
 },
@@ -1386,7 +1359,7 @@
 "e": 65.9,
 "w": "I",
 "row": 17,
-"line": 55,
+"line": 54,
 "kind": "word",
 "conf": 0.99
 },
@@ -1395,7 +1368,7 @@
 "e": 66.36,
 "w": "melt",
 "row": 17,
-"line": 55,
+"line": 54,
 "kind": "word",
 "conf": 0.96
 },
@@ -1404,7 +1377,7 @@
 "e": 67.0,
 "w": "away.\"",
 "row": 17,
-"line": 55,
+"line": 54,
 "kind": "word",
 "conf": 0.94
 },
@@ -1413,7 +1386,7 @@
 "e": 68.5,
 "w": "Down",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.54
 },
@@ -1422,7 +1395,7 @@
 "e": 68.88,
 "w": "to",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.81
 },
@@ -1431,7 +1404,7 @@
 "e": 69.36,
 "w": "the",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.88
 },
@@ -1440,7 +1413,7 @@
 "e": 70.06,
 "w": "village,",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.95
 },
@@ -1449,7 +1422,7 @@
 "e": 70.54,
 "w": "with",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.84
 },
@@ -1458,7 +1431,7 @@
 "e": 70.7,
 "w": "a",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.01,
 "est": true
@@ -1468,7 +1441,7 @@
 "e": 71.2,
 "w": "broomstick",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.95
 },
@@ -1477,7 +1450,7 @@
 "e": 71.48,
 "w": "in",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.99
 },
@@ -1486,7 +1459,7 @@
 "e": 71.86,
 "w": "his",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.99
 },
@@ -1495,7 +1468,7 @@
 "e": 72.56,
 "w": "hand,",
 "row": 18,
-"line": 59,
+"line": 58,
 "kind": "word",
 "conf": 0.99
 },
@@ -1504,7 +1477,7 @@
 "e": 73.28,
 "w": "Running",
 "row": 19,
-"line": 61,
+"line": 60,
 "kind": "word",
 "conf": 0.97
 },
@@ -1513,7 +1486,7 @@
 "e": 73.52,
 "w": "here",
 "row": 19,
-"line": 61,
+"line": 60,
 "kind": "word",
 "conf": 0.89
 },
@@ -1522,7 +1495,7 @@
 "e": 73.88,
 "w": "and",
 "row": 19,
-"line": 61,
+"line": 60,
 "kind": "word",
 "conf": 0.95
 },
@@ -1531,7 +1504,7 @@
 "e": 74.22,
 "w": "there",
 "row": 19,
-"line": 61,
+"line": 60,
 "kind": "word",
 "conf": 0.97
 },
@@ -1540,7 +1513,7 @@
 "e": 74.5,
 "w": "all",
 "row": 19,
-"line": 61,
+"line": 60,
 "kind": "word",
 "conf": 0.99
 },
@@ -1549,7 +1522,7 @@
 "e": 74.9,
 "w": "around",
 "row": 19,
-"line": 61,
+"line": 60,
 "kind": "word",
 "conf": 0.88
 },
@@ -1558,7 +1531,7 @@
 "e": 75.04,
 "w": "the",
 "row": 19,
-"line": 61,
+"line": 60,
 "kind": "word",
 "conf": 0.94
 },
@@ -1567,7 +1540,7 @@
 "e": 75.58,
 "w": "square,",
 "row": 19,
-"line": 61,
+"line": 60,
 "kind": "word",
 "conf": 0.95
 },
@@ -1576,7 +1549,7 @@
 "e": 75.9,
 "w": "saying",
 "row": 20,
-"line": 63,
+"line": 62,
 "kind": "word",
 "conf": 1.0
 },
@@ -1585,7 +1558,7 @@
 "e": 76.22,
 "w": "\"Catch",
 "row": 20,
-"line": 63,
+"line": 62,
 "kind": "word",
 "conf": 0.94
 },
@@ -1594,7 +1567,7 @@
 "e": 76.36,
 "w": "me",
 "row": 20,
-"line": 63,
+"line": 62,
 "kind": "word",
 "conf": 1.0
 },
@@ -1603,7 +1576,7 @@
 "e": 76.78,
 "w": "if",
 "row": 20,
-"line": 63,
+"line": 62,
 "kind": "word",
 "conf": 1.0
 },
@@ -1612,7 +1585,7 @@
 "e": 77.06,
 "w": "you",
 "row": 20,
-"line": 63,
+"line": 62,
 "kind": "word",
 "conf": 0.99
 },
@@ -1621,7 +1594,7 @@
 "e": 77.72,
 "w": "can.\"",
 "row": 20,
-"line": 63,
+"line": 62,
 "kind": "word",
 "conf": 0.99
 },
@@ -1630,7 +1603,7 @@
 "e": 78.44,
 "w": "He",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.96
 },
@@ -1639,7 +1612,7 @@
 "e": 78.9,
 "w": "led",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.9
 },
@@ -1648,7 +1621,7 @@
 "e": 79.18,
 "w": "them",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.8
 },
@@ -1657,7 +1630,7 @@
 "e": 79.6,
 "w": "down",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.69
 },
@@ -1666,7 +1639,7 @@
 "e": 79.8,
 "w": "the",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.71
 },
@@ -1675,7 +1648,7 @@
 "e": 80.44,
 "w": "streets",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.95
 },
@@ -1684,7 +1657,7 @@
 "e": 80.58,
 "w": "of",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 1.0
 },
@@ -1693,7 +1666,7 @@
 "e": 81.0,
 "w": "town",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 1.0
 },
@@ -1702,7 +1675,7 @@
 "e": 81.32,
 "w": "right",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.92
 },
@@ -1711,7 +1684,7 @@
 "e": 81.54,
 "w": "to",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.99
 },
@@ -1720,7 +1693,7 @@
 "e": 81.88,
 "w": "the",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.94
 },
@@ -1729,7 +1702,7 @@
 "e": 82.58,
 "w": "traffic",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.59
 },
@@ -1738,7 +1711,7 @@
 "e": 83.06,
 "w": "cop,",
 "row": 21,
-"line": 67,
+"line": 66,
 "kind": "word",
 "conf": 0.91
 },
@@ -1747,7 +1720,7 @@
 "e": 84.06,
 "w": "And",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 1.0
 },
@@ -1756,7 +1729,7 @@
 "e": 84.16,
 "w": "he",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 1.0
 },
@@ -1765,7 +1738,7 @@
 "e": 84.56,
 "w": "only",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 1.0
 },
@@ -1774,7 +1747,7 @@
 "e": 85.16,
 "w": "paused",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 0.9
 },
@@ -1783,7 +1756,7 @@
 "e": 85.24,
 "w": "a",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 0.99
 },
@@ -1792,7 +1765,7 @@
 "e": 85.96,
 "w": "moment",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 1.0
 },
@@ -1801,7 +1774,7 @@
 "e": 86.38,
 "w": "when",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 0.99
 },
@@ -1810,7 +1783,7 @@
 "e": 86.68,
 "w": "he",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 0.99
 },
@@ -1819,7 +1792,7 @@
 "e": 87.0,
 "w": "heard",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 0.99
 },
@@ -1828,7 +1801,7 @@
 "e": 87.2,
 "w": "him",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 1.0
 },
@@ -1837,7 +1810,7 @@
 "e": 87.86,
 "w": "holler,",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 0.61
 },
@@ -1846,7 +1819,7 @@
 "e": 88.32,
 "w": "\"Stop!\"",
 "row": 22,
-"line": 69,
+"line": 68,
 "kind": "word",
 "conf": 1.0
 },
@@ -1855,7 +1828,7 @@
 "e": 89.74,
 "w": "Frosty",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1865,7 +1838,7 @@
 "e": 90.13,
 "w": "the",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1875,7 +1848,7 @@
 "e": 90.65,
 "w": "Snow",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1885,7 +1858,7 @@
 "e": 91.04,
 "w": "Man",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1895,7 +1868,7 @@
 "e": 91.43,
 "w": "had",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1905,7 +1878,7 @@
 "e": 91.69,
 "w": "to",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1915,7 +1888,7 @@
 "e": 92.34,
 "w": "hurry",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1925,7 +1898,7 @@
 "e": 92.6,
 "w": "on",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1935,7 +1908,7 @@
 "e": 92.99,
 "w": "his",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1945,7 +1918,7 @@
 "e": 93.38,
 "w": "way,",
 "row": 23,
-"line": 73,
+"line": 72,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1955,7 +1928,7 @@
 "e": 94.04,
 "w": "But",
 "row": 24,
-"line": 75,
+"line": 74,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1965,7 +1938,7 @@
 "e": 94.19,
 "w": "he",
 "row": 24,
-"line": 75,
+"line": 74,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1975,7 +1948,7 @@
 "e": 94.59,
 "w": "waved",
 "row": 24,
-"line": 75,
+"line": 74,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1985,7 +1958,7 @@
 "e": 95.14,
 "w": "good-bye,",
 "row": 24,
-"line": 75,
+"line": 74,
 "kind": "word",
 "est": true,
 "copied": true
@@ -1995,7 +1968,7 @@
 "e": 95.61,
 "w": "saying,",
 "row": 24,
-"line": 75,
+"line": 74,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2005,7 +1978,7 @@
 "e": 95.93,
 "w": "\"Don't",
 "row": 24,
-"line": 75,
+"line": 74,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2015,7 +1988,7 @@
 "e": 96.16,
 "w": "you",
 "row": 24,
-"line": 75,
+"line": 74,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2025,7 +1998,7 @@
 "e": 96.4,
 "w": "cry;",
 "row": 24,
-"line": 75,
+"line": 74,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2035,7 +2008,7 @@
 "e": 96.76,
 "w": "I'll",
 "row": 25,
-"line": 77,
+"line": 76,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2045,7 +2018,7 @@
 "e": 96.96,
 "w": "be",
 "row": 25,
-"line": 77,
+"line": 76,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2055,7 +2028,7 @@
 "e": 97.35,
 "w": "back",
 "row": 25,
-"line": 77,
+"line": 76,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2065,7 +2038,7 @@
 "e": 97.85,
 "w": "again",
 "row": 25,
-"line": 77,
+"line": 76,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2075,7 +2048,7 @@
 "e": 98.24,
 "w": "some",
 "row": 25,
-"line": 77,
+"line": 76,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2085,7 +2058,7 @@
 "e": 98.54,
 "w": "day.\"",
 "row": 25,
-"line": 77,
+"line": 76,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2095,7 +2068,7 @@
 "e": 99.75,
 "w": "Thumpety",
 "row": 26,
-"line": 81,
+"line": 80,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2105,7 +2078,7 @@
 "e": 100.1,
 "w": "thump",
 "row": 26,
-"line": 81,
+"line": 80,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2115,7 +2088,7 @@
 "e": 100.46,
 "w": "thump,",
 "row": 26,
-"line": 81,
+"line": 80,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2125,7 +2098,7 @@
 "e": 101.03,
 "w": "thumpety",
 "row": 26,
-"line": 81,
+"line": 80,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2135,7 +2108,7 @@
 "e": 101.38,
 "w": "thump",
 "row": 26,
-"line": 81,
+"line": 80,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2145,7 +2118,7 @@
 "e": 101.74,
 "w": "thump,",
 "row": 26,
-"line": 81,
+"line": 80,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2155,7 +2128,7 @@
 "e": 102.34,
 "w": "Look",
 "row": 27,
-"line": 83,
+"line": 82,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2165,7 +2138,7 @@
 "e": 102.55,
 "w": "at",
 "row": 27,
-"line": 83,
+"line": 82,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2175,7 +2148,7 @@
 "e": 103.19,
 "w": "Frosty",
 "row": 27,
-"line": 83,
+"line": 82,
 "kind": "word",
 "est": true,
 "copied": true
@@ -2185,162 +2158,212 @@
 "e": 103.4,
 "w": "go.",
 "row": 27,
-"line": 83,
+"line": 82,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
 "t": 104.56,
-"e": 105.1,
+"e": 105.64,
 "w": "Thumpety",
 "row": 28,
-"line": 85,
+"line": 84,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
-"t": 105.1,
-"e": 105.44,
+"t": 105.64,
+"e": 106.31,
 "w": "thump",
 "row": 28,
-"line": 85,
+"line": 84,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
-"t": 105.44,
-"e": 105.78,
+"t": 106.31,
+"e": 106.99,
 "w": "thump,",
 "row": 28,
-"line": 85,
+"line": 84,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
-"t": 105.78,
-"e": 106.32,
+"t": 106.99,
+"e": 108.07,
 "w": "thumpety",
 "row": 28,
-"line": 85,
+"line": 84,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
-"t": 106.32,
-"e": 106.66,
+"t": 108.07,
+"e": 108.75,
 "w": "thump",
 "row": 28,
-"line": 85,
+"line": 84,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
-"t": 106.66,
-"e": 107.0,
+"t": 108.75,
+"e": 109.42,
 "w": "thump,",
 "row": 28,
-"line": 85,
-"kind": "word",
-"est": true,
-"copied": true
-},
-{
-"t": 107.2,
-"e": 107.63,
-"w": "over",
-"row": 29,
-"line": 87,
-"kind": "word",
-"est": true,
-"copied": true
-},
-{
-"t": 107.63,
-"e": 107.95,
-"w": "the",
-"row": 29,
-"line": 87,
-"kind": "word",
-"est": true,
-"copied": true
-},
-{
-"t": 107.95,
-"e": 108.49,
-"w": "hills",
-"row": 29,
-"line": 87,
-"kind": "word",
-"est": true,
-"copied": true
-},
-{
-"t": 108.49,
-"e": 108.7,
-"w": "of",
-"row": 29,
-"line": 87,
-"kind": "word",
-"est": true,
-"copied": true
-},
-{
-"t": 108.7,
-"e": 110.0,
-"w": "snow...Oh...Oh...over",
-"row": 29,
-"line": 87,
+"line": 84,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
 "t": 110.0,
-"e": 110.32,
+"e": 110.53,
+"w": "over",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.53,
+"e": 110.92,
 "w": "the",
 "row": 29,
-"line": 87,
+"line": 86,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
-"t": 110.32,
-"e": 110.86,
+"t": 110.92,
+"e": 111.58,
 "w": "hills",
 "row": 29,
-"line": 87,
+"line": 86,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
-"t": 110.86,
-"e": 111.07,
+"t": 111.58,
+"e": 111.85,
 "w": "of",
 "row": 29,
-"line": 87,
+"line": 86,
 "kind": "word",
 "est": true,
 "copied": true
 },
 {
-"t": 111.07,
-"e": 111.5,
-"w": "snow.",
+"t": 111.85,
+"e": 112.38,
+"w": "over",
 "row": 29,
-"line": 87,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.38,
+"e": 112.77,
+"w": "the",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.77,
+"e": 113.43,
+"w": "hills",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.43,
+"e": 113.7,
+"w": "of",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.7,
+"e": 114.22,
+"w": "over",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.22,
+"e": 114.62,
+"w": "the",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.62,
+"e": 115.28,
+"w": "hills",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.28,
+"e": 115.54,
+"w": "of",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.54,
+"e": 116.07,
+"w": "snow!",
+"row": 29,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.07,
+"e": 116.34,
+"w": "Ho!",
+"row": 29,
+"line": 86,
 "kind": "word",
 "est": true,
 "copied": true
 }
 ],
 "recorded_rows": 23,
-"pacing": "Verse 6 paced like verse 5; ending like the intro"
+"pacing": "Verse 6 paced like verse 5; ending like the intro (its longer last line at the intro's pace per letter)"
 }

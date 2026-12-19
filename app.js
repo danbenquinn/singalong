@@ -355,7 +355,7 @@ function el(tag, cls, text) {
 }
 function chordEl(c) {
   const e = el('span', 'chord', c.name);
-  e.style.left = `calc(10px + ${c.left}ch)`;
+  e.style.left = `${c.left}ch`;   // columns from the row's own left edge (the 10px song padding is already outside the row)
   return e;
 }
 

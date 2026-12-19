@@ -137,7 +137,8 @@ body {
   position: absolute;
   left: 0; right: 56px;
   padding: 0 10px;
-  font-family: ui-monospace, Menlo, Consolas, "Courier New", monospace;
+  /* Courier New everywhere, so a column in the .txt file is a column on screen (chords are placed in ch units) */
+  font-family: "Courier New", Courier, monospace;
   font-size: var(--font-size);
   line-height: 1.25;
   will-change: transform;
@@ -156,6 +157,7 @@ body {
 .chord {
   position: absolute;
   top: 0;
+  font-family: inherit;          /* same face as the lyrics: Courier New bold has the same character width */
   color: var(--chord);
   font-weight: 700;
   line-height: 1;

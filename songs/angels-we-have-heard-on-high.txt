@@ -1,7 +1,7 @@
 title: Angels We Have Heard on High
 artist: Traditional French; trans. James Chadwick (1862)
 key: G
-low: F#4
+low: D4
 high: E5
 tags: xmas
 speed: 6
