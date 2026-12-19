@@ -1,11 +1,10 @@
 title: Jingle Bells
 artist: James Lord Pierpont (1857)
 key: G
-low: 
-high: 
+low: D4
+high: E5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
 G                                            C
