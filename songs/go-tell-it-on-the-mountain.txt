@@ -1,11 +1,10 @@
 title: Go Tell It on the Mountain
 artist: African-American spiritual; John Wesley Work Jr. (1907)
 key: G
-low: 
-high: 
+low: D4
+high: E5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Chorus]
 G                  C   G     D7                 G

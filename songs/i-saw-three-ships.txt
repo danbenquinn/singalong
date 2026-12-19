@@ -1,11 +1,10 @@
 title: I Saw Three Ships
 artist: Traditional English
 key: G
-low: 
-high: 
+low: D4
+high: D5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
   G                    D
@@ -14,7 +13,7 @@ I saw three ships come sailing in
 On Christmas Day, on Christmas Day;
   G                    D
 I saw three ships come sailing in
-   G         D          G
+   G                    D  G
 On Christmas Day in the morning.
 
 [Verse 2]
@@ -24,7 +23,7 @@ And what was in those ships all three,
 On Christmas Day, on Christmas Day?
     G                 D
 And what was in those ships all three,
-   G         D          G
+   G                    D  G
 On Christmas Day in the morning?
 
 [Verse 3]
@@ -34,7 +33,7 @@ Our Savior Christ and his lady,
 On Christmas Day, on Christmas Day;
     G                 D
 Our Savior Christ and his lady,
-   G         D          G
+   G                    D  G
 On Christmas Day in the morning.
 
 [Verse 4]
@@ -44,7 +43,7 @@ Pray, whither sailed those ships all three,
 On Christmas Day, on Christmas Day?
       G                    D
 Pray, whither sailed those ships all three,
-   G         D          G
+   G                    D  G
 On Christmas Day in the morning?
 
 [Verse 5]
@@ -54,7 +53,7 @@ O they sailed into Bethlehem,
 On Christmas Day, on Christmas Day;
   G                D
 O they sailed into Bethlehem,
-   G         D          G
+   G                    D  G
 On Christmas Day in the morning.
 
 [Verse 6]
@@ -64,7 +63,7 @@ And all the bells on earth shall ring,
 On Christmas Day, on Christmas Day;
     G                D
 And all the bells on earth shall ring,
-   G         D          G
+   G                    D  G
 On Christmas Day in the morning.
 
 [Verse 7]
@@ -74,5 +73,5 @@ Then let us all rejoice amain,
 On Christmas Day, on Christmas Day;
      G            D
 Then let us all rejoice amain,
-   G         D          G
+   G                    D  G
 On Christmas Day in the morning.

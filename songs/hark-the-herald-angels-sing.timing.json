@@ -4,9 +4,9 @@
 "title": "Hark the Herald Angels Sing",
 "recording": "hark-the-herald-angels-sing.m4a",
 "engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
-"created": "2026-12-03T18:26:16",
+"created": "2026-12-19T14:10:17",
 "duration": 122.24,
-"lyrics": "967b7fc77cb3",
+"lyrics": "427dad46cdd3",
 "edited": [],
 "slots": [
 {
@@ -237,7 +237,7 @@
 {
 "t": 20.1,
 "e": 20.72,
-"w": "rise_",
+"w": "rise",
 "row": 2,
 "line": 15,
 "kind": "word",
@@ -718,7 +718,7 @@
 "row": 7,
 "line": 26,
 "kind": "word",
-"conf": 0.54
+"conf": 0.55
 },
 {
 "t": 61.58,
@@ -808,7 +808,7 @@
 "row": 8,
 "line": 28,
 "kind": "word",
-"conf": 0.89
+"conf": 0.9
 },
 {
 "t": 68.9,
@@ -1353,7 +1353,7 @@
 {
 "t": 109.92,
 "e": 110.3,
-"w": "Give",
+"w": "give",
 "row": 13,
 "line": 39,
 "kind": "word",
@@ -1485,5 +1485,6 @@
 "kind": "word",
 "conf": 0.93
 }
-]
+],
+"pacing": "whole song recorded"
 }
