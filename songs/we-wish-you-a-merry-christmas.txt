@@ -1,11 +1,10 @@
 title: We Wish You a Merry Christmas
 artist: Traditional English
 key: G
-low: 
-high: 
+low: D4
+high: D5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
    G                C             A7               D
@@ -16,7 +15,7 @@ We wish you a merry Christmas and a happy New Year.
 [Chorus]
      G          D        A7           D
 Good tidings we bring to you and your kin;
-   G                Em              C     D7  G
+   G                D               C     D7  G
 We wish you a merry Christmas and a happy New Year.
 
 [Verse 2]

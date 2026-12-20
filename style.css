@@ -153,6 +153,7 @@ body {
   white-space: pre;          /* keep the spaces exactly as typed, monospace alignment depends on it */
 }
 .row.no-chords { padding-top: 0.25em; min-height: 1.5em; }
+.row.cont { min-height: 1.2em; }   /* chords wrapped onto their own row because they ran past the screen edge */
 
 .chord {
   position: absolute;
@@ -242,3 +243,30 @@ body {
   #speed { min-width: 50px; }
   #speed-value { min-width: 28px; }
 }
+
+/* ---------- Share (leader) / follow (followers) ---------- */
+#tools #share { width: auto; padding: 0 10px; font-size: 14px; }
+#tools #share.on { background: var(--mma-green); border-color: var(--mma-green); color: #000; }
+#share-panel { position: fixed; inset: 0; z-index: 15; background: rgba(0,0,0,0.92);
+               display: flex; align-items: center; justify-content: center; }
+#share-panel[hidden] { display: none; }
+#share-box { display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(360px, 88vw); }
+#share-title { font-size: 22px; font-weight: 600; }
+#qr { background: #fff; border-radius: 12px; padding: 10px; width: min(320px, 80vw); aspect-ratio: 1; color: #000;
+      display: flex; align-items: center; justify-content: center; text-align: center; }
+#qr svg { width: 100%; height: 100%; }
+#share-link { color: var(--dim); font-size: 13px; word-break: break-all; text-align: center; user-select: text; -webkit-user-select: text; }
+#share-count { color: var(--mma-green); font-size: 15px; min-height: 1.2em; }
+#share-buttons { display: flex; gap: 10px; }
+#share-buttons button { font-size: 16px; padding: 10px 16px; border-radius: 10px; border: 1px solid var(--support);
+                        background: #1a1a1f; color: var(--fg); }
+#share-buttons #share-close { background: var(--mma-blue); border-color: var(--mma-blue); color: #fff; }
+
+/* A follower sees lyrics and chords only: no controls row, no play button, no song picker, no Share */
+body.follower #controls, body.follower #sidebar, body.follower #share { display: none; }
+body.follower #open-picker { pointer-events: none; }
+body.follower #song { right: 0; }
+#follow-status { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%);
+                 z-index: 12; background: #1a1a1f; color: var(--fg); border: 1px solid var(--support);
+                 border-radius: 20px; padding: 8px 16px; font-size: 15px; white-space: nowrap; }
+#follow-status[hidden] { display: none; }

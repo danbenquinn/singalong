@@ -1,13 +1,13 @@
 title: Rudolph the Red-Nosed Reindeer
 artist: Johnny Marks
 key: C
-low: 
-high: 
+low: D4
+high: D5
 tags: xmas
 speed: 6
-# key guessed from the last chord; fill in low/high
+# key guessed from the last chord
 ---
-F          Em7        Dm7         C
+         F          Em7        Dm7         C
 You know Dasher and Dancer and Prancer and Vixen
 F         Em7       Dm7        C
 Comet and Cupid and Donner and Blitzen

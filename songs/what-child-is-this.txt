@@ -1,11 +1,10 @@
 title: What Child Is This
 artist: William Chatterton Dix (lyrics, 1865); tune "Greensleeves"
 key: Em
-low: 
-high: 
+low: B3
+high: D5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
      Em                  D                C             B7

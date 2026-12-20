@@ -1,11 +1,10 @@
 title: Silent Night
 artist: Joseph Mohr (lyrics, 1818) & Franz Gruber (music)
 key: A
-low: 
-high: 
+low: A3
+high: D5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
 A

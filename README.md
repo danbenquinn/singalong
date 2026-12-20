@@ -140,3 +140,18 @@ songs).
 Open a terminal in this folder, run `python3 -m http.server 8000`, then visit http://localhost:8000 in
 Chrome. (Opening index.html directly from Finder does not work: browsers refuse to read the song files
 from a `file://` page.) Wake lock and the microphone only work on the real HTTPS site.
+
+## Sharing (leader and followers)
+
+Tap **Share** (top right) to show a QR code. Anyone who scans it opens the site as a **follower**:
+lyrics and chords only, no controls, no password. Everything you do (song, key, capo, Timed/Even,
+speed, play/pause, dragging) is mirrored on their screens. Followers can still change their own text
+size with − / +. The button shows how many phones are following; **Stop sharing** ends it, and
+followers are told. Opening the Share panel pauses playback.
+
+How it works: your phone sends its state a few times a second over a Supabase realtime broadcast
+channel (the classes site's project and public key; nothing is stored). Followers already have the
+songs and timing files, so they scroll on their own and only correct towards your position, by word,
+which is why their text size can differ. Everyone needs internet for sharing; solo use still works
+offline. To test on one computer without Supabase, add `&local` to the address and open the follow
+link in another tab of the same browser.

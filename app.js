@@ -136,13 +136,30 @@ function numberToPitch(n, useFlats) {
   return spell(n % 12, useFlats) + (Math.floor(n / 12) - 1);
 }
 
-// Shift one chord symbol by `semis`, spelling the result for the target key. Handles Am7, Dsus4, G/B.
-function transposeChord(name, semis, useFlats) {
+// Move one note name by `semis` semitones and `letters` letter names (key G → D: 7 semitones, 3 letters). Moving by letters as well keeps each chord's spelling relative to
+// the key: Eb in G becomes Bb in D, never A#. Falls back to the key's sharps/flats when the letter move
+// would need a double sharp or flat.
+const LETTERS = 'CDEFGAB';
+function moveNote(note, semis, letters, useFlats) {
+  const target = (noteToIndex(note) + semis + 1200) % 12;
+  if (letters === null) return spell(target, useFlats);
+  const letter = LETTERS[(LETTERS.indexOf(note[0]) + letters + 700) % 7];
+  let acc = (target - NOTE_INDEX[letter] + 1200) % 12;
+  if (acc > 6) acc -= 12;
+  if (acc === 0) return letter;
+  if (acc === 1) return letter + '#';
+  if (acc === -1) return letter + 'b';
+  return spell(target, useFlats);
+}
+// Shift one chord symbol by `semis` (and `letters`, see moveNote), for the target key. Handles Am7, Dsus4, G/B.
+// With no shift at all the chord is shown exactly as typed.
+function transposeChord(name, semis, useFlats, letters = null) {
+  if (semis === 0 && letters === 0) return name;
   const core = chordCore(name);                          // "(Gm" → "Gm": parentheses stay where they are
   const m = core.match(/^([A-G][#b]?)([^/]*)(?:\/([A-G][#b]?))?$/);
   if (!m) return name;                                   // N.C., |, x3 etc. pass through
-  let out = spell(noteToIndex(m[1]) + semis, useFlats) + m[2];
-  if (m[3]) out += '/' + spell(noteToIndex(m[3]) + semis, useFlats);
+  let out = moveNote(m[1], semis, letters, useFlats) + m[2];
+  if (m[3]) out += '/' + moveNote(m[3], semis, letters, useFlats);
   return name.match(/^\(*/)[0] + out + name.match(/\)*$/)[0];
 }
 
@@ -178,6 +195,7 @@ function rangeText(meta, semis, useFlats) {
 
 let currentSemis = 0;      // transposition in semitones from the song's written key
 let currentFlats = false;  // spell with flats (true) or sharps (false) in the current key
+let currentLetters = 0;    // letter names from the written key's tonic to the shown key's (G → D: 3)
 let wordCount = 0;         // total number of words (progress-pointer stops) in the song
 let rowEls = [];           // one entry per screen row: {el, firstWord, lastWord}
 let wordTexts = [];        // for each word: its text as typed ('' for instrumental rows) — checked against the timing file
@@ -230,6 +248,56 @@ function placeChords(chords, rowStart, rowEnd, rangeStart = rowStart) {
   return placed;
 }
 
+// Chords typed past the end of the lyric hang off the last row. If they would run off the side of the
+// screen, start the last row at a later space so they fit (whatever still doesn't fit wraps, see wrapChords).
+function fitTrailingChords(rows, text, chords, maxCols) {
+  const last = rows[rows.length - 1];
+  const reach = Math.max(0, ...chords.filter(c => c.col >= last.start).map(c => c.col + c.name.length));
+  if (reach - last.start <= maxCols) return rows;
+  for (let s = last.start + 1; s < text.length; s++) {
+    if (text[s] !== ' ') continue;
+    let next = s;
+    while (text[next] === ' ') next++;
+    if (next >= text.length) break;
+    if (reach - next <= maxCols) {
+      rows[rows.length - 1] = { start: last.start, end: s };
+      rows.push({ start: next, end: text.length });
+      break;
+    }
+  }
+  return rows;
+}
+
+// Split placed chords [{left, name}] into the ones that fit on the row and rows of the rest, each of those
+// starting at the left edge. A parenthesised group and its "x3" never split.
+function wrapChords(placed, maxCols) {
+  const units = [];
+  for (let i = 0; i < placed.length; i++) {
+    const u = [placed[i]];
+    if (placed[i].name.startsWith('(') && !placed[i].name.endsWith(')'))
+      while (i + 1 < placed.length && !u[u.length - 1].name.endsWith(')')) u.push(placed[++i]);
+    while (i + 1 < placed.length && REPEAT_RE.test(placed[i + 1].name)) u.push(placed[++i]);
+    units.push(u);
+  }
+  const end = u => u[u.length - 1].left + u[u.length - 1].name.length;
+  const first = units.findIndex(u => end(u) > maxCols);
+  if (first < 0) return { fit: placed, more: [] };
+  const fit = units.slice(0, first).flat(), more = [];
+  let line = null, offset = 0;
+  for (const u of units.slice(first)) {
+    if (!line || end(u) - offset > maxCols) { line = []; more.push(line); offset = u[0].left; }
+    for (const c of u) line.push({ left: c.left - offset, name: c.name });
+  }
+  return { fit, more };
+}
+function addChordRows(container, more) {      // the wrapped chords: chord-only rows, not stops for the pointer
+  for (const line of more) {
+    const row = el('div', 'row instr cont');
+    for (const c of line) row.appendChild(chordEl(c));
+    container.appendChild(row);
+  }
+}
+
 function renderSong(song) {
   const container = document.getElementById('song');
   container.innerHTML = '';
@@ -246,12 +314,13 @@ function renderSong(song) {
     if (b.type === 'label') { container.appendChild(el('div', 'label', b.text)); continue; }
 
     // Chords as displayed in the current key (columns unchanged: alignment is by column, not by text)
-    const chords = b.chords.map(c => ({ col: c.col, name: transposeChord(c.name, currentSemis, currentFlats) }));
+    const chords = b.chords.map(c => ({ col: c.col, name: transposeChord(c.name, currentSemis, currentFlats, currentLetters) }));
 
     if (b.text === '') {
       // Chords only: an instrumental row. It counts as one "word" so the pointer can pass through it.
       const row = el('div', 'row instr' + (b.instrumental ? ' instrumental' : ''));
-      for (const c of placeChords(chords, 0, Infinity)) row.appendChild(chordEl(c));
+      const wrapped = wrapChords(placeChords(chords, 0, Infinity), maxCols);
+      for (const c of wrapped.fit) row.appendChild(chordEl(c));
       if (b.instrumental) row.appendChild(el('span', 'instr-label', '[Instrumental]'));
       row.dataset.i = wordCount;
       rowEls.push({ el: row, firstWord: wordCount, lastWord: wordCount, line: lineWords.length });
@@ -260,11 +329,12 @@ function renderSong(song) {
       wordTexts.push(b.instrumental ? '[Instrumental]' : '');
       wordCount++;
       container.appendChild(row);
+      addChordRows(container, wrapped.more);
       continue;
     }
 
     // Chords that sit past the end of the lyric text belong to the last row
-    const rows = wrapLine(b.text, maxCols);
+    const rows = fitTrailingChords(wrapLine(b.text, maxCols), b.text, chords, maxCols);
     const lineIdx = lineWords.length; lineWords.push(0);
     lineChords.push({ n: chordCount(b.chords), lyric: !isDirection(b.text) });
     for (let r = 0; r < rows.length; r++) {
@@ -272,19 +342,28 @@ function renderSong(song) {
       const end = (r === rows.length - 1) ? Infinity : rows[r].end;
       const row = el('div', 'row' + (chords.length ? '' : ' no-chords'));
       const rangeStart = (r === 0) ? 0 : rows[r - 1].end;   // chords typed over the wrap space move down too
-      for (const c of placeChords(chords, start, end, rangeStart)) row.appendChild(chordEl(c));
+      const wrapped = wrapChords(placeChords(chords, start, end, rangeStart), maxCols);
+      for (const c of wrapped.fit) row.appendChild(chordEl(c));
 
-      // Lyric text: each word in its own span
+      // Lyric text: each word in its own span. A word too long for one row is broken across rows; its
+      // pieces stay one word (one pointer stop, one timing slot), so the count matches the timing file.
       const segment = b.text.slice(start, rows[r].end);
-      const firstWord = wordCount;
+      const continues = r > 0 && start === rows[r - 1].end && start > 0 && /\S/.test(b.text[start - 1]);
+      const firstWord = continues ? wordCount - 1 : wordCount;
       const re = /(\S+)|(\s+)/g;
       let m;
       while ((m = re.exec(segment)) !== null) {
-        if (m[1]) {
+        if (m[1] && continues && m.index === 0) {
+          const w = el('span', 'w', m[1]);
+          w.dataset.i = wordCount - 1;
+          row.appendChild(w);
+        } else if (m[1]) {
           const w = el('span', 'w', m[1]);
           w.dataset.i = wordCount++;
           wordLine.push(lineIdx); lineWords[lineIdx]++;
-          wordTexts.push(m[1]);
+          const abs = start + m.index;
+          const sp = b.text.slice(abs).search(/\s/);
+          wordTexts.push(sp < 0 ? b.text.slice(abs) : b.text.slice(abs, abs + sp));   // the whole word
           row.appendChild(w);
         } else {
           row.appendChild(document.createTextNode(m[2]));
@@ -292,6 +371,7 @@ function renderSong(song) {
       }
       rowEls.push({ el: row, firstWord, lastWord: Math.max(firstWord, wordCount - 1), line: lineIdx });
       container.appendChild(row);
+      addChordRows(container, wrapped.more);
     }
   }
   computeLeadIn();
@@ -465,7 +545,8 @@ function prevLine() {
    is down; a flick on the lyrics coasts to a stop.
    ===================================================================== */
 
-let speedMultiplier = 1;           // 0 … 2, the slider position
+const DEFAULT_SPEED = 0.9;         // every song starts at 0.9× (the recordings run a little fast)
+let speedMultiplier = DEFAULT_SPEED; // 0 … 2, the slider position
 let playing = false;               // the play/pause button; the page loads paused at 1×
 let lastTick = null;
 let dragging = false;              // finger on the bar or the lyrics
@@ -535,6 +616,7 @@ function tick(now) {
       if (progress >= wordCount) setPlaying(false);
     }
     drawScroll(dt);
+    sendState(false);
   }
   lastTick = now;
   requestAnimationFrame(tick);
@@ -651,6 +733,8 @@ function soundingHome(song) {          // the key the song sounds in as written 
 }
 // Semitones to shift the written chords for sounding key k and capo c
 function chordShift(song, k, c) { return writtenCapo(song) + semitonesBetween(soundingHome(song), k) - c; }
+// Letter names from the written key's tonic to the shapes' key: G → D is 3 (G A B C D), G → F# is 6
+function letterShift(song, k, c) { return (LETTERS.indexOf(shapeKey(song, k, c)[0]) - LETTERS.indexOf(keyRoot(song.meta.key)[0]) + 7) % 7; }
 function shapeKey(song, k, c) { return KEYS[(noteToIndex(k) - c + 12) % 12]; }   // the key the shapes are in
 
 // "Am7" → "Am", "D7" → "D", "G/B" → "G", "Dsus4" → "D": the root, and m if minor
@@ -662,7 +746,7 @@ function hardChordCount(song, k, c) {  // distinct chords outside BASIC_CHORDS a
   const shift = chordShift(song, k, c), flats = FLAT_KEYS.has(shapeKey(song, k, c));
   const hard = new Set();
   for (const b of song.blocks) for (const ch of (b.chords || [])) {
-    const f = basicForm(chordCore(transposeChord(ch.name, shift, flats)));
+    const f = basicForm(chordCore(transposeChord(ch.name, shift, flats, letterShift(song, k, c))));
     if (f && !BASIC_CHORDS.has(f)) hard.add(f);
   }
   return hard.size;
@@ -717,6 +801,7 @@ function applyKey() {
   const c = Number(capoSel.value) || 0;
   currentSemis = chordShift(currentSong, k, c);
   currentFlats = FLAT_KEYS.has(shapeKey(currentSong, k, c));
+  currentLetters = letterShift(currentSong, k, c);
   try {
     localStorage.setItem('soundKey:' + currentSong.file, k);
     localStorage.setItem('capo:' + currentSong.file, String(c));
@@ -878,7 +963,7 @@ async function loadSong(filename) {
   try { preferEven = localStorage.getItem('pace:' + filename) === 'even'; } catch (e) { preferEven = false; }
   progress = 0;
   flingVelocity = 0;
-  setSpeed(1);
+  setSpeed(DEFAULT_SPEED);
   setPlaying(false);
   try { localStorage.setItem('lastSong', filename); } catch (e) {}
   document.getElementById('title').textContent = currentSong.meta.title || filename;
@@ -889,10 +974,207 @@ async function loadSong(filename) {
   keepAwake();
 }
 
+
+/* =====================================================================
+   7. SHARE / FOLLOW
+   The leader taps Share: a QR code for ?follow=<code> appears. Phones that open it are followers:
+   lyrics and chords only, no controls, no password. The leader's phone sends its state (song, key,
+   capo, Timed/Even, speed, playing, word position) a few times a second over a Supabase realtime
+   broadcast channel (the same project and public key as the classes site; nothing is stored).
+   Followers have the same song and timing files, so they scroll on their own and only correct
+   towards the leader's position. Sync is by word, so each phone can use its own text size.
+   Add &local to both addresses to test on one computer without Supabase (BroadcastChannel).
+   ===================================================================== */
+
+const SUPABASE_URL = 'https://rdbacwwbeyeqdkswwvjt.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_IQNxMMynit0aWtOS3tjiRQ_h5sNo159';
+const SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js';
+const QR_JS = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js';
+const PAGE_PARAMS = new URLSearchParams(location.search);
+const FOLLOW = PAGE_PARAMS.get('follow');            // a follower's room code, or null on the leader's phone
+const LOCAL_SYNC = PAGE_PARAMS.has('local');
+
+let room = null;            // {send, close} while sharing (leader) or following
+let shareCode = null;
+let followers = 0;
+
+function loadScript(src) {
+  return new Promise((resolve, reject) => {
+    const sc = document.createElement('script');
+    sc.src = src; sc.onload = resolve; sc.onerror = () => reject(new Error('Could not load ' + src));
+    document.head.appendChild(sc);
+  });
+}
+
+// One channel per code. onMessage(msg); onPeers(number of other phones); onStatus('live'|'lost')
+async function openRoom(code, role, onMessage, onPeers, onStatus) {
+  const me = Math.random().toString(36).slice(2);
+  if (LOCAL_SYNC) {
+    const bc = new BroadcastChannel('singalong-' + code);
+    bc.onmessage = e => onMessage(e.data);
+    onStatus('live');
+    return { send: m => bc.postMessage(m), close: () => bc.close() };
+  }
+  if (!window.supabase) await loadScript(SUPABASE_JS);
+  const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, { realtime: { params: { eventsPerSecond: 20 } } });
+  const ch = client.channel('singalong-' + code, { config: { broadcast: { self: false, ack: false }, presence: { key: me } } });
+  ch.on('broadcast', { event: 'msg' }, ({ payload }) => onMessage(payload));
+  ch.on('presence', { event: 'sync' }, () => {
+    const st = ch.presenceState();
+    onPeers(Object.keys(st).filter(k => k !== me && st[k][0] && st[k][0].role !== role).length);
+  });
+  return new Promise((resolve, reject) => {
+    ch.subscribe(async status => {
+      if (status === 'SUBSCRIBED') {
+        await ch.track({ role });
+        onStatus('live');
+        resolve({ send: m => ch.send({ type: 'broadcast', event: 'msg', payload: m }),
+                  close: async () => { try { await ch.untrack(); await client.removeChannel(ch); } catch (e) {} } });
+      } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
+        onStatus('lost');
+        reject(new Error('Could not connect (' + status + ')'));
+      }
+    });
+  });
+}
+
+// ---------- Leader ----------
+function followUrl() {
+  return location.origin + location.pathname + '?follow=' + shareCode + (LOCAL_SYNC ? '&local' : '');
+}
+function leaderState() {
+  return { song: currentSong ? currentSong.file : null, key: document.getElementById('key').value,
+           capo: Number(document.getElementById('capo').value) || 0, even: preferEven, speed: speedMultiplier,
+           playing, p: progress, at: Date.now() };
+}
+let lastSent = 0, lastSig = '', lastSentP = 0;
+function sendState(force) {            // called every frame by tick(); sends only when it should
+  if (!room || FOLLOW || !currentSong) return;
+  const st = leaderState();
+  const sig = [st.song, st.key, st.capo, st.even, st.speed, st.playing].join('|');
+  const now = performance.now();
+  const moved = Math.abs(st.p - lastSentP) > 0.05;
+  if (force || sig !== lastSig || (moved && now - lastSent > (playing ? 250 : 120)) || now - lastSent > 2000) {
+    room.send(st); lastSent = now; lastSig = sig; lastSentP = st.p;
+  }
+}
+function updateShareButton() {
+  const b = document.getElementById('share');
+  b.textContent = room ? (followers ? 'Sharing · ' + followers : 'Sharing') : 'Share';
+  b.classList.toggle('on', !!room);
+  document.getElementById('share-count').textContent = room
+    ? (followers === 1 ? '1 phone following' : followers + ' phones following') : 'Connecting…';
+}
+async function showSharePanel() {
+  document.getElementById('share-panel').hidden = false;
+  setPlaying(false);
+  if (!room) {
+    try { shareCode = sessionStorage.getItem('shareCode'); } catch (e) {}
+    if (!shareCode) {
+      shareCode = Array.from({ length: 5 }, () => 'abcdefghjkmnpqrstuvwxyz23456789'[Math.floor(Math.random() * 31)]).join('');
+      try { sessionStorage.setItem('shareCode', shareCode); } catch (e) {}
+    }
+    updateShareButton();
+    try {
+      room = await openRoom(shareCode, 'leader',
+        m => { if (m && m.hello) sendState(true); },
+        n => { followers = n; updateShareButton(); },
+        st => { if (st === 'lost') document.getElementById('share-count').textContent = 'Connection lost — tap Stop and Share again'; });
+    } catch (e) {
+      document.getElementById('share-count').textContent = 'Could not connect: ' + e.message;
+      room = null; return;
+    }
+    updateShareButton();
+    sendState(true);
+  }
+  const url = followUrl();
+  document.getElementById('share-link').textContent = url.replace(/^https?:\/\//, '');
+  try {
+    if (!window.qrcode) await loadScript(QR_JS);
+    const qr = window.qrcode(0, 'M');
+    qr.addData(url); qr.make();
+    document.getElementById('qr').innerHTML = qr.createSvgTag({ cellSize: 8, margin: 2, scalable: true });
+  } catch (e) { document.getElementById('qr').textContent = 'QR code unavailable offline — use the link'; }
+}
+async function stopSharing() {
+  if (room) { try { room.send({ bye: true }); } catch (e) {} await room.close(); }
+  room = null; followers = 0; shareCode = null;
+  try { sessionStorage.removeItem('shareCode'); } catch (e) {}
+  updateShareButton();
+  document.getElementById('share-panel').hidden = true;
+}
+
+// ---------- Follower ----------
+let leaderSeen = false, pendingState = null, applyingState = false;
+function setFollowStatus(text) {
+  const el = document.getElementById('follow-status');
+  el.textContent = text; el.hidden = !text;
+}
+async function applyLeader(m) {
+  pendingState = m;
+  if (applyingState) return;
+  applyingState = true;
+  try {
+    while (pendingState) {
+      const st = pendingState; pendingState = null;
+      if (!st.song) continue;
+      if (!currentSong || currentSong.file !== st.song) await loadSong(st.song);
+      const keySel = document.getElementById('key'), capoSel = document.getElementById('capo');
+      if (keySel.value !== st.key || (Number(capoSel.value) || 0) !== st.capo || preferEven !== st.even) {
+        preferEven = st.even;
+        keySel.value = st.key;
+        capoSel.value = String(st.capo);
+        applyKey();
+      }
+      if (speedMultiplier !== st.speed) setSpeed(st.speed);
+      playing = st.playing;
+      let target = st.p;                     // where the leader is now, allowing for the message's trip
+      if (st.playing && scrollMap) {
+        const lag = Math.min(1, Math.max(0, (Date.now() - st.at) / 1000));
+        target = progressAtTime(songTime(st.p) + lag * st.speed);
+      }
+      const d = target - progress;
+      setProgress(!st.playing || Math.abs(d) > 3 ? target : progress + d * 0.5);
+      if (pendingState === null) setFollowStatus('');
+    }
+  } catch (e) {
+    setFollowStatus('Could not load the song: ' + e.message);
+  } finally { applyingState = false; }
+}
+async function startFollowing() {
+  document.body.classList.add('follower');
+  document.getElementById('title').textContent = 'Waiting for the leader…';
+  setFollowStatus('Connecting…');
+  try {
+    room = await openRoom(FOLLOW, 'follower',
+      m => {
+        if (!m || m.hello) return;
+        if (m.bye) { playing = false; setFollowStatus('The leader stopped sharing'); return; }
+        leaderSeen = true; applyLeader(m);
+      },
+      n => { if (leaderSeen && n === 0) setFollowStatus('Leader not connected'); },
+      st => { if (st === 'lost') setFollowStatus('Connection lost — reload to rejoin'); });
+    setFollowStatus('Waiting for the leader…');
+    room.send({ hello: true });
+  } catch (e) {
+    setFollowStatus('Could not connect: ' + e.message);
+  }
+}
+
 async function start() {
   document.documentElement.style.setProperty('--font-size', getFontSize() + 'px');
   // Offline support: the service worker (sw.js) keeps a copy of the site and every song on the phone
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+  if (FOLLOW) {                       // a follower: no password, no controls; the leader picks everything
+    setSpeed(DEFAULT_SPEED);
+    requestAnimationFrame(tick);
+    document.getElementById('font-minus').addEventListener('click', () => setFontSize(getFontSize() - 2));
+    document.getElementById('font-plus').addEventListener('click', () => setFontSize(getFontSize() + 2));
+    window.addEventListener('resize', () => { if (currentSong) { renderSong(currentSong); setProgress(progress); } });
+    await startFollowing();
+    return;
+  }
   await unlock();
 
   // Which song? ?song=file.txt in the address, otherwise the first one in the index.
@@ -926,11 +1208,14 @@ async function start() {
   document.getElementById('play').addEventListener('click', togglePause);
   document.getElementById('pace').addEventListener('click', ev => { togglePace(); ev.target.blur(); });   // blur: pedal keys
   setupPicker();
-  setSpeed(1);
+  setSpeed(DEFAULT_SPEED);
   setPlaying(false);
   requestAnimationFrame(tick);
   document.getElementById('font-minus').addEventListener('click', () => setFontSize(getFontSize() - 2));
   document.getElementById('font-plus').addEventListener('click', () => setFontSize(getFontSize() + 2));
+  document.getElementById('share').addEventListener('click', showSharePanel);
+  document.getElementById('share-close').addEventListener('click', () => { document.getElementById('share-panel').hidden = true; });
+  document.getElementById('share-stop').addEventListener('click', stopSharing);
 
   // Re-wrap when the phone rotates
   window.addEventListener('resize', () => { if (currentSong) { renderSong(currentSong); setProgress(progress); } });

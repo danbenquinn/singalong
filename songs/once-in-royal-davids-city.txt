@@ -1,11 +1,10 @@
 title: Once in Royal David's City
 artist: Cecil Frances Alexander (lyrics, 1848) & Henry Gauntlett (music, 1849)
 key: G
-low: 
-high: 
+low: D4
+high: E5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
 G             D7      G    C       G     D7     G

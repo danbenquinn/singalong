@@ -1,20 +1,20 @@
 title: Twelve Days of Christmas
 artist: Frederic Austin (music, 1909) & Unknown (lyrics)
 key: C
-low: 
-high: 
+low: G3
+high: A4
 tags: xmas
 speed: 6
-# key guessed from the last chord; fill in low/high · written out in full (was shorthand) for continuous scrolling
+# key guessed from the last chord · written out in full (was shorthand) for continuous scrolling
 ---
 [Day 1]
-       C            Am                 Dm           C
+       C            Am            Dm                C
 On the first day of Christmas, my true love gave to me
   C F       C    G    C
 A partridge in a pear tree.
 
 [Day 2]
-       C             Am                 Dm           C
+       C             Am            Dm                C
 On the second day of Christmas, my true love gave to me
 G7
 Two turtle doves, and
@@ -22,7 +22,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 3]
-       C            Am                 Dm           C
+       C            Am            Dm                C
 On the third day of Christmas, my true love gave to me
 G7
 Three French hens,
@@ -31,7 +31,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 4]
-       C             Am                 Dm           C
+       C             Am            Dm                C
 On the fourth day of Christmas, my true love gave to me
 G7
 Four calling birds,
@@ -41,7 +41,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 5]
-       C            Am                 Dm           C
+       C            Am            Dm                C
 On the fifth day of Christmas, my true love gave to me
 C    D7       G7
 Five go-olden rings,
@@ -55,7 +55,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 6]
-       C            Am                 Dm           C
+       C            Am            Dm                C
 On the sixth day of Christmas, my true love gave to me
 G7
 Six geese a’laying,
@@ -71,7 +71,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 7]
-       C              Am                 Dm           C
+       C              Am            Dm                C
 On the seventh day of Christmas, my true love gave to me
 G7
 Seven swans a’swimming,
@@ -88,7 +88,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 8]
-       C             Am                 Dm           C
+       C             Am            Dm                C
 On the eighth day of Christmas, my true love gave to me
 G7
 Eight maids a’milking,
@@ -106,7 +106,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 9]
-       C            Am                 Dm           C
+       C            Am            Dm                C
 On the ninth day of Christmas, my true love gave to me
 G7
 Nine ladies dancing,
@@ -125,7 +125,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 10]
-       C            Am                 Dm           C
+       C            Am            Dm                C
 On the tenth day of Christmas, my true love gave to me
 G7
 Ten lords a’leaping,
@@ -145,7 +145,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 11]
-       C               Am                 Dm           C
+       C               Am            Dm                C
 On the eleventh day of Christmas, my true love gave to me
 G7
 Eleven pipers piping,
@@ -166,7 +166,7 @@ Two turtle doves, and
 A partridge in a pear tree.
 
 [Day 12]
-       C              Am                 Dm           C
+       C              Am            Dm                C
 On the twelfth day of Christmas, my true love gave to me
 G7
 Twelve drummers drumming,

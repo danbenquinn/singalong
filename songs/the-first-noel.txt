@@ -1,11 +1,10 @@
 title: The First Noel
 artist: Traditional English
 key: D
-low: 
-high: 
+low: D4
+high: F#5
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
     D       A      G         D

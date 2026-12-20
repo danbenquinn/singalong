@@ -10,7 +10,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#101418">
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="style.css?v=1797710056">
+  <link rel="stylesheet" href="style.css?v=1797785838">
 </head>
 <body>
 
@@ -20,6 +20,7 @@
       <span id="title">Loading…</span><span id="artist"></span>
     </button>
     <div id="tools">
+      <button id="share" title="Share: show a QR code that others can scan to follow along">Share</button>
       <button id="font-minus" title="Smaller text">−</button>
       <button id="font-plus" title="Larger text">+</button>
     </div>
@@ -31,7 +32,7 @@
     <select id="key" title="Key it sounds in (melody range)"></select>
     <select id="capo" title="Capo: chords shown as the shapes to play with the capo on (* = fewest hard chords)"></select>
     <span id="speed-label">Speed</span>
-    <input type="range" id="speed" min="0" max="2" step="0.05" value="1">
+    <input type="range" id="speed" min="0" max="2" step="0.05" value="0.9">
     <span id="speed-value">1×</span>
   </div>
 
@@ -54,6 +55,23 @@
     <div id="version"></div>
   </div>
 
+  <!-- Share panel (leader): the QR code followers scan -->
+  <div id="share-panel" hidden>
+    <div id="share-box">
+      <div id="share-title">Scan to follow along</div>
+      <div id="qr"></div>
+      <div id="share-link"></div>
+      <div id="share-count"></div>
+      <div id="share-buttons">
+        <button id="share-stop">Stop sharing</button>
+        <button id="share-close">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Follower status: waiting / connection messages -->
+  <div id="follow-status" hidden></div>
+
   <!-- Password gate: shown until the right password is entered once on this device -->
   <div id="gate" hidden>
     <div id="gate-box">
@@ -64,7 +82,7 @@
     </div>
   </div>
 
-  <script src="config.js?v=1797710056"></script>
-  <script src="app.js?v=1797710056"></script>
+  <script src="config.js?v=1797785838"></script>
+  <script src="app.js?v=1797785838"></script>
 </body>
 </html>

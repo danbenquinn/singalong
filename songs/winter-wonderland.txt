@@ -1,11 +1,11 @@
 title: Winter Wonderland
 artist: Felix Bernard (music) & Richard Smith (lyrics)
 key: D
-low: 
-high: 
+low: C#4
+high: D5
 tags: xmas
 speed: 6
-# key guessed from the last chord; fill in low/high
+# key guessed from the last chord
 ---
              D
 Sleigh bells ring are you listening

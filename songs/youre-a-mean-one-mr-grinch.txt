@@ -5,7 +5,7 @@ low: G3
 high: G4
 tags: xmas
 speed: 6
-# key guessed from the last chord; fill in low/high
+# key guessed from the last chord
 ---
          Gm      Cm    F      Bb     Gm     A7    D
 You're a mean one, Mr. Grinch.   You really are a heel.

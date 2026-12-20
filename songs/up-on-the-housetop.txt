@@ -1,11 +1,10 @@
 title: Up on the Housetop
 artist: Benjamin Hanby (1864)
 key: D
-low: 
-high: 
+low: D4
+high: B4
 tags: xmas
 speed: 6
-# fill in low/high
 ---
 [Verse 1]
 D                                  G         D        A7
