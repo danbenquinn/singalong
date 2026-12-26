@@ -257,13 +257,14 @@ body {
 #qr svg { width: 100%; height: 100%; }
 #share-link { color: var(--dim); font-size: 13px; word-break: break-all; text-align: center; user-select: text; -webkit-user-select: text; }
 #share-count { color: var(--mma-green); font-size: 15px; min-height: 1.2em; }
-#share-buttons { display: flex; gap: 10px; }
+#share-buttons { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+#share-buttons [hidden] { display: none; }
 #share-buttons button { font-size: 16px; padding: 10px 16px; border-radius: 10px; border: 1px solid var(--support);
                         background: #1a1a1f; color: var(--fg); }
 #share-buttons #share-close { background: var(--mma-blue); border-color: var(--mma-blue); color: #fff; }
 
 /* A follower sees lyrics and chords only: no controls row, no play button, no song picker, no Share */
-body.follower #controls, body.follower #sidebar, body.follower #share { display: none; }
+body.follower #controls, body.follower #sidebar { display: none; }   /* followers keep Share, to pass the code on */
 body.follower #open-picker { pointer-events: none; }
 body.follower #song { right: 0; }
 #follow-status { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%);

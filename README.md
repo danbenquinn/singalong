@@ -148,6 +148,9 @@ lyrics and chords only, no controls, no password. Everything you do (song, key, 
 speed, play/pause, dragging) is mirrored on their screens. Followers can still change their own text
 size with − / +. The button shows how many phones are following; **Stop sharing** ends it, and
 followers are told. Opening the Share panel pauses playback.
+Followers have a **Share** button too: it shows the same QR code, so the code can be passed around
+the room (it doesn't pause anything, and only the leader can stop sharing). On phones that support
+it, **Send link** opens the share sheet to text the link to a group.
 
 How it works: your phone sends its state a few times a second over a Supabase realtime broadcast
 channel (the classes site's project and public key; nothing is stored). Followers already have the

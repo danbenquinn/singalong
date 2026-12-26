@@ -1040,7 +1040,7 @@ async function openRoom(code, role, onMessage, onPeers, onStatus) {
 
 // ---------- Leader ----------
 function followUrl() {
-  return location.origin + location.pathname + '?follow=' + shareCode + (LOCAL_SYNC ? '&local' : '');
+  return location.origin + location.pathname + '?follow=' + (FOLLOW || shareCode) + (LOCAL_SYNC ? '&local' : '');
 }
 function leaderState() {
   return { song: currentSong ? currentSong.file : null, key: document.getElementById('key').value,
@@ -1065,8 +1065,31 @@ function updateShareButton() {
   document.getElementById('share-count').textContent = room
     ? (followers === 1 ? '1 phone following' : followers + ' phones following') : 'Connecting…';
 }
+// The QR code and link for the room, plus "Send link" (the phone's share sheet: Messages, a group chat…)
+async function drawShare() {
+  const url = followUrl();
+  document.getElementById('share-link').textContent = url.replace(/^https?:\/\//, '');
+  document.getElementById('share-send').hidden = !navigator.share;
+  try {
+    if (!window.qrcode) await loadScript(QR_JS);
+    const qr = window.qrcode(0, 'M');
+    qr.addData(url); qr.make();
+    document.getElementById('qr').innerHTML = qr.createSvgTag({ cellSize: 8, margin: 2, scalable: true });
+  } catch (e) { document.getElementById('qr').textContent = 'QR code unavailable offline — use the link'; }
+}
+function sendLink() {
+  navigator.share({ title: 'Sing along', text: 'Follow along with the lyrics and chords:', url: followUrl() }).catch(() => {});
+}
+// A follower can pass the same code on: anyone who scans it follows the leader too. No pause, no Stop.
+function showFollowerShare() {
+  document.getElementById('share-panel').hidden = false;
+  document.getElementById('share-stop').hidden = true;
+  document.getElementById('share-count').textContent = 'Anyone who scans this follows along too';
+  drawShare();
+}
 async function showSharePanel() {
   document.getElementById('share-panel').hidden = false;
+  document.getElementById('share-stop').hidden = false;
   setPlaying(false);
   if (!room) {
     try { shareCode = sessionStorage.getItem('shareCode'); } catch (e) {}
@@ -1087,14 +1110,7 @@ async function showSharePanel() {
     updateShareButton();
     sendState(true);
   }
-  const url = followUrl();
-  document.getElementById('share-link').textContent = url.replace(/^https?:\/\//, '');
-  try {
-    if (!window.qrcode) await loadScript(QR_JS);
-    const qr = window.qrcode(0, 'M');
-    qr.addData(url); qr.make();
-    document.getElementById('qr').innerHTML = qr.createSvgTag({ cellSize: 8, margin: 2, scalable: true });
-  } catch (e) { document.getElementById('qr').textContent = 'QR code unavailable offline — use the link'; }
+  drawShare();
 }
 async function stopSharing() {
   if (room) { try { room.send({ bye: true }); } catch (e) {} await room.close(); }
@@ -1172,6 +1188,9 @@ async function start() {
     document.getElementById('font-minus').addEventListener('click', () => setFontSize(getFontSize() - 2));
     document.getElementById('font-plus').addEventListener('click', () => setFontSize(getFontSize() + 2));
     window.addEventListener('resize', () => { if (currentSong) { renderSong(currentSong); setProgress(progress); } });
+    document.getElementById('share').addEventListener('click', showFollowerShare);
+    document.getElementById('share-close').addEventListener('click', () => { document.getElementById('share-panel').hidden = true; });
+    document.getElementById('share-send').addEventListener('click', sendLink);
     await startFollowing();
     return;
   }
@@ -1216,6 +1235,7 @@ async function start() {
   document.getElementById('share').addEventListener('click', showSharePanel);
   document.getElementById('share-close').addEventListener('click', () => { document.getElementById('share-panel').hidden = true; });
   document.getElementById('share-stop').addEventListener('click', stopSharing);
+  document.getElementById('share-send').addEventListener('click', sendLink);
 
   // Re-wrap when the phone rotates
   window.addEventListener('resize', () => { if (currentSong) { renderSong(currentSong); setProgress(progress); } });
