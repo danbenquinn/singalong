@@ -271,3 +271,33 @@ body.follower #song { right: 0; }
                  z-index: 12; background: #1a1a1f; color: var(--fg); border: 1px solid var(--support);
                  border-radius: 20px; padding: 8px 16px; font-size: 15px; white-space: nowrap; }
 #follow-status[hidden] { display: none; }
+
+/* ---------- Requests ---------- */
+#tools #requests { width: auto; padding: 0 10px; font-size: 14px; }
+#tools #requests[hidden] { display: none; }
+#tools #requests.on { background: var(--mma-amber); border-color: var(--mma-amber); color: #000; }
+#req-panel { position: fixed; inset: 0; z-index: 14; background: var(--bg); overflow-y: auto; -webkit-overflow-scrolling: touch;
+             padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+#req-panel[hidden] { display: none; }
+#req-top { display: flex; align-items: center; justify-content: space-between; padding: 12px 12px 4px; }
+#req-title { font-size: 22px; font-weight: 600; }
+#req-close { width: 48px; height: 40px; font-size: 20px; background: #1a1a1f; color: var(--fg);
+             border: 1px solid var(--support); border-radius: 10px; }
+.req-label { color: var(--dim); font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; padding: 14px 20px 4px; }
+#req-add[hidden] { display: none; }
+#req-search { display: block; width: calc(100% - 24px); margin: 4px 12px 6px; font-size: 18px; padding: 10px 12px;
+              background: #1a1a1f; color: var(--fg); border: 1px solid var(--support); border-radius: 10px; }
+#req-queue, #req-songs { list-style: none; margin: 0; padding: 0 12px; }
+#req-queue li, #req-songs li { display: flex; align-items: center; gap: 10px; padding: 12px 8px;
+                               border-bottom: 1px solid #1f1f25; font-size: 19px; }
+#req-queue li.empty { color: var(--dim); font-size: 16px; }
+#req-queue .req-n { color: var(--dim); min-width: 1.6em; }
+#req-queue .req-title { flex: 1 1 auto; }
+#req-queue li.now .req-title { color: var(--mma-green); }
+.req-x { flex: 0 0 auto; width: 40px; height: 36px; font-size: 16px; background: #1a1a1f; color: var(--fg);
+         border: 1px solid var(--support); border-radius: 8px; }
+body:not(.follower) #req-queue li.req:active { background: #1a1a1f; }
+#req-songs li { justify-content: space-between; }
+#req-songs .req-state { flex: 0 0 auto; font-size: 14px; color: var(--mma-blue); }
+#req-songs li.asked { color: var(--dim); }
+#req-songs li.asked .req-state { color: var(--mma-green); }

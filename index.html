@@ -10,7 +10,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#101418">
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="style.css?v=1798293198">
+  <link rel="stylesheet" href="style.css?v=1798301802">
 </head>
 <body>
 
@@ -20,6 +20,7 @@
       <span id="title">Loading…</span><span id="artist"></span>
     </button>
     <div id="tools">
+      <button id="requests" hidden title="Song requests">Requests</button>
       <button id="share" title="Share: show a QR code that others can scan to follow along">Share</button>
       <button id="font-minus" title="Smaller text">−</button>
       <button id="font-plus" title="Larger text">+</button>
@@ -70,6 +71,21 @@
     </div>
   </div>
 
+  <!-- Requests: followers ask for songs; the leader plays or drops them -->
+  <div id="req-panel" hidden>
+    <div id="req-top">
+      <span id="req-title">Requests</span>
+      <button id="req-close" title="Close">✕</button>
+    </div>
+    <div class="req-label">Requested</div>
+    <ul id="req-queue"></ul>
+    <div id="req-add" hidden>
+      <div class="req-label">Christmas songs</div>
+      <input type="search" id="req-search" placeholder="Search songs" autocomplete="off">
+      <ul id="req-songs"></ul>
+    </div>
+  </div>
+
   <!-- Follower status: waiting / connection messages -->
   <div id="follow-status" hidden></div>
 
@@ -83,7 +99,7 @@
     </div>
   </div>
 
-  <script src="config.js?v=1798293198"></script>
-  <script src="app.js?v=1798293198"></script>
+  <script src="config.js?v=1798301802"></script>
+  <script src="app.js?v=1798301802"></script>
 </body>
 </html>

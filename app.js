@@ -1045,13 +1045,13 @@ function followUrl() {
 function leaderState() {
   return { song: currentSong ? currentSong.file : null, key: document.getElementById('key').value,
            capo: Number(document.getElementById('capo').value) || 0, even: preferEven, speed: speedMultiplier,
-           playing, p: progress, at: Date.now() };
+           playing, p: progress, at: Date.now(), requests };
 }
 let lastSent = 0, lastSig = '', lastSentP = 0;
 function sendState(force) {            // called every frame by tick(); sends only when it should
   if (!room || FOLLOW || !currentSong) return;
   const st = leaderState();
-  const sig = [st.song, st.key, st.capo, st.even, st.speed, st.playing].join('|');
+  const sig = [st.song, st.key, st.capo, st.even, st.speed, st.playing, JSON.stringify(requests)].join('|');
   const now = performance.now();
   const moved = Math.abs(st.p - lastSentP) > 0.05;
   if (force || sig !== lastSig || (moved && now - lastSent > (playing ? 250 : 120)) || now - lastSent > 2000) {
@@ -1062,6 +1062,7 @@ function updateShareButton() {
   const b = document.getElementById('share');
   b.textContent = room ? (followers ? 'Sharing · ' + followers : 'Sharing') : 'Share';
   b.classList.toggle('on', !!room);
+  updateRequestButton();
   document.getElementById('share-count').textContent = room
     ? (followers === 1 ? '1 phone following' : followers + ' phones following') : 'Connecting…';
 }
@@ -1100,7 +1101,7 @@ async function showSharePanel() {
     updateShareButton();
     try {
       room = await openRoom(shareCode, 'leader',
-        m => { if (m && m.hello) sendState(true); },
+        m => { if (m && m.hello) sendState(true); else if (m && m.req) onRequestMessage(m); },
         n => { followers = n; updateShareButton(); },
         st => { if (st === 'lost') document.getElementById('share-count').textContent = 'Connection lost — tap Stop and Share again'; });
     } catch (e) {
@@ -1116,8 +1117,116 @@ async function stopSharing() {
   if (room) { try { room.send({ bye: true }); } catch (e) {} await room.close(); }
   room = null; followers = 0; shareCode = null;
   try { sessionStorage.removeItem('shareCode'); } catch (e) {}
+  setRequests([]);
   updateShareButton();
   document.getElementById('share-panel').hidden = true;
+}
+
+
+/* ---------- Requests ----------
+   Followers tap Request: the Christmas songs, and the list of requests so far. Tapping a song asks the
+   leader to add it; ✕ takes back your own (each phone has its own id, kept on that phone). The leader's
+   phone keeps the list and sends it with its state, so everyone sees the same list. The leader taps
+   Requests to see it: tapping one plays it (and takes it off the list); ✕ drops one. */
+const REQUEST_TAG = 'xmas';                 // only these songs can be requested for now
+let requests = [];                          // [{song, title, by}] in the order they were asked for
+try { requests = JSON.parse(sessionStorage.getItem('requests') || '[]'); } catch (e) { requests = []; }
+const MY_ID = (() => {                      // this phone, so a follower can ✕ only their own requests
+  let id = null;
+  try { id = localStorage.getItem('phoneId'); } catch (e) {}
+  if (!id) { id = Math.random().toString(36).slice(2, 10); try { localStorage.setItem('phoneId', id); } catch (e) {} }
+  return id;
+})();
+
+function setRequests(list) {
+  requests = list;
+  if (!FOLLOW) { try { sessionStorage.setItem('requests', JSON.stringify(list)); } catch (e) {} }
+  updateRequestButton();
+  if (!document.getElementById('req-panel').hidden) renderRequests();
+}
+function updateRequestButton() {
+  const b = document.getElementById('requests');
+  const n = requests.length;
+  if (FOLLOW) { b.hidden = false; b.textContent = n ? 'Request · ' + n : 'Request'; }
+  else { b.hidden = !room; b.textContent = n ? 'Requests · ' + n : 'Requests'; }
+  b.classList.toggle('on', !FOLLOW && n > 0);
+}
+function titleOf(file) { const s = library.find(x => x.file === file); return s ? s.title : file.replace(/\.txt$/, ''); }
+
+// Leader: a follower asked to add or take back a song
+function onRequestMessage(m) {
+  if (m.req === 'add' && m.song && !requests.some(r => r.song === m.song))
+    setRequests([...requests, { song: m.song, title: titleOf(m.song), by: m.by }]);
+  if (m.req === 'remove') setRequests(requests.filter(r => !(r.song === m.song && r.by === m.by)));
+  sendState(true);
+}
+// Leader's own actions
+async function playRequest(song) {
+  setRequests(requests.filter(r => r.song !== song));
+  closeRequests();
+  try { await loadSong(song); } catch (e) {}
+  sendState(true);
+}
+function dropRequest(song) { setRequests(requests.filter(r => r.song !== song)); sendState(true); }
+// Follower's actions: ask the leader; the list comes back with the leader's next state
+function askFor(song) {
+  if (!room || requests.some(r => r.song === song)) return;
+  room.send({ req: 'add', song, by: MY_ID });
+  setRequests([...requests, { song, title: titleOf(song), by: MY_ID, pending: Date.now() }]);   // shown at once
+}
+// The leader's list, plus this phone's own requests from the last few seconds that it hasn't caught up with
+function withPending(list) {
+  const mine = requests.filter(r => r.pending && Date.now() - r.pending < 4000 && !list.some(x => x.song === r.song));
+  return [...list, ...mine];
+}
+function takeBack(song) {
+  if (!room) return;
+  room.send({ req: 'remove', song, by: MY_ID });
+  setRequests(requests.filter(r => !(r.song === song && r.by === MY_ID)));
+}
+
+function renderRequests() {
+  const queue = document.getElementById('req-queue');
+  queue.innerHTML = '';
+  if (!requests.length) queue.appendChild(el('li', 'empty', FOLLOW ? 'No requests yet. Pick a song below.' : 'No requests yet.'));
+  requests.forEach((r, i) => {
+    const li = el('li', 'req' + (r.song === (currentSong && currentSong.file) ? ' now' : ''));
+    li.appendChild(el('span', 'req-n', (i + 1) + '.'));
+    li.appendChild(el('span', 'req-title', r.title));
+    if (!FOLLOW) li.addEventListener('click', () => playRequest(r.song));
+    if (!FOLLOW || r.by === MY_ID) {
+      const x = el('button', 'req-x', '✕');
+      x.title = FOLLOW ? 'Take back your request' : 'Remove this request';
+      x.addEventListener('click', ev => { ev.stopPropagation(); FOLLOW ? takeBack(r.song) : dropRequest(r.song); });
+      li.appendChild(x);
+    }
+    queue.appendChild(li);
+  });
+  if (!FOLLOW) return;
+  const q = document.getElementById('req-search').value.trim().toLowerCase();
+  const list = document.getElementById('req-songs');
+  list.innerHTML = '';
+  for (const sng of library.filter(x => x.tags.includes(REQUEST_TAG) && (!q || x.title.toLowerCase().includes(q)))) {
+    const asked = requests.some(r => r.song === sng.file);
+    const li = el('li', asked ? 'asked' : '', sng.title);
+    li.appendChild(el('span', 'req-state', asked ? 'Requested' : 'Request'));
+    if (!asked) li.addEventListener('click', () => askFor(sng.file));
+    list.appendChild(li);
+  }
+}
+async function openRequests() {
+  document.getElementById('req-panel').hidden = false;
+  document.getElementById('req-title').textContent = FOLLOW ? 'Request a song' : 'Requests';
+  document.getElementById('req-add').hidden = !FOLLOW;
+  if (FOLLOW && !library.length) await loadLibrary();
+  renderRequests();
+}
+function closeRequests() { document.getElementById('req-panel').hidden = true; }
+function setupRequests() {
+  document.getElementById('requests').addEventListener('click', openRequests);
+  document.getElementById('req-close').addEventListener('click', closeRequests);
+  document.getElementById('req-search').addEventListener('input', renderRequests);
+  updateRequestButton();
 }
 
 // ---------- Follower ----------
@@ -1165,8 +1274,11 @@ async function startFollowing() {
     room = await openRoom(FOLLOW, 'follower',
       m => {
         if (!m || m.hello) return;
-        if (m.bye) { playing = false; setFollowStatus('The leader stopped sharing'); return; }
-        leaderSeen = true; applyLeader(m);
+        if (m.req) return;                     // another follower's request: the leader answers with the list
+        if (m.bye) { playing = false; setRequests([]); setFollowStatus('The leader stopped sharing'); return; }
+        leaderSeen = true;
+        if (Array.isArray(m.requests)) setRequests(withPending(m.requests));
+        applyLeader(m);
       },
       n => { if (leaderSeen && n === 0) setFollowStatus('Leader not connected'); },
       st => { if (st === 'lost') setFollowStatus('Connection lost — reload to rejoin'); });
@@ -1191,6 +1303,7 @@ async function start() {
     document.getElementById('share').addEventListener('click', showFollowerShare);
     document.getElementById('share-close').addEventListener('click', () => { document.getElementById('share-panel').hidden = true; });
     document.getElementById('share-send').addEventListener('click', sendLink);
+    setupRequests();
     await startFollowing();
     return;
   }
@@ -1236,6 +1349,7 @@ async function start() {
   document.getElementById('share-close').addEventListener('click', () => { document.getElementById('share-panel').hidden = true; });
   document.getElementById('share-stop').addEventListener('click', stopSharing);
   document.getElementById('share-send').addEventListener('click', sendLink);
+  setupRequests();
 
   // Re-wrap when the phone rotates
   window.addEventListener('resize', () => { if (currentSong) { renderSong(currentSong); setProgress(progress); } });
