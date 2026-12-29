@@ -1,0 +1,1730 @@
+{
+"version": 1,
+"song": "take-me-home-country-roads.txt",
+"title": "Take Me Home, Country Roads",
+"recording": "take-me-home-country-roads.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:30:06",
+"duration": 51.77,
+"lyrics": "893a24329572",
+"edited": [],
+"slots": [
+{
+"t": 1.62,
+"e": 2.08,
+"w": "Almost",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.22,
+"e": 3.06,
+"w": "Heaven,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 4.22,
+"e": 4.46,
+"w": "West",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 4.54,
+"e": 5.22,
+"w": "Virginia,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 6.72,
+"e": 6.96,
+"w": "Blue",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 6.96,
+"e": 7.2,
+"w": "Ridge",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 7.28,
+"e": 8.46,
+"w": "Mountains,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 8.6,
+"e": 9.72,
+"w": "Shenandoah",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 9.94,
+"e": 10.88,
+"w": "River.",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.12,
+"e": 12.46,
+"w": "Life",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 12.5,
+"e": 12.62,
+"w": "is",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 12.76,
+"e": 13.28,
+"w": "old",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 13.4,
+"e": 13.68,
+"w": "there,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 14.16,
+"e": 14.48,
+"w": "older",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 14.54,
+"e": 14.8,
+"w": "than",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 15.04,
+"e": 15.14,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 15.38,
+"e": 16.26,
+"w": "trees,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.82,
+"e": 17.22,
+"w": "younger",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 17.26,
+"e": 17.54,
+"w": "than",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 17.8,
+"e": 17.92,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 18.14,
+"e": 19.08,
+"w": "mountains,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 19.44,
+"e": 19.96,
+"w": "growin'",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 20.08,
+"e": 20.42,
+"w": "like",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 20.5,
+"e": 20.52,
+"w": "a",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 20.74,
+"e": 21.34,
+"w": "breeze.",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 21.4,
+"e": 21.84,
+"w": "Country",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 22.08,
+"e": 23.46,
+"w": "Roads,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 24.02,
+"e": 24.34,
+"w": "take",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 24.38,
+"e": 24.44,
+"w": "me",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 24.54,
+"e": 25.34,
+"w": "home,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 26.52,
+"e": 26.64,
+"w": "to",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 26.82,
+"e": 26.92,
+"w": "the",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 27.0,
+"e": 28.16,
+"w": "place",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 29.12,
+"e": 29.14,
+"w": "I",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 29.22,
+"e": 30.18,
+"w": "belong",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 31.46,
+"e": 31.7,
+"w": "West",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 31.76,
+"e": 32.46,
+"w": "Virginia,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 33.88,
+"e": 34.3,
+"w": "mountain",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 34.34,
+"e": 34.84,
+"w": "mama,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 36.18,
+"e": 36.5,
+"w": "take",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.53
+},
+{
+"t": 36.54,
+"e": 36.6,
+"w": "me",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.21
+},
+{
+"t": 37.2,
+"e": 38.52,
+"w": "home,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.13,
+"est": true
+},
+{
+"t": 38.52,
+"e": 38.94,
+"w": "country",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 39.06,
+"e": 40.0,
+"w": "roads.",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 41.78,
+"e": 41.9,
+"w": "All",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 41.94,
+"e": 42.24,
+"w": "my",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 42.44,
+"e": 43.66,
+"w": "memories",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 44.26,
+"e": 44.64,
+"w": "gather",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 44.74,
+"e": 45.06,
+"w": "'round",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 45.14,
+"e": 45.56,
+"w": "her,",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 46.62,
+"e": 47.08,
+"w": "miner's",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 47.2,
+"e": 48.0,
+"w": "lady,",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.46
+},
+{
+"t": 48.5,
+"e": 49.0,
+"w": "stranger",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 49.06,
+"e": 49.18,
+"w": "to",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 49.48,
+"e": 49.74,
+"w": "blue",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 49.84,
+"e": 50.96,
+"w": "water.",
+"row": 5,
+"line": 26,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 51.84,
+"e": 52.34,
+"w": "Dark",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.34,
+"e": 52.71,
+"w": "and",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.71,
+"e": 53.33,
+"w": "dusty,",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.33,
+"e": 54.2,
+"w": "painted",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.2,
+"e": 54.45,
+"w": "on",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.45,
+"e": 54.83,
+"w": "the",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.83,
+"e": 55.2,
+"w": "sky,",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.2,
+"e": 55.82,
+"w": "misty",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.82,
+"e": 56.44,
+"w": "taste",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.44,
+"e": 56.69,
+"w": "of",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.69,
+"e": 57.81,
+"w": "moonshine,",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.81,
+"e": 58.81,
+"w": "teardrop",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.81,
+"e": 59.06,
+"w": "in",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.06,
+"e": 59.31,
+"w": "my",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.31,
+"e": 59.68,
+"w": "eye.",
+"row": 6,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.98,
+"e": 61.56,
+"w": "Country",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.56,
+"e": 62.68,
+"w": "Roads,",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.68,
+"e": 63.58,
+"w": "take",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.58,
+"e": 64.03,
+"w": "me",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.03,
+"e": 64.93,
+"w": "home,",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.93,
+"e": 65.38,
+"w": "to",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.38,
+"e": 66.06,
+"w": "the",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.06,
+"e": 67.18,
+"w": "place",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.18,
+"e": 67.41,
+"w": "I",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.41,
+"e": 68.76,
+"w": "belong",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.04,
+"e": 70.78,
+"w": "West",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.78,
+"e": 72.27,
+"w": "Virginia,",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.27,
+"e": 73.75,
+"w": "mountain",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.75,
+"e": 74.5,
+"w": "mama,",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.5,
+"e": 75.24,
+"w": "take",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.24,
+"e": 75.61,
+"w": "me",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.61,
+"e": 76.35,
+"w": "home,",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.35,
+"e": 77.65,
+"w": "country",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.65,
+"e": 78.58,
+"w": "roads.",
+"row": 8,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.36,
+"e": 80.52,
+"w": "I",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.52,
+"e": 81.18,
+"w": "hear",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.18,
+"e": 81.67,
+"w": "her",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.67,
+"e": 82.49,
+"w": "voice,",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.49,
+"e": 82.82,
+"w": "in",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.82,
+"e": 83.31,
+"w": "the",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.31,
+"e": 84.29,
+"w": "mornin'",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.29,
+"e": 84.95,
+"w": "hour",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.95,
+"e": 85.44,
+"w": "she",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.44,
+"e": 86.26,
+"w": "calls",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.26,
+"e": 86.59,
+"w": "me.",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.47,
+"e": 88.03,
+"w": "The",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.03,
+"e": 88.95,
+"w": "radio",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.95,
+"e": 90.25,
+"w": "reminds",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.25,
+"e": 90.63,
+"w": "me",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.63,
+"e": 91.0,
+"w": "of",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.0,
+"e": 91.37,
+"w": "my",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.37,
+"e": 92.11,
+"w": "home",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.11,
+"e": 92.67,
+"w": "far",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.67,
+"e": 93.41,
+"w": "away.",
+"row": 10,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.19,
+"e": 95.7,
+"w": "And",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.7,
+"e": 96.72,
+"w": "drivin'",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.72,
+"e": 97.4,
+"w": "down",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.4,
+"e": 97.91,
+"w": "the",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.91,
+"e": 98.59,
+"w": "road",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.59,
+"e": 98.76,
+"w": "I",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.76,
+"e": 99.27,
+"w": "get",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.27,
+"e": 99.44,
+"w": "a",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.44,
+"e": 100.46,
+"w": "feelin'",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.46,
+"e": 101.14,
+"w": "that",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.14,
+"e": 101.31,
+"w": "I",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.31,
+"e": 102.33,
+"w": "should",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.33,
+"e": 103.01,
+"w": "have",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.01,
+"e": 103.69,
+"w": "been",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.69,
+"e": 104.37,
+"w": "home",
+"row": 11,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.25,
+"e": 106.28,
+"w": "yesterday,",
+"row": 12,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.28,
+"e": 107.31,
+"w": "yesterday.",
+"row": 12,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.61,
+"e": 109.19,
+"w": "Country",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.19,
+"e": 110.31,
+"w": "Roads,",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.31,
+"e": 111.21,
+"w": "take",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.21,
+"e": 111.66,
+"w": "me",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.66,
+"e": 112.56,
+"w": "home,",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.56,
+"e": 113.02,
+"w": "to",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.02,
+"e": 113.69,
+"w": "the",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.69,
+"e": 114.82,
+"w": "place",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.82,
+"e": 115.04,
+"w": "I",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.04,
+"e": 116.39,
+"w": "belong",
+"row": 13,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.67,
+"e": 118.41,
+"w": "West",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.41,
+"e": 119.9,
+"w": "Virginia,",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 119.9,
+"e": 121.39,
+"w": "mountain",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 121.39,
+"e": 122.13,
+"w": "mama,",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 122.13,
+"e": 122.87,
+"w": "take",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 122.87,
+"e": 123.24,
+"w": "me",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 123.24,
+"e": 123.98,
+"w": "home,",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 123.98,
+"e": 125.28,
+"w": "country",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.28,
+"e": 126.21,
+"w": "roads.",
+"row": 14,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 127.99,
+"e": 129.57,
+"w": "Country",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 129.57,
+"e": 130.69,
+"w": "Roads,",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 130.69,
+"e": 131.59,
+"w": "take",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 131.59,
+"e": 132.04,
+"w": "me",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 132.04,
+"e": 132.94,
+"w": "home,",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 132.94,
+"e": 133.4,
+"w": "to",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 133.4,
+"e": 134.07,
+"w": "the",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 134.07,
+"e": 135.2,
+"w": "place",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.2,
+"e": 135.42,
+"w": "I",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.42,
+"e": 136.77,
+"w": "belong",
+"row": 15,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 138.05,
+"e": 138.79,
+"w": "West",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 138.79,
+"e": 140.28,
+"w": "Virginia,",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 140.28,
+"e": 141.77,
+"w": "mountain",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 141.77,
+"e": 142.51,
+"w": "mama,",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 142.51,
+"e": 143.25,
+"w": "take",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 143.25,
+"e": 143.62,
+"w": "me",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 143.62,
+"e": 144.36,
+"w": "home,",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 144.36,
+"e": 145.66,
+"w": "country",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 145.66,
+"e": 146.59,
+"w": "roads.",
+"row": 16,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 148.37,
+"e": 149.11,
+"w": "Take",
+"row": 17,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.11,
+"e": 149.49,
+"w": "me",
+"row": 17,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.49,
+"e": 150.23,
+"w": "home,",
+"row": 17,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 150.23,
+"e": 150.97,
+"w": "(down)",
+"row": 17,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 150.97,
+"e": 152.27,
+"w": "country",
+"row": 17,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 152.27,
+"e": 153.2,
+"w": "roads.",
+"row": 17,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.98,
+"e": 155.72,
+"w": "Take",
+"row": 18,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.72,
+"e": 156.09,
+"w": "me",
+"row": 18,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.09,
+"e": 156.84,
+"w": "home,",
+"row": 18,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.84,
+"e": 157.58,
+"w": "(down)",
+"row": 18,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 157.58,
+"e": 158.88,
+"w": "country",
+"row": 18,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 158.88,
+"e": 159.81,
+"w": "roads.",
+"row": 18,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 6,
+"pacing": "first 6 lines recorded; the rest paced like the most similar recorded line"
+}

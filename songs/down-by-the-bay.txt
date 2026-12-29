@@ -6,6 +6,7 @@ high: D5
 tags: kids
 speed: 4
 # a template: the kids invent each rhyme; range estimated from the standard melody; correct as you sing
+layout: page
 ---
 [Verse]
 (Kids make up the rhyme)

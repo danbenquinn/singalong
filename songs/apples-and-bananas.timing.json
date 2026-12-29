@@ -1,0 +1,1076 @@
+{
+"version": 1,
+"song": "apples-and-bananas.txt",
+"title": "Apples and Bananas",
+"recording": "apples-and-bananas.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:30",
+"duration": 30.59,
+"lyrics": "6576cbaf494d",
+"edited": [],
+"slots": [
+{
+"t": 1.48,
+"e": 1.5,
+"w": "I",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.02
+},
+{
+"t": 1.65,
+"e": 2.32,
+"w": "like",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.03,
+"est": true
+},
+{
+"t": 2.32,
+"e": 2.66,
+"w": "to",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 2.66,
+"e": 3.16,
+"w": "eat,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 3.16,
+"e": 3.67,
+"w": "eat,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 3.67,
+"e": 4.17,
+"w": "eat",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 4.17,
+"e": 5.18,
+"w": "apples",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 5.18,
+"e": 5.68,
+"w": "and",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 5.68,
+"e": 6.86,
+"w": "bananas,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 8.12,
+"e": 8.14,
+"w": "I",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.01
+},
+{
+"t": 8.34,
+"e": 9.21,
+"w": "like",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 9.21,
+"e": 9.65,
+"w": "to",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 9.65,
+"e": 10.3,
+"w": "eat,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 10.3,
+"e": 10.96,
+"w": "eat,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 10.96,
+"e": 11.16,
+"w": "eat",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.21
+},
+{
+"t": 11.86,
+"e": 12.22,
+"w": "apples",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 12.26,
+"e": 12.38,
+"w": "and",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 12.46,
+"e": 13.9,
+"w": "bananas.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 14.94,
+"e": 14.96,
+"w": "I",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 15.16,
+"e": 15.46,
+"w": "lake",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 15.58,
+"e": 15.68,
+"w": "to",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 16.15,
+"e": 17.01,
+"w": "ate,",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 17.01,
+"e": 17.86,
+"w": "ate,",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 17.86,
+"e": 18.72,
+"w": "ate",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 18.72,
+"e": 19.08,
+"w": "ay-ples",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 19.12,
+"e": 19.24,
+"w": "and",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 19.32,
+"e": 20.8,
+"w": "ba-nay-nays,",
+"row": 2,
+"line": 18,
+"kind": "word",
+"conf": 0.38
+},
+{
+"t": 21.86,
+"e": 21.88,
+"w": "I",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 22.08,
+"e": 22.38,
+"w": "lake",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 22.52,
+"e": 22.62,
+"w": "to",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 23.06,
+"e": 23.92,
+"w": "ate,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.2
+},
+{
+"t": 23.93,
+"e": 24.79,
+"w": "ate,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.05,
+"est": true
+},
+{
+"t": 24.79,
+"e": 25.66,
+"w": "ate",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.03,
+"est": true
+},
+{
+"t": 25.66,
+"e": 26.02,
+"w": "ay-ples",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 26.08,
+"e": 26.2,
+"w": "and",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 26.28,
+"e": 27.76,
+"w": "ba-nay-nays.",
+"row": 3,
+"line": 20,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 28.68,
+"e": 28.83,
+"w": "I",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.83,
+"e": 29.45,
+"w": "leek",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.45,
+"e": 29.76,
+"w": "to",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.76,
+"e": 30.22,
+"w": "eet,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.22,
+"e": 30.68,
+"w": "eet,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.68,
+"e": 31.14,
+"w": "eet",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.14,
+"e": 32.06,
+"w": "ee-ples",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.06,
+"e": 32.52,
+"w": "and",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.52,
+"e": 34.06,
+"w": "bee-nee-nees,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.32,
+"e": 35.49,
+"w": "I",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.49,
+"e": 36.15,
+"w": "leek",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.15,
+"e": 36.48,
+"w": "to",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.48,
+"e": 36.97,
+"w": "eet,",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.97,
+"e": 37.47,
+"w": "eet,",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.47,
+"e": 37.96,
+"w": "eet",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.96,
+"e": 38.95,
+"w": "ee-ples",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.95,
+"e": 39.45,
+"w": "and",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.45,
+"e": 41.1,
+"w": "bee-nee-nees.",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.14,
+"e": 42.32,
+"w": "I",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.32,
+"e": 43.03,
+"w": "lyke",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.03,
+"e": 43.38,
+"w": "to",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.38,
+"e": 43.92,
+"w": "ite,",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.92,
+"e": 44.45,
+"w": "ite,",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.45,
+"e": 44.98,
+"w": "ite",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.98,
+"e": 46.22,
+"w": "eye-ples",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.22,
+"e": 46.76,
+"w": "and",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.76,
+"e": 48.0,
+"w": "by-ny-nys,",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.06,
+"e": 49.24,
+"w": "I",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.24,
+"e": 49.95,
+"w": "lyke",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.95,
+"e": 50.31,
+"w": "to",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.31,
+"e": 50.85,
+"w": "ite,",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.85,
+"e": 51.38,
+"w": "ite,",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.38,
+"e": 51.92,
+"w": "ite",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.92,
+"e": 53.17,
+"w": "eye-ples",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.17,
+"e": 53.71,
+"w": "and",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.71,
+"e": 54.96,
+"w": "by-ny-nys.",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.88,
+"e": 56.06,
+"w": "I",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.06,
+"e": 56.8,
+"w": "loke",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.8,
+"e": 57.16,
+"w": "to",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.16,
+"e": 57.71,
+"w": "ote,",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.71,
+"e": 58.26,
+"w": "ote,",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.26,
+"e": 58.81,
+"w": "ote",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.81,
+"e": 59.91,
+"w": "oh-ples",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.91,
+"e": 60.46,
+"w": "and",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.46,
+"e": 61.74,
+"w": "bo-no-nos,",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.8,
+"e": 62.98,
+"w": "I",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.98,
+"e": 63.72,
+"w": "loke",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.72,
+"e": 64.09,
+"w": "to",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.09,
+"e": 64.64,
+"w": "ote,",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.64,
+"e": 65.2,
+"w": "ote,",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.2,
+"e": 65.75,
+"w": "ote",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.75,
+"e": 66.86,
+"w": "oh-ples",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.86,
+"e": 67.41,
+"w": "and",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.41,
+"e": 68.7,
+"w": "bo-no-nos.",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.62,
+"e": 69.79,
+"w": "I",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.79,
+"e": 70.46,
+"w": "luke",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.46,
+"e": 70.79,
+"w": "to",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.79,
+"e": 71.29,
+"w": "oot,",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.29,
+"e": 71.8,
+"w": "oot,",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.8,
+"e": 72.3,
+"w": "oot",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.3,
+"e": 73.3,
+"w": "oo-ples",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.3,
+"e": 73.81,
+"w": "and",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.81,
+"e": 75.48,
+"w": "boo-noo-noos,",
+"row": 10,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.54,
+"e": 76.71,
+"w": "I",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.71,
+"e": 77.38,
+"w": "luke",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.38,
+"e": 77.72,
+"w": "to",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.72,
+"e": 78.23,
+"w": "oot,",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.23,
+"e": 78.73,
+"w": "oot,",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.73,
+"e": 79.24,
+"w": "oot",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.24,
+"e": 80.25,
+"w": "oo-ples",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.25,
+"e": 80.75,
+"w": "and",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.75,
+"e": 82.44,
+"w": "boo-noo-noos.",
+"row": 11,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 4,
+"pacing": "first 4 lines recorded; the rest paced like the most similar recorded line"
+}

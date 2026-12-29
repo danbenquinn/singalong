@@ -271,9 +271,14 @@ function fitTrailingChords(rows, text, chords, maxCols) {
 // Split placed chords [{left, name}] into the ones that fit on the row and rows of the rest, each of those
 // starting at the left edge. A parenthesised group and its "x3" never split.
 function wrapChords(placed, maxCols) {
+  // Bar lines: a closing "|" that runs off the edge is dropped (the next row opens with one anyway),
+  // and a "|" wraps together with the chord after it, so a measure is never split from its bar.
+  const lastC = placed[placed.length - 1];
+  if (placed.length > 1 && lastC.name === '|' && lastC.left + 1 > maxCols) placed = placed.slice(0, -1);
   const units = [];
   for (let i = 0; i < placed.length; i++) {
     const u = [placed[i]];
+    while (u[u.length - 1].name === '|' && i + 1 < placed.length) u.push(placed[++i]);
     if (placed[i].name.startsWith('(') && !placed[i].name.endsWith(')'))
       while (i + 1 < placed.length && !u[u.length - 1].name.endsWith(')')) u.push(placed[++i]);
     while (i + 1 < placed.length && REPEAT_RE.test(placed[i + 1].name)) u.push(placed[++i]);
@@ -298,7 +303,22 @@ function addChordRows(container, more) {      // the wrapped chords: chord-only 
   }
 }
 
+// One-page songs (`layout: page` in the song file): short songs shown whole, from the top of the screen.
+// The text shrinks (not below 14px) until the song fits; it never scrolls past its first or last line.
+const isPage = song => (song && song.meta.layout || '').toLowerCase() === 'page';
 function renderSong(song) {
+  const root = document.documentElement.style;
+  let px = getFontSize();
+  root.setProperty('--font-size', px + 'px');
+  renderSongOnce(song);
+  if (!isPage(song)) return;
+  const vp = document.getElementById('viewport'), el = document.getElementById('song');
+  while (px > 14 && el.offsetHeight > vp.clientHeight - 16) {
+    root.setProperty('--font-size', --px + 'px');
+    renderSongOnce(song);
+  }
+}
+function renderSongOnce(song) {
   const container = document.getElementById('song');
   container.innerHTML = '';
   rowEls = [];
@@ -309,9 +329,15 @@ function renderSong(song) {
   lineChords = [];
   const maxCols = measureColumns();
 
+  const page = isPage(song);
+  song.blocks.forEach((b, k) => {   // (a one-page song shows a repeated section as just its label)
+    b.again = page && b.type === 'label' && !!song.blocks[k + 1] && !!song.blocks[k + 1].repeat;
+    b.skip = page && b.repeat;
+  });
   for (const b of song.blocks) {
+    if (b.skip) continue;
     if (b.type === 'gap') { container.appendChild(el('div', 'gap')); continue; }
-    if (b.type === 'label') { container.appendChild(el('div', 'label', b.text)); continue; }
+    if (b.type === 'label') { container.appendChild(el('div', 'label', b.again ? b.text + ' (again)' : b.text)); continue; }
 
     // Chords as displayed in the current key (columns unchanged: alignment is by column, not by text)
     const chords = b.chords.map(c => ({ col: c.col, name: transposeChord(c.name, currentSemis, currentFlats, currentLetters) }));
@@ -515,8 +541,10 @@ function drawScroll(dt) {
   const direct = dragging || Math.abs(flingVelocity) > 5;
   if (shownY === null || direct) shownY = target;
   else shownY += (target - shownY) * (1 - Math.exp(-dt / SMOOTH));
-  const focusY = document.getElementById('viewport').clientHeight * 0.5;
-  document.getElementById('song').style.transform = `translateY(${focusY - shownY}px)`;
+  const vp = document.getElementById('viewport'), el = document.getElementById('song');
+  let top = vp.clientHeight * 0.5 - shownY;
+  if (isPage(currentSong)) top = Math.min(8, Math.max(vp.clientHeight - el.offsetHeight - 8, top));
+  el.style.transform = `translateY(${top}px)`;
 }
 
 function nextLine() {

@@ -1,0 +1,472 @@
+{
+"version": 1,
+"song": "baa-baa-black-sheep.txt",
+"title": "Baa, Baa, Black Sheep",
+"recording": "baa-baa-black-sheep.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:40",
+"duration": 24.75,
+"lyrics": "6b7380961583",
+"edited": [],
+"slots": [
+{
+"t": 1.36,
+"e": 1.72,
+"w": "Baa,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 2.02,
+"e": 2.36,
+"w": "baa,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 2.6,
+"e": 3.0,
+"w": "black",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 3.22,
+"e": 3.5,
+"w": "sheep,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.86,
+"e": 4.14,
+"w": "have",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 4.22,
+"e": 4.36,
+"w": "you",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 4.52,
+"e": 4.88,
+"w": "any",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 5.12,
+"e": 5.5,
+"w": "wool?",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 6.44,
+"e": 6.7,
+"w": "Yes",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.36
+},
+{
+"t": 7.02,
+"e": 7.34,
+"w": "sir,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.25
+},
+{
+"t": 7.66,
+"e": 7.94,
+"w": "yes",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 8.2,
+"e": 8.46,
+"w": "sir,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 8.78,
+"e": 9.1,
+"w": "three",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 9.4,
+"e": 9.84,
+"w": "bags",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 9.98,
+"e": 10.3,
+"w": "full;",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 11.26,
+"e": 11.46,
+"w": "One",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 11.76,
+"e": 11.94,
+"w": "for",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 12.02,
+"e": 12.14,
+"w": "the",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 12.34,
+"e": 13.1,
+"w": "master,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 13.28,
+"e": 13.48,
+"w": "and",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 13.64,
+"e": 13.86,
+"w": "one",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 14.12,
+"e": 14.32,
+"w": "for",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 14.4,
+"e": 14.52,
+"w": "the",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 14.74,
+"e": 15.22,
+"w": "dame,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 15.28,
+"e": 15.34,
+"w": "And",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.0
+},
+{
+"t": 15.96,
+"e": 16.18,
+"w": "one",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.44,
+"e": 16.66,
+"w": "for",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 16.74,
+"e": 16.84,
+"w": "the",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 17.02,
+"e": 17.48,
+"w": "little",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 17.58,
+"e": 17.8,
+"w": "boy",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.88,
+"e": 17.96,
+"w": "who",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 18.14,
+"e": 18.64,
+"w": "lives",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 18.76,
+"e": 18.98,
+"w": "down",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 19.06,
+"e": 19.14,
+"w": "the",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 19.34,
+"e": 19.82,
+"w": "lane.",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 20.6,
+"e": 20.88,
+"w": "Baa,",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 21.16,
+"e": 21.44,
+"w": "baa,",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 21.72,
+"e": 22.1,
+"w": "black",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 22.28,
+"e": 22.56,
+"w": "sheep,",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 22.84,
+"e": 23.14,
+"w": "have",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 23.18,
+"e": 23.34,
+"w": "you",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 23.5,
+"e": 23.78,
+"w": "any",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 23.98,
+"e": 24.34,
+"w": "wool?",
+"row": 4,
+"line": 19,
+"kind": "word",
+"conf": 0.66
+},
+{
+"t": 25.68,
+"e": 26.14,
+"w": "Yes",
+"row": 5,
+"line": 21,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.14,
+"e": 26.61,
+"w": "sir,",
+"row": 5,
+"line": 21,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.61,
+"e": 27.07,
+"w": "yes",
+"row": 5,
+"line": 21,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.07,
+"e": 27.53,
+"w": "sir,",
+"row": 5,
+"line": 21,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.53,
+"e": 28.3,
+"w": "three",
+"row": 5,
+"line": 21,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.3,
+"e": 28.92,
+"w": "bags",
+"row": 5,
+"line": 21,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.92,
+"e": 29.54,
+"w": "full.",
+"row": 5,
+"line": 21,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 5,
+"pacing": "first 5 lines recorded; the rest paced like the most similar recorded line"
+}

@@ -6,6 +6,7 @@ high: B4
 tags: kids
 speed: 4
 # a template: the kids choose each verse
+layout: page
 ---
 [Chorus]
 G             C     G

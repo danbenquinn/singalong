@@ -5,6 +5,7 @@ low: D4
 high: D5
 tags: kids
 speed: 4
+layout: page
 ---
 G                 D7
 Happy birthday to you,

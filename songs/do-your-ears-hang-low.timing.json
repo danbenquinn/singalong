@@ -1,0 +1,838 @@
+{
+"version": 1,
+"song": "do-your-ears-hang-low.txt",
+"title": "Do Your Ears Hang Low?",
+"recording": "do-your-ears-hang-low.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:55",
+"duration": 24.77,
+"lyrics": "689f561f0701",
+"edited": [],
+"slots": [
+{
+"t": 1.58,
+"e": 1.66,
+"w": "Do",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 1.78,
+"e": 1.92,
+"w": "your",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 2.0,
+"e": 2.22,
+"w": "ears",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 2.28,
+"e": 2.54,
+"w": "hang",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 2.64,
+"e": 2.82,
+"w": "low?",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 3.0,
+"e": 3.08,
+"w": "Do",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 3.18,
+"e": 3.28,
+"w": "they",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 3.34,
+"e": 3.64,
+"w": "wobble",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 3.68,
+"e": 3.78,
+"w": "to",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 3.88,
+"e": 3.98,
+"w": "and",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 4.02,
+"e": 4.14,
+"w": "fro?",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 4.4,
+"e": 4.54,
+"w": "Can",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.12
+},
+{
+"t": 4.58,
+"e": 4.68,
+"w": "you",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 4.76,
+"e": 4.96,
+"w": "tie",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 4.98,
+"e": 5.12,
+"w": "them",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 5.18,
+"e": 5.3,
+"w": "in",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.26
+},
+{
+"t": 5.38,
+"e": 5.48,
+"w": "a",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 5.48,
+"e": 5.88,
+"w": "knot?",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 5.88,
+"e": 6.0,
+"w": "Can",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 6.04,
+"e": 6.14,
+"w": "you",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 6.22,
+"e": 6.42,
+"w": "tie",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.66
+},
+{
+"t": 6.44,
+"e": 6.58,
+"w": "them",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 6.64,
+"e": 6.76,
+"w": "in",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 6.82,
+"e": 6.84,
+"w": "a",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 6.96,
+"e": 7.14,
+"w": "bow?",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.66
+},
+{
+"t": 7.36,
+"e": 7.48,
+"w": "Can",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.5,
+"e": 7.6,
+"w": "you",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 7.66,
+"e": 7.84,
+"w": "throw",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 7.88,
+"e": 8.0,
+"w": "them",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.1,
+"e": 8.28,
+"w": "over",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.3,
+"e": 8.42,
+"w": "your",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.44,
+"e": 8.74,
+"w": "shoulder",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 8.82,
+"e": 9.0,
+"w": "like",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 9.02,
+"e": 9.04,
+"w": "a",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 9.16,
+"e": 9.78,
+"w": "continental",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 9.86,
+"e": 10.18,
+"w": "soldier?",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 10.26,
+"e": 10.34,
+"w": "Do",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 10.42,
+"e": 10.58,
+"w": "your",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 10.7,
+"e": 11.0,
+"w": "ears",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 11.46,
+"e": 11.72,
+"w": "hang",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.3
+},
+{
+"t": 12.0,
+"e": 12.4,
+"w": "low?",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.16,
+"est": true
+},
+{
+"t": 13.48,
+"e": 13.62,
+"w": "Do",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 13.62,
+"e": 13.9,
+"w": "your",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 13.9,
+"e": 14.17,
+"w": "ears",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 14.17,
+"e": 14.45,
+"w": "hang",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 14.45,
+"e": 14.66,
+"w": "low?",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 14.66,
+"e": 14.79,
+"w": "Do",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 14.79,
+"e": 15.07,
+"w": "they",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 15.07,
+"e": 15.49,
+"w": "wobble",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 15.49,
+"e": 15.62,
+"w": "to",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 15.62,
+"e": 15.83,
+"w": "and",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 15.83,
+"e": 16.04,
+"w": "fro?",
+"row": 4,
+"line": 12,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 16.34,
+"e": 16.55,
+"w": "Can",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 16.55,
+"e": 16.76,
+"w": "you",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 16.76,
+"e": 16.97,
+"w": "tie",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 16.97,
+"e": 17.25,
+"w": "them",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 17.25,
+"e": 17.39,
+"w": "in",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 17.39,
+"e": 17.46,
+"w": "a",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 17.46,
+"e": 17.75,
+"w": "knot?",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 17.75,
+"e": 17.96,
+"w": "Can",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 17.96,
+"e": 18.17,
+"w": "you",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 18.17,
+"e": 18.38,
+"w": "tie",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 18.38,
+"e": 18.66,
+"w": "them",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 18.66,
+"e": 18.8,
+"w": "in",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 18.8,
+"e": 18.87,
+"w": "a",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 18.87,
+"e": 19.08,
+"w": "bow?",
+"row": 5,
+"line": 14,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 19.38,
+"e": 19.54,
+"w": "Can",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 19.54,
+"e": 19.69,
+"w": "you",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 19.69,
+"e": 19.95,
+"w": "throw",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 19.95,
+"e": 20.16,
+"w": "them",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 20.16,
+"e": 20.37,
+"w": "over",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 20.37,
+"e": 20.58,
+"w": "your",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 20.58,
+"e": 21.0,
+"w": "shoulder",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 21.0,
+"e": 21.21,
+"w": "like",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 21.21,
+"e": 21.26,
+"w": "a",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 21.26,
+"e": 21.83,
+"w": "continental",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 21.83,
+"e": 22.2,
+"w": "soldier?",
+"row": 6,
+"line": 16,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 22.5,
+"e": 22.75,
+"w": "Do",
+"row": 7,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 22.75,
+"e": 23.26,
+"w": "your",
+"row": 7,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 23.26,
+"e": 23.76,
+"w": "ears",
+"row": 7,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 23.76,
+"e": 24.26,
+"w": "hang",
+"row": 7,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 24.26,
+"e": 24.64,
+"w": "low?",
+"row": 7,
+"line": 18,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 4,
+"pacing": "first 4 lines recorded; the rest paced like the most similar recorded line"
+}

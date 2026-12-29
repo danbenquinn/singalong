@@ -1,0 +1,1691 @@
+{
+"version": 1,
+"song": "the-erie-canal.txt",
+"title": "The Erie Canal (Low Bridge, Everybody Down)",
+"recording": "the-erie-canal.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:28:16",
+"duration": 56.6,
+"lyrics": "588e8dc8748b",
+"edited": [],
+"slots": [
+{
+"t": 1.36,
+"e": 1.44,
+"w": "I've",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 1.46,
+"e": 1.68,
+"w": "got",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 1.72,
+"e": 1.82,
+"w": "an",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 1.9,
+"e": 2.08,
+"w": "old",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 2.22,
+"e": 2.64,
+"w": "mule",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 2.68,
+"e": 2.78,
+"w": "and",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 2.82,
+"e": 2.92,
+"w": "her",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.98,
+"e": 3.26,
+"w": "name",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 3.3,
+"e": 3.46,
+"w": "is",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 3.62,
+"e": 4.06,
+"w": "Sal,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 4.54,
+"e": 5.2,
+"w": "Fifteen",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 5.34,
+"e": 5.8,
+"w": "miles",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 5.86,
+"e": 5.96,
+"w": "on",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.02,
+"e": 6.1,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 6.24,
+"e": 6.54,
+"w": "Erie",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 6.6,
+"e": 7.14,
+"w": "Canal.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 7.56,
+"e": 7.84,
+"w": "She's",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 7.9,
+"e": 7.92,
+"w": "a",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.02,
+"e": 8.26,
+"w": "good",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.36,
+"e": 8.62,
+"w": "old",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 8.7,
+"e": 9.18,
+"w": "worker",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 9.3,
+"e": 9.5,
+"w": "and",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 9.56,
+"e": 9.58,
+"w": "a",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 9.68,
+"e": 9.94,
+"w": "good",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.02,
+"e": 10.24,
+"w": "old",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 10.32,
+"e": 10.74,
+"w": "pal,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 11.28,
+"e": 11.96,
+"w": "Fifteen",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 12.1,
+"e": 12.58,
+"w": "miles",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.64,
+"e": 12.76,
+"w": "on",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.8,
+"e": 12.9,
+"w": "the",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 13.02,
+"e": 13.34,
+"w": "Erie",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 13.38,
+"e": 13.98,
+"w": "Canal.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 14.6,
+"e": 14.74,
+"w": "We've",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 14.76,
+"e": 15.02,
+"w": "hauled",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 15.14,
+"e": 15.4,
+"w": "some",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.54,
+"e": 16.24,
+"w": "barges",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 16.46,
+"e": 16.58,
+"w": "in",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.76,
+"e": 16.94,
+"w": "our",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.06,
+"e": 17.38,
+"w": "day,",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 18.04,
+"e": 18.4,
+"w": "Filled",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.5,
+"e": 18.74,
+"w": "with",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.94,
+"e": 19.54,
+"w": "lumber,",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 19.8,
+"e": 20.18,
+"w": "coal,",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 20.18,
+"e": 20.46,
+"w": "and",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.13,
+"est": true
+},
+{
+"t": 20.46,
+"e": 20.74,
+"w": "hay,",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.11,
+"est": true
+},
+{
+"t": 21.34,
+"e": 21.42,
+"w": "And",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 21.44,
+"e": 21.5,
+"w": "we",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 21.54,
+"e": 21.74,
+"w": "know",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 22.02,
+"e": 22.28,
+"w": "every",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 22.44,
+"e": 22.78,
+"w": "inch",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 23.26,
+"e": 23.42,
+"w": "of",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 23.5,
+"e": 23.6,
+"w": "the",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 23.84,
+"e": 24.14,
+"w": "way",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 24.58,
+"e": 24.74,
+"w": "From",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 24.84,
+"e": 25.74,
+"w": "Albany",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.66
+},
+{
+"t": 26.06,
+"e": 26.18,
+"w": "to",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 26.5,
+"e": 27.32,
+"w": "Buffalo.",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 28.26,
+"e": 28.56,
+"w": "Low",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 28.92,
+"e": 29.6,
+"w": "bridge,",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 30.02,
+"e": 30.74,
+"w": "everybody",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 30.86,
+"e": 31.36,
+"w": "down!",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 31.82,
+"e": 32.12,
+"w": "Low",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 32.42,
+"e": 32.96,
+"w": "bridge,",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 33.14,
+"e": 33.36,
+"w": "for",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 33.44,
+"e": 33.58,
+"w": "we're",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.26
+},
+{
+"t": 33.6,
+"e": 33.96,
+"w": "going",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 34.02,
+"e": 34.3,
+"w": "through",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 34.34,
+"e": 34.36,
+"w": "a",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 34.46,
+"e": 34.84,
+"w": "town!",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 35.2,
+"e": 35.28,
+"w": "And",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 35.3,
+"e": 35.46,
+"w": "you'll",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 35.48,
+"e": 35.8,
+"w": "always",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 35.82,
+"e": 36.0,
+"w": "know",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 36.08,
+"e": 36.2,
+"w": "your",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 36.24,
+"e": 36.66,
+"w": "neighbor,",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 37.0,
+"e": 37.16,
+"w": "You'll",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 37.2,
+"e": 37.52,
+"w": "always",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 37.54,
+"e": 37.72,
+"w": "know",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 37.82,
+"e": 37.94,
+"w": "your",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 38.0,
+"e": 38.34,
+"w": "pal,",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 38.76,
+"e": 38.84,
+"w": "If",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 38.88,
+"e": 38.96,
+"w": "you",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 39.06,
+"e": 39.3,
+"w": "ever",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.38,
+"e": 40.2,
+"w": "navigated",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 40.34,
+"e": 40.44,
+"w": "on",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 40.5,
+"e": 40.58,
+"w": "the",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 40.72,
+"e": 41.06,
+"w": "Erie",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 41.1,
+"e": 41.68,
+"w": "Canal.",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 42.76,
+"e": 42.88,
+"w": "We'd",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 0.16
+},
+{
+"t": 42.92,
+"e": 43.2,
+"w": "better",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 43.32,
+"e": 43.52,
+"w": "get",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.0,
+"e": 44.52,
+"w": "along",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 44.64,
+"e": 44.78,
+"w": "on",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 44.84,
+"e": 44.94,
+"w": "our",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 45.0,
+"e": 45.18,
+"w": "way,",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 45.32,
+"e": 45.54,
+"w": "old",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 45.64,
+"e": 46.02,
+"w": "gal,",
+"row": 13,
+"line": 42,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 46.56,
+"e": 47.26,
+"w": "Fifteen",
+"row": 14,
+"line": 44,
+"kind": "word",
+"conf": 0.42
+},
+{
+"t": 47.4,
+"e": 47.88,
+"w": "miles",
+"row": 14,
+"line": 44,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 47.94,
+"e": 48.06,
+"w": "on",
+"row": 14,
+"line": 44,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 48.1,
+"e": 48.18,
+"w": "the",
+"row": 14,
+"line": 44,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 48.32,
+"e": 48.64,
+"w": "Erie",
+"row": 14,
+"line": 44,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 48.68,
+"e": 49.28,
+"w": "Canal,",
+"row": 14,
+"line": 44,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 49.68,
+"e": 49.94,
+"w": "'Cause",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 49.98,
+"e": 50.06,
+"w": "you",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 50.12,
+"e": 50.34,
+"w": "bet",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 50.58,
+"e": 50.8,
+"w": "your",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 51.0,
+"e": 51.34,
+"w": "life",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 51.62,
+"e": 51.72,
+"w": "I'd",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 51.9,
+"e": 52.19,
+"w": "never",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 52.19,
+"e": 52.43,
+"w": "part",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 52.43,
+"e": 52.66,
+"w": "with",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 52.66,
+"e": 53.04,
+"w": "Sal,",
+"row": 15,
+"line": 46,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 53.62,
+"e": 54.34,
+"w": "Fifteen",
+"row": 16,
+"line": 48,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 54.48,
+"e": 54.92,
+"w": "miles",
+"row": 16,
+"line": 48,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 55.0,
+"e": 55.1,
+"w": "on",
+"row": 16,
+"line": 48,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 55.16,
+"e": 55.24,
+"w": "the",
+"row": 16,
+"line": 48,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 55.38,
+"e": 55.72,
+"w": "Erie",
+"row": 16,
+"line": 48,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 55.76,
+"e": 56.28,
+"w": "Canal.",
+"row": 16,
+"line": 48,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 56.94,
+"e": 57.24,
+"w": "Git",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.24,
+"e": 57.44,
+"w": "up",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.44,
+"e": 57.93,
+"w": "there,",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.93,
+"e": 58.33,
+"w": "mule,",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.33,
+"e": 58.73,
+"w": "here",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.73,
+"e": 59.22,
+"w": "comes",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.22,
+"e": 59.32,
+"w": "a",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.32,
+"e": 59.72,
+"w": "lock,",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.38,
+"e": 60.81,
+"w": "We'll",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.81,
+"e": 61.24,
+"w": "make",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.24,
+"e": 61.68,
+"w": "Rome",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.68,
+"e": 62.11,
+"w": "'bout",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.11,
+"e": 62.43,
+"w": "six",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.43,
+"e": 63.08,
+"w": "o'clock;",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.68,
+"e": 64.03,
+"w": "One",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.03,
+"e": 64.5,
+"w": "more",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.5,
+"e": 64.96,
+"w": "trip",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.96,
+"e": 65.31,
+"w": "and",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.31,
+"e": 65.78,
+"w": "back",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.78,
+"e": 66.25,
+"w": "we'll",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.25,
+"e": 66.48,
+"w": "go,",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.92,
+"e": 67.54,
+"w": "Right",
+"row": 20,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.54,
+"e": 68.04,
+"w": "back",
+"row": 20,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.04,
+"e": 68.54,
+"w": "home",
+"row": 20,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.54,
+"e": 68.79,
+"w": "to",
+"row": 20,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.79,
+"e": 69.66,
+"w": "Buffalo.",
+"row": 20,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.6,
+"e": 71.02,
+"w": "Low",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 71.02,
+"e": 71.87,
+"w": "bridge,",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 71.87,
+"e": 73.14,
+"w": "everybody",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 73.14,
+"e": 73.7,
+"w": "down!",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 74.16,
+"e": 74.43,
+"w": "Low",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 74.43,
+"e": 74.98,
+"w": "bridge,",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 74.98,
+"e": 75.26,
+"w": "for",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 75.26,
+"e": 75.62,
+"w": "we're",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 75.62,
+"e": 76.08,
+"w": "going",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 76.08,
+"e": 76.72,
+"w": "through",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 76.72,
+"e": 76.81,
+"w": "a",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 76.81,
+"e": 77.18,
+"w": "town!",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 77.54,
+"e": 77.69,
+"w": "And",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 77.69,
+"e": 77.93,
+"w": "you'll",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 77.93,
+"e": 78.22,
+"w": "always",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 78.22,
+"e": 78.42,
+"w": "know",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 78.42,
+"e": 78.61,
+"w": "your",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 78.61,
+"e": 79.0,
+"w": "neighbor,",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 79.34,
+"e": 79.64,
+"w": "You'll",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 79.64,
+"e": 80.01,
+"w": "always",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 80.01,
+"e": 80.25,
+"w": "know",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 80.25,
+"e": 80.5,
+"w": "your",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 80.5,
+"e": 80.68,
+"w": "pal,",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.1,
+"e": 81.28,
+"w": "If",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.28,
+"e": 81.56,
+"w": "you",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.56,
+"e": 81.92,
+"w": "ever",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 81.92,
+"e": 82.74,
+"w": "navigated",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 82.74,
+"e": 82.93,
+"w": "on",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 82.93,
+"e": 83.2,
+"w": "the",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 83.2,
+"e": 83.56,
+"w": "Erie",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 83.56,
+"e": 84.02,
+"w": "Canal.",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 17,
+"pacing": "first 17 lines recorded; the rest paced like the most similar recorded line"
+}

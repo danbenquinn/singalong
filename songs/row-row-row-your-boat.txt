@@ -6,6 +6,7 @@ high: C5
 tags: kids
 speed: 4
 # can be sung as a round: the next group starts when the first reaches "Gently"
+layout: page
 ---
 [Verse]
 C

@@ -1,0 +1,374 @@
+{
+"version": 1,
+"song": "daisy-bell.txt",
+"title": "Daisy Bell (Bicycle Built for Two)",
+"recording": "daisy-bell.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:50",
+"duration": 29.2,
+"lyrics": "ed53861cd170",
+"edited": [],
+"slots": [
+{
+"t": 1.68,
+"e": 2.7,
+"w": "Daisy,",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 3.52,
+"e": 4.56,
+"w": "Daisy,",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 5.28,
+"e": 5.5,
+"w": "give",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.62,
+"e": 5.7,
+"w": "me",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.88,
+"e": 6.08,
+"w": "your",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 6.28,
+"e": 6.98,
+"w": "answer,",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 7.16,
+"e": 7.3,
+"w": "do!",
+"row": 0,
+"line": 13,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 9.2,
+"e": 9.42,
+"w": "I'm",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.66
+},
+{
+"t": 9.8,
+"e": 10.2,
+"w": "half",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 10.7,
+"e": 11.84,
+"w": "crazy,",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 12.62,
+"e": 12.74,
+"w": "all",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.3
+},
+{
+"t": 12.84,
+"e": 13.06,
+"w": "for",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 13.14,
+"e": 13.24,
+"w": "the",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 13.46,
+"e": 13.86,
+"w": "love",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.14,
+"e": 14.3,
+"w": "of",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.46,
+"e": 14.64,
+"w": "you!",
+"row": 1,
+"line": 15,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.0,
+"e": 16.12,
+"w": "It",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.22,
+"e": 16.46,
+"w": "won't",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 16.56,
+"e": 16.66,
+"w": "be",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.9,
+"e": 16.92,
+"w": "a",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 17.06,
+"e": 17.92,
+"w": "stylish",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 18.04,
+"e": 18.84,
+"w": "marriage,",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 19.56,
+"e": 19.58,
+"w": "I",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 19.7,
+"e": 19.98,
+"w": "can't",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 20.32,
+"e": 20.98,
+"w": "afford",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 21.16,
+"e": 21.18,
+"w": "a",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.36,
+"e": 22.12,
+"w": "carriage,",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 22.8,
+"e": 22.98,
+"w": "But",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 23.12,
+"e": 23.36,
+"w": "you'll",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 23.62,
+"e": 23.8,
+"w": "look",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 23.9,
+"e": 24.2,
+"w": "sweet",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 24.5,
+"e": 25.02,
+"w": "upon",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 25.26,
+"e": 25.36,
+"w": "the",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 25.56,
+"e": 25.84,
+"w": "seat",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 25.94,
+"e": 26.1,
+"w": "Of",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 26.18,
+"e": 26.2,
+"w": "a",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 26.4,
+"e": 27.16,
+"w": "bicycle",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 27.28,
+"e": 27.54,
+"w": "built",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 27.86,
+"e": 28.04,
+"w": "for",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 28.16,
+"e": 28.4,
+"w": "two!",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.94
+}
+],
+"pacing": "whole song recorded"
+}

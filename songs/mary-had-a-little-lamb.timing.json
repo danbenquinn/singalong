@@ -1,0 +1,1577 @@
+{
+"version": 1,
+"song": "mary-had-a-little-lamb.txt",
+"title": "Mary Had a Little Lamb",
+"recording": "mary-had-a-little-lamb.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:29:14",
+"duration": 20.27,
+"lyrics": "a9567c24243c",
+"edited": [],
+"slots": [
+{
+"t": 1.02,
+"e": 1.46,
+"w": "Mary",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 1.54,
+"e": 1.76,
+"w": "had",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 1.82,
+"e": 1.84,
+"w": "a",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 2.02,
+"e": 2.42,
+"w": "little",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 2.5,
+"e": 2.82,
+"w": "lamb,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 3.08,
+"e": 3.5,
+"w": "little",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 3.58,
+"e": 3.84,
+"w": "lamb,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 4.14,
+"e": 4.56,
+"w": "little",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 4.64,
+"e": 4.9,
+"w": "lamb,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 5.22,
+"e": 5.62,
+"w": "Mary",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 5.7,
+"e": 5.94,
+"w": "had",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 6.02,
+"e": 6.04,
+"w": "a",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 6.2,
+"e": 6.6,
+"w": "little",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 6.68,
+"e": 6.94,
+"w": "lamb,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 7.02,
+"e": 7.14,
+"w": "its",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 7.2,
+"e": 7.46,
+"w": "fleece",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 7.5,
+"e": 7.62,
+"w": "was",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 7.7,
+"e": 7.94,
+"w": "white",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 8.04,
+"e": 8.14,
+"w": "as",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.26,
+"e": 8.64,
+"w": "snow.",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 9.68,
+"e": 10.34,
+"w": "Everywhere",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 10.38,
+"e": 10.54,
+"w": "that",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 10.66,
+"e": 11.0,
+"w": "Mary",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 11.16,
+"e": 11.44,
+"w": "went,",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 11.7,
+"e": 12.06,
+"w": "Mary",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 12.2,
+"e": 12.48,
+"w": "went,",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 12.76,
+"e": 13.12,
+"w": "Mary",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 13.26,
+"e": 13.5,
+"w": "went,",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 13.88,
+"e": 14.5,
+"w": "Everywhere",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 14.56,
+"e": 14.7,
+"w": "that",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 14.84,
+"e": 15.14,
+"w": "Mary",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 15.34,
+"e": 15.56,
+"w": "went,",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.74,
+"e": 15.82,
+"w": "the",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 15.88,
+"e": 16.12,
+"w": "lamb",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 16.16,
+"e": 16.3,
+"w": "was",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.42,
+"e": 16.62,
+"w": "sure",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 16.7,
+"e": 16.8,
+"w": "to",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 17.02,
+"e": 17.14,
+"w": "go.",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 18.16,
+"e": 18.36,
+"w": "It",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.36,
+"e": 19.18,
+"w": "followed",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.18,
+"e": 19.49,
+"w": "her",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.49,
+"e": 19.69,
+"w": "to",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.69,
+"e": 20.3,
+"w": "school",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.3,
+"e": 20.61,
+"w": "one",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.61,
+"e": 20.92,
+"w": "day,",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.92,
+"e": 21.53,
+"w": "school",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.53,
+"e": 21.84,
+"w": "one",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.84,
+"e": 22.14,
+"w": "day,",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.14,
+"e": 22.75,
+"w": "school",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.75,
+"e": 23.06,
+"w": "one",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.06,
+"e": 23.37,
+"w": "day,",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.69,
+"e": 23.82,
+"w": "It",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.82,
+"e": 24.37,
+"w": "followed",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.37,
+"e": 24.58,
+"w": "her",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.58,
+"e": 24.71,
+"w": "to",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.71,
+"e": 25.12,
+"w": "school",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.12,
+"e": 25.33,
+"w": "one",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.33,
+"e": 25.53,
+"w": "day,",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.53,
+"e": 25.88,
+"w": "which",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.88,
+"e": 26.08,
+"w": "was",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.08,
+"e": 26.56,
+"w": "against",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.56,
+"e": 26.77,
+"w": "the",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.77,
+"e": 27.11,
+"w": "rules.",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.15,
+"e": 28.35,
+"w": "It",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.35,
+"e": 28.75,
+"w": "made",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.75,
+"e": 29.05,
+"w": "the",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.05,
+"e": 29.86,
+"w": "children",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.86,
+"e": 30.36,
+"w": "laugh",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.36,
+"e": 30.66,
+"w": "and",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.66,
+"e": 31.06,
+"w": "play,",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.06,
+"e": 31.57,
+"w": "laugh",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.57,
+"e": 31.87,
+"w": "and",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.87,
+"e": 32.27,
+"w": "play,",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.27,
+"e": 32.77,
+"w": "laugh",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.77,
+"e": 33.07,
+"w": "and",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.07,
+"e": 33.48,
+"w": "play,",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.86,
+"e": 33.99,
+"w": "It",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.99,
+"e": 34.27,
+"w": "made",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.27,
+"e": 34.48,
+"w": "the",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.48,
+"e": 35.03,
+"w": "children",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.03,
+"e": 35.38,
+"w": "laugh",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.38,
+"e": 35.59,
+"w": "and",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.59,
+"e": 35.87,
+"w": "play,",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.87,
+"e": 36.01,
+"w": "to",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.01,
+"e": 36.21,
+"w": "see",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.21,
+"e": 36.28,
+"w": "a",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.28,
+"e": 36.56,
+"w": "lamb",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.56,
+"e": 36.7,
+"w": "at",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.7,
+"e": 37.12,
+"w": "school.",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.14,
+"e": 38.38,
+"w": "And",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.38,
+"e": 38.54,
+"w": "so",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.54,
+"e": 38.78,
+"w": "the",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.78,
+"e": 39.35,
+"w": "teacher",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.35,
+"e": 39.83,
+"w": "turned",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.83,
+"e": 39.99,
+"w": "it",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.99,
+"e": 40.24,
+"w": "out,",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.24,
+"e": 40.72,
+"w": "turned",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.72,
+"e": 40.88,
+"w": "it",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.88,
+"e": 41.13,
+"w": "out,",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.13,
+"e": 41.61,
+"w": "turned",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.61,
+"e": 41.77,
+"w": "it",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.77,
+"e": 42.02,
+"w": "out,",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.34,
+"e": 42.55,
+"w": "And",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.55,
+"e": 42.69,
+"w": "so",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.69,
+"e": 42.91,
+"w": "the",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.91,
+"e": 43.4,
+"w": "teacher",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.4,
+"e": 43.83,
+"w": "turned",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.83,
+"e": 43.97,
+"w": "it",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.97,
+"e": 44.19,
+"w": "out,",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.19,
+"e": 44.4,
+"w": "but",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.4,
+"e": 44.76,
+"w": "still",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.76,
+"e": 44.9,
+"w": "it",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.9,
+"e": 45.47,
+"w": "lingered",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.47,
+"e": 45.76,
+"w": "near.",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.8,
+"e": 47.11,
+"w": "Why",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.11,
+"e": 47.54,
+"w": "does",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.54,
+"e": 47.86,
+"w": "the",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.86,
+"e": 48.28,
+"w": "lamb",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.28,
+"e": 48.71,
+"w": "love",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.71,
+"e": 49.13,
+"w": "Mary",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.13,
+"e": 49.34,
+"w": "so,",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.34,
+"e": 49.77,
+"w": "Mary",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.77,
+"e": 49.98,
+"w": "so,",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.98,
+"e": 50.4,
+"w": "Mary",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.4,
+"e": 50.62,
+"w": "so,",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.0,
+"e": 51.22,
+"w": "Why",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.22,
+"e": 51.53,
+"w": "does",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.53,
+"e": 51.75,
+"w": "the",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.75,
+"e": 52.06,
+"w": "lamb",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.06,
+"e": 52.36,
+"w": "love",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.36,
+"e": 52.66,
+"w": "Mary",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.66,
+"e": 52.81,
+"w": "so,",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.81,
+"e": 53.04,
+"w": "the",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.04,
+"e": 53.42,
+"w": "eager",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.42,
+"e": 54.03,
+"w": "children",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.03,
+"e": 54.26,
+"w": "cry.",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.28,
+"e": 55.52,
+"w": "Why,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.52,
+"e": 55.84,
+"w": "Mary",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.84,
+"e": 56.25,
+"w": "loves",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.25,
+"e": 56.49,
+"w": "the",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.49,
+"e": 56.81,
+"w": "lamb,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.81,
+"e": 57.05,
+"w": "you",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.05,
+"e": 57.38,
+"w": "know,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.38,
+"e": 57.7,
+"w": "lamb,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.7,
+"e": 57.94,
+"w": "you",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.94,
+"e": 58.27,
+"w": "know,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.27,
+"e": 58.59,
+"w": "lamb,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.59,
+"e": 58.83,
+"w": "you",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.83,
+"e": 59.16,
+"w": "know,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.48,
+"e": 59.71,
+"w": "Why,",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.71,
+"e": 60.02,
+"w": "Mary",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.02,
+"e": 60.41,
+"w": "loves",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.41,
+"e": 60.64,
+"w": "the",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.64,
+"e": 60.95,
+"w": "lamb,",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.95,
+"e": 61.19,
+"w": "you",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.19,
+"e": 61.5,
+"w": "know,",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.5,
+"e": 61.73,
+"w": "the",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.73,
+"e": 62.27,
+"w": "teacher",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.27,
+"e": 62.51,
+"w": "did",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.51,
+"e": 62.9,
+"w": "reply.",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 4,
+"pacing": "first 4 lines recorded; the rest paced like the most similar recorded line"
+}

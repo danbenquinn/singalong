@@ -1,0 +1,1033 @@
+{
+"version": 1,
+"song": "shenandoah.txt",
+"title": "Shenandoah",
+"recording": "shenandoah.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:29:41",
+"duration": 42.11,
+"lyrics": "1d62d0f50da4",
+"edited": [],
+"slots": [
+{
+"t": 1.44,
+"e": 1.76,
+"w": "Oh",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 2.34,
+"e": 3.56,
+"w": "Shenandoah,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 5.58,
+"e": 5.6,
+"w": "I",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 5.82,
+"e": 6.18,
+"w": "long",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 6.36,
+"e": 6.5,
+"w": "to",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 6.96,
+"e": 7.26,
+"w": "see",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 7.38,
+"e": 7.6,
+"w": "you,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 9.58,
+"e": 10.44,
+"w": "Away,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 12.02,
+"e": 12.18,
+"w": "you",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 12.5,
+"e": 13.26,
+"w": "rolling",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 13.52,
+"e": 14.04,
+"w": "river.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.4,
+"e": 16.56,
+"w": "Oh",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.46
+},
+{
+"t": 16.94,
+"e": 19.68,
+"w": "Shenandoah,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 19.78,
+"e": 19.8,
+"w": "I",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.2
+},
+{
+"t": 20.1,
+"e": 20.56,
+"w": "long",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 20.96,
+"e": 21.06,
+"w": "to",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.28,
+"e": 21.52,
+"w": "see",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.62,
+"e": 21.78,
+"w": "you,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 24.04,
+"e": 24.68,
+"w": "Away,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 26.24,
+"e": 26.38,
+"w": "I'm",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 26.56,
+"e": 27.36,
+"w": "bound",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 27.44,
+"e": 27.98,
+"w": "away,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 30.14,
+"e": 30.62,
+"w": "'cross",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 30.76,
+"e": 30.88,
+"w": "the",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 31.22,
+"e": 32.04,
+"w": "wide",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 33.04,
+"e": 33.84,
+"w": "Missouri.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 36.5,
+"e": 36.66,
+"w": "Oh",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 37.0,
+"e": 39.36,
+"w": "Shenandoah,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 39.44,
+"e": 39.46,
+"w": "I",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 39.64,
+"e": 40.02,
+"w": "love",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 40.14,
+"e": 40.38,
+"w": "your",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 40.62,
+"e": 41.18,
+"w": "daughter,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 44.64,
+"e": 45.58,
+"w": "Away,",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.58,
+"e": 46.28,
+"w": "you",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.28,
+"e": 47.93,
+"w": "rolling",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.93,
+"e": 49.1,
+"w": "river.",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.46,
+"e": 52.0,
+"w": "For",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.0,
+"e": 52.54,
+"w": "her",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.54,
+"e": 52.89,
+"w": "I'd",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.89,
+"e": 53.79,
+"w": "cross",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.79,
+"e": 54.51,
+"w": "your",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.51,
+"e": 55.76,
+"w": "roaming",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.76,
+"e": 56.84,
+"w": "waters,",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.1,
+"e": 60.22,
+"w": "Away,",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.22,
+"e": 60.78,
+"w": "I'm",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.78,
+"e": 62.18,
+"w": "bound",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.18,
+"e": 63.3,
+"w": "away,",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.3,
+"e": 64.7,
+"w": "'cross",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.7,
+"e": 65.54,
+"w": "the",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.54,
+"e": 66.66,
+"w": "wide",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.66,
+"e": 68.9,
+"w": "Missouri.",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.56,
+"e": 72.14,
+"w": "'Tis",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.14,
+"e": 73.1,
+"w": "seven",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.1,
+"e": 74.06,
+"w": "years",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.06,
+"e": 75.03,
+"w": "since",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.03,
+"e": 75.8,
+"w": "last",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.8,
+"e": 76.37,
+"w": "I've",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.37,
+"e": 77.14,
+"w": "seen",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.14,
+"e": 77.72,
+"w": "you,",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.7,
+"e": 80.64,
+"w": "Away,",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.64,
+"e": 81.34,
+"w": "you",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.34,
+"e": 82.99,
+"w": "rolling",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.99,
+"e": 84.16,
+"w": "river.",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.52,
+"e": 87.02,
+"w": "'Tis",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.02,
+"e": 87.86,
+"w": "seven",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.86,
+"e": 88.71,
+"w": "years",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.71,
+"e": 89.55,
+"w": "since",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.55,
+"e": 90.22,
+"w": "last",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.22,
+"e": 90.72,
+"w": "I've",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.72,
+"e": 91.4,
+"w": "seen",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.4,
+"e": 91.9,
+"w": "you,",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.16,
+"e": 95.22,
+"w": "Away,",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.22,
+"e": 96.28,
+"w": "we're",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.28,
+"e": 97.6,
+"w": "bound",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.6,
+"e": 98.66,
+"w": "away,",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.66,
+"e": 99.99,
+"w": "'cross",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.99,
+"e": 100.78,
+"w": "the",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.78,
+"e": 101.84,
+"w": "wide",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.84,
+"e": 103.96,
+"w": "Missouri.",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.62,
+"e": 107.11,
+"w": "Oh",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.11,
+"e": 109.58,
+"w": "Shenandoah,",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.58,
+"e": 109.82,
+"w": "I",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.82,
+"e": 110.81,
+"w": "long",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 110.81,
+"e": 111.3,
+"w": "to",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.3,
+"e": 112.04,
+"w": "see",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.04,
+"e": 112.78,
+"w": "you,",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.76,
+"e": 115.7,
+"w": "Away,",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.7,
+"e": 116.4,
+"w": "you",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.4,
+"e": 118.05,
+"w": "rolling",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.05,
+"e": 119.22,
+"w": "river.",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 121.58,
+"e": 122.01,
+"w": "Oh",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 122.01,
+"e": 124.16,
+"w": "Shenandoah,",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 124.16,
+"e": 124.38,
+"w": "I",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 124.38,
+"e": 125.24,
+"w": "long",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.24,
+"e": 125.67,
+"w": "to",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.67,
+"e": 126.31,
+"w": "see",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 126.31,
+"e": 126.96,
+"w": "you,",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 129.22,
+"e": 130.34,
+"w": "Away,",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 130.34,
+"e": 130.9,
+"w": "I'm",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 130.9,
+"e": 132.3,
+"w": "bound",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 132.3,
+"e": 133.42,
+"w": "away,",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 133.42,
+"e": 134.82,
+"w": "'cross",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 134.82,
+"e": 135.66,
+"w": "the",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.66,
+"e": 136.78,
+"w": "wide",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 136.78,
+"e": 139.02,
+"w": "Missouri.",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 5,
+"pacing": "first 5 lines recorded; the rest paced like the most similar recorded line"
+}

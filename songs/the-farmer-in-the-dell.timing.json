@@ -1,0 +1,1750 @@
+{
+"version": 1,
+"song": "the-farmer-in-the-dell.txt",
+"title": "The Farmer in the Dell",
+"recording": "the-farmer-in-the-dell.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:01",
+"duration": 18.26,
+"lyrics": "d1ed24a5b391",
+"edited": [],
+"slots": [
+{
+"t": 1.2,
+"e": 1.28,
+"w": "The",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 1.36,
+"e": 1.82,
+"w": "farmer",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 1.94,
+"e": 2.08,
+"w": "in",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 2.2,
+"e": 2.28,
+"w": "the",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 2.38,
+"e": 2.66,
+"w": "dell,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 3.18,
+"e": 3.26,
+"w": "The",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 3.34,
+"e": 3.8,
+"w": "farmer",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 3.94,
+"e": 4.06,
+"w": "in",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 4.16,
+"e": 4.26,
+"w": "the",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 4.36,
+"e": 4.64,
+"w": "dell,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 5.42,
+"e": 6.02,
+"w": "Hi-ho,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 6.26,
+"e": 6.34,
+"w": "the",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 6.44,
+"e": 7.06,
+"w": "derry-o,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 7.28,
+"e": 7.36,
+"w": "The",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 7.46,
+"e": 7.9,
+"w": "farmer",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 8.04,
+"e": 8.18,
+"w": "in",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 8.3,
+"e": 8.38,
+"w": "the",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 8.48,
+"e": 8.78,
+"w": "dell.",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 10.06,
+"e": 10.14,
+"w": "The",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 10.22,
+"e": 10.62,
+"w": "farmer",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 10.7,
+"e": 11.04,
+"w": "takes",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 11.08,
+"e": 11.1,
+"w": "a",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 11.2,
+"e": 11.52,
+"w": "wife,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 11.96,
+"e": 12.04,
+"w": "The",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 12.14,
+"e": 12.58,
+"w": "farmer",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 12.66,
+"e": 12.98,
+"w": "takes",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 13.04,
+"e": 13.06,
+"w": "a",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 13.16,
+"e": 13.5,
+"w": "wife,",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 14.16,
+"e": 14.72,
+"w": "Hi-ho,",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 14.72,
+"e": 15.14,
+"w": "the",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 15.14,
+"e": 15.76,
+"w": "derry-o,",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 15.98,
+"e": 16.06,
+"w": "The",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 16.14,
+"e": 16.58,
+"w": "farmer",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 16.66,
+"e": 17.0,
+"w": "takes",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 17.06,
+"e": 17.08,
+"w": "a",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 17.16,
+"e": 17.58,
+"w": "wife.",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 18.76,
+"e": 19.0,
+"w": "The",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.0,
+"e": 19.33,
+"w": "wife",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.33,
+"e": 19.73,
+"w": "takes",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.73,
+"e": 19.81,
+"w": "a",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.81,
+"e": 20.22,
+"w": "child,",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.66,
+"e": 20.92,
+"w": "The",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.92,
+"e": 21.26,
+"w": "wife",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.26,
+"e": 21.69,
+"w": "takes",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.69,
+"e": 21.77,
+"w": "a",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.77,
+"e": 22.2,
+"w": "child,",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.86,
+"e": 23.35,
+"w": "Hi-ho,",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.35,
+"e": 23.72,
+"w": "the",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.72,
+"e": 24.46,
+"w": "derry-o,",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.76,
+"e": 25.03,
+"w": "The",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.03,
+"e": 25.38,
+"w": "wife",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.38,
+"e": 25.83,
+"w": "takes",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.83,
+"e": 25.92,
+"w": "a",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.92,
+"e": 26.36,
+"w": "child.",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.54,
+"e": 27.77,
+"w": "The",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.77,
+"e": 28.15,
+"w": "child",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.15,
+"e": 28.54,
+"w": "takes",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.54,
+"e": 28.62,
+"w": "a",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.62,
+"e": 29.0,
+"w": "nurse,",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.44,
+"e": 29.68,
+"w": "The",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.68,
+"e": 30.09,
+"w": "child",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.09,
+"e": 30.49,
+"w": "takes",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.49,
+"e": 30.57,
+"w": "a",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.57,
+"e": 30.98,
+"w": "nurse,",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.64,
+"e": 32.13,
+"w": "Hi-ho,",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.13,
+"e": 32.5,
+"w": "the",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.5,
+"e": 33.24,
+"w": "derry-o,",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.54,
+"e": 33.79,
+"w": "The",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.79,
+"e": 34.21,
+"w": "child",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.21,
+"e": 34.63,
+"w": "takes",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.63,
+"e": 34.72,
+"w": "a",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.72,
+"e": 35.14,
+"w": "nurse.",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.32,
+"e": 36.58,
+"w": "The",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.58,
+"e": 37.01,
+"w": "nurse",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.01,
+"e": 37.44,
+"w": "takes",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.44,
+"e": 37.52,
+"w": "a",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.52,
+"e": 37.78,
+"w": "cow,",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.22,
+"e": 38.49,
+"w": "The",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.49,
+"e": 38.94,
+"w": "nurse",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.94,
+"e": 39.4,
+"w": "takes",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.4,
+"e": 39.49,
+"w": "a",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.49,
+"e": 39.76,
+"w": "cow,",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.42,
+"e": 40.91,
+"w": "Hi-ho,",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.91,
+"e": 41.28,
+"w": "the",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.28,
+"e": 42.02,
+"w": "derry-o,",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.32,
+"e": 42.6,
+"w": "The",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.6,
+"e": 43.07,
+"w": "nurse",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.07,
+"e": 43.54,
+"w": "takes",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.54,
+"e": 43.64,
+"w": "a",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.64,
+"e": 43.92,
+"w": "cow.",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.1,
+"e": 45.39,
+"w": "The",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.39,
+"e": 45.68,
+"w": "cow",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.68,
+"e": 46.17,
+"w": "takes",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.17,
+"e": 46.27,
+"w": "a",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.27,
+"e": 46.56,
+"w": "dog,",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.0,
+"e": 47.31,
+"w": "The",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.31,
+"e": 47.62,
+"w": "cow",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.62,
+"e": 48.13,
+"w": "takes",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.13,
+"e": 48.23,
+"w": "a",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.23,
+"e": 48.54,
+"w": "dog,",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.2,
+"e": 49.69,
+"w": "Hi-ho,",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.69,
+"e": 50.06,
+"w": "the",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.06,
+"e": 50.8,
+"w": "derry-o,",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.1,
+"e": 51.42,
+"w": "The",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.42,
+"e": 51.74,
+"w": "cow",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.74,
+"e": 52.27,
+"w": "takes",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.27,
+"e": 52.38,
+"w": "a",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.38,
+"e": 52.7,
+"w": "dog.",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.88,
+"e": 54.17,
+"w": "The",
+"row": 24,
+"line": 71,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.17,
+"e": 54.46,
+"w": "dog",
+"row": 24,
+"line": 71,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.46,
+"e": 54.95,
+"w": "takes",
+"row": 24,
+"line": 71,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.95,
+"e": 55.05,
+"w": "a",
+"row": 24,
+"line": 71,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.05,
+"e": 55.34,
+"w": "cat,",
+"row": 24,
+"line": 71,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.78,
+"e": 56.09,
+"w": "The",
+"row": 25,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.09,
+"e": 56.4,
+"w": "dog",
+"row": 25,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.4,
+"e": 56.91,
+"w": "takes",
+"row": 25,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.91,
+"e": 57.01,
+"w": "a",
+"row": 25,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.01,
+"e": 57.32,
+"w": "cat,",
+"row": 25,
+"line": 73,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.98,
+"e": 58.47,
+"w": "Hi-ho,",
+"row": 26,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.47,
+"e": 58.84,
+"w": "the",
+"row": 26,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.84,
+"e": 59.58,
+"w": "derry-o,",
+"row": 26,
+"line": 75,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.88,
+"e": 60.2,
+"w": "The",
+"row": 27,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.2,
+"e": 60.52,
+"w": "dog",
+"row": 27,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.52,
+"e": 61.05,
+"w": "takes",
+"row": 27,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.05,
+"e": 61.16,
+"w": "a",
+"row": 27,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.16,
+"e": 61.48,
+"w": "cat.",
+"row": 27,
+"line": 77,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.66,
+"e": 62.95,
+"w": "The",
+"row": 28,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.95,
+"e": 63.24,
+"w": "cat",
+"row": 28,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.24,
+"e": 63.73,
+"w": "takes",
+"row": 28,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.73,
+"e": 63.83,
+"w": "a",
+"row": 28,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.83,
+"e": 64.12,
+"w": "rat,",
+"row": 28,
+"line": 81,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.56,
+"e": 64.87,
+"w": "The",
+"row": 29,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.87,
+"e": 65.18,
+"w": "cat",
+"row": 29,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.18,
+"e": 65.69,
+"w": "takes",
+"row": 29,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.69,
+"e": 65.79,
+"w": "a",
+"row": 29,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.79,
+"e": 66.1,
+"w": "rat,",
+"row": 29,
+"line": 83,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.76,
+"e": 67.25,
+"w": "Hi-ho,",
+"row": 30,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.25,
+"e": 67.62,
+"w": "the",
+"row": 30,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.62,
+"e": 68.36,
+"w": "derry-o,",
+"row": 30,
+"line": 85,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.66,
+"e": 68.98,
+"w": "The",
+"row": 31,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.98,
+"e": 69.3,
+"w": "cat",
+"row": 31,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.3,
+"e": 69.83,
+"w": "takes",
+"row": 31,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.83,
+"e": 69.94,
+"w": "a",
+"row": 31,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.94,
+"e": 70.26,
+"w": "rat.",
+"row": 31,
+"line": 87,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.44,
+"e": 71.66,
+"w": "The",
+"row": 32,
+"line": 91,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.66,
+"e": 71.88,
+"w": "rat",
+"row": 32,
+"line": 91,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.88,
+"e": 72.24,
+"w": "takes",
+"row": 32,
+"line": 91,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.24,
+"e": 72.46,
+"w": "the",
+"row": 32,
+"line": 91,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.46,
+"e": 72.9,
+"w": "cheese,",
+"row": 32,
+"line": 91,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.34,
+"e": 73.57,
+"w": "The",
+"row": 33,
+"line": 93,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.57,
+"e": 73.8,
+"w": "rat",
+"row": 33,
+"line": 93,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.8,
+"e": 74.19,
+"w": "takes",
+"row": 33,
+"line": 93,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.19,
+"e": 74.42,
+"w": "the",
+"row": 33,
+"line": 93,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.42,
+"e": 74.88,
+"w": "cheese,",
+"row": 33,
+"line": 93,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.54,
+"e": 76.03,
+"w": "Hi-ho,",
+"row": 34,
+"line": 95,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.03,
+"e": 76.4,
+"w": "the",
+"row": 34,
+"line": 95,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.4,
+"e": 77.14,
+"w": "derry-o,",
+"row": 34,
+"line": 95,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.44,
+"e": 77.68,
+"w": "The",
+"row": 35,
+"line": 97,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.68,
+"e": 77.92,
+"w": "rat",
+"row": 35,
+"line": 97,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.92,
+"e": 78.32,
+"w": "takes",
+"row": 35,
+"line": 97,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.32,
+"e": 78.56,
+"w": "the",
+"row": 35,
+"line": 97,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.56,
+"e": 79.04,
+"w": "cheese.",
+"row": 35,
+"line": 97,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.22,
+"e": 80.44,
+"w": "The",
+"row": 36,
+"line": 101,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.44,
+"e": 80.88,
+"w": "cheese",
+"row": 36,
+"line": 101,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.88,
+"e": 81.32,
+"w": "stands",
+"row": 36,
+"line": 101,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.32,
+"e": 81.68,
+"w": "alone,",
+"row": 36,
+"line": 101,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.12,
+"e": 82.35,
+"w": "The",
+"row": 37,
+"line": 103,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.35,
+"e": 82.81,
+"w": "cheese",
+"row": 37,
+"line": 103,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.81,
+"e": 83.28,
+"w": "stands",
+"row": 37,
+"line": 103,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.28,
+"e": 83.66,
+"w": "alone,",
+"row": 37,
+"line": 103,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.32,
+"e": 84.81,
+"w": "Hi-ho,",
+"row": 38,
+"line": 105,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.81,
+"e": 85.18,
+"w": "the",
+"row": 38,
+"line": 105,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.18,
+"e": 85.92,
+"w": "derry-o,",
+"row": 38,
+"line": 105,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.22,
+"e": 86.46,
+"w": "The",
+"row": 39,
+"line": 107,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.46,
+"e": 86.94,
+"w": "cheese",
+"row": 39,
+"line": 107,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.94,
+"e": 87.42,
+"w": "stands",
+"row": 39,
+"line": 107,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.42,
+"e": 87.82,
+"w": "alone.",
+"row": 39,
+"line": 107,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 8,
+"pacing": "first 8 lines recorded; the rest paced like the most similar recorded line"
+}

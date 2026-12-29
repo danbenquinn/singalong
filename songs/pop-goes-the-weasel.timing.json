@@ -1,0 +1,632 @@
+{
+"version": 1,
+"song": "pop-goes-the-weasel.txt",
+"title": "Pop! Goes the Weasel",
+"recording": "pop-goes-the-weasel.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:29:28",
+"duration": 18.28,
+"lyrics": "54f69be4cca0",
+"edited": [],
+"slots": [
+{
+"t": 1.18,
+"e": 1.42,
+"w": "All",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 1.5,
+"e": 1.9,
+"w": "around",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 1.94,
+"e": 2.0,
+"w": "the",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 2.08,
+"e": 2.48,
+"w": "mulberry",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.73
+},
+{
+"t": 2.56,
+"e": 2.82,
+"w": "bush,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 2.92,
+"e": 3.0,
+"w": "The",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 3.06,
+"e": 3.46,
+"w": "monkey",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 3.56,
+"e": 3.86,
+"w": "chased",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 3.9,
+"e": 3.98,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 4.1,
+"e": 4.68,
+"w": "weasel;",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 4.94,
+"e": 5.02,
+"w": "The",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 5.1,
+"e": 5.52,
+"w": "monkey",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 5.6,
+"e": 5.84,
+"w": "thought",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 5.92,
+"e": 6.1,
+"w": "'twas",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 6.18,
+"e": 6.4,
+"w": "all",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 6.46,
+"e": 6.54,
+"w": "in",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 6.6,
+"e": 6.78,
+"w": "fun,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 7.1,
+"e": 7.3,
+"w": "Pop!",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 7.6,
+"e": 7.88,
+"w": "goes",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 7.94,
+"e": 8.02,
+"w": "the",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 8.14,
+"e": 8.9,
+"w": "weasel.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 9.9,
+"e": 9.92,
+"w": "A",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 10.06,
+"e": 10.48,
+"w": "penny",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 10.58,
+"e": 10.82,
+"w": "for",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 10.94,
+"e": 10.96,
+"w": "a",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 11.02,
+"e": 11.4,
+"w": "spool",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 11.44,
+"e": 11.52,
+"w": "of",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 11.6,
+"e": 11.88,
+"w": "thread,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 11.98,
+"e": 12.0,
+"w": "A",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.1,
+"e": 12.48,
+"w": "penny",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 12.56,
+"e": 12.76,
+"w": "for",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 12.92,
+"e": 12.94,
+"w": "a",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 13.08,
+"e": 13.72,
+"w": "needle;",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 14.04,
+"e": 14.3,
+"w": "That's",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 14.38,
+"e": 14.48,
+"w": "the",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 14.54,
+"e": 14.74,
+"w": "way",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.84,
+"e": 14.94,
+"w": "the",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 15.02,
+"e": 15.4,
+"w": "money",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 15.52,
+"e": 15.78,
+"w": "goes,",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 16.0,
+"e": 16.22,
+"w": "Pop!",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 16.5,
+"e": 16.76,
+"w": "goes",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 16.82,
+"e": 16.9,
+"w": "the",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 16.98,
+"e": 17.7,
+"w": "weasel.",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 18.8,
+"e": 19.06,
+"w": "I've",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.06,
+"e": 19.23,
+"w": "no",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.23,
+"e": 19.57,
+"w": "time",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.57,
+"e": 19.75,
+"w": "to",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.75,
+"e": 20.18,
+"w": "plead",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.18,
+"e": 20.44,
+"w": "and",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.44,
+"e": 20.78,
+"w": "pine,",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.08,
+"e": 21.37,
+"w": "I've",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.37,
+"e": 21.56,
+"w": "no",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.56,
+"e": 21.95,
+"w": "time",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.95,
+"e": 22.14,
+"w": "to",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.14,
+"e": 22.82,
+"w": "wheedle;",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.14,
+"e": 23.43,
+"w": "Kiss",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.43,
+"e": 23.57,
+"w": "me",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.57,
+"e": 23.94,
+"w": "quick",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.94,
+"e": 24.16,
+"w": "and",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.16,
+"e": 24.45,
+"w": "then",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.45,
+"e": 24.59,
+"w": "I'm",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.59,
+"e": 24.88,
+"w": "gone,",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.18,
+"e": 25.5,
+"w": "Pop!",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.5,
+"e": 25.92,
+"w": "goes",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.92,
+"e": 26.24,
+"w": "the",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.24,
+"e": 26.88,
+"w": "weasel.",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 8,
+"pacing": "first 8 lines recorded; the rest paced like the most similar recorded line"
+}

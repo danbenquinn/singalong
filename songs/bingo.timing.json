@@ -1,0 +1,1187 @@
+{
+"version": 1,
+"song": "bingo.txt",
+"title": "Bingo",
+"recording": "bingo.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:44",
+"duration": 20.37,
+"lyrics": "a4c7eb1f9f44",
+"edited": [],
+"slots": [
+{
+"t": 1.56,
+"e": 1.76,
+"w": "There",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 1.84,
+"e": 2.12,
+"w": "was",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 2.18,
+"e": 2.2,
+"w": "a",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 2.36,
+"e": 2.8,
+"w": "farmer",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 2.9,
+"e": 3.22,
+"w": "had",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 3.28,
+"e": 3.3,
+"w": "a",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.54
+},
+{
+"t": 3.46,
+"e": 3.74,
+"w": "dog,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 3.78,
+"e": 3.92,
+"w": "And",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 3.98,
+"e": 4.34,
+"w": "Bingo",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 4.52,
+"e": 4.85,
+"w": "was",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.13,
+"est": true
+},
+{
+"t": 4.85,
+"e": 5.18,
+"w": "his",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.07,
+"est": true
+},
+{
+"t": 5.18,
+"e": 5.72,
+"w": "name-o.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.04,
+"est": true
+},
+{
+"t": 6.18,
+"e": 7.94,
+"w": "B-I-N-G-O,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.22
+},
+{
+"t": 8.4,
+"e": 10.12,
+"w": "B-I-N-G-O,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 10.64,
+"e": 12.34,
+"w": "B-I-N-G-O,",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 12.54,
+"e": 12.66,
+"w": "And",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.31
+},
+{
+"t": 12.78,
+"e": 13.12,
+"w": "Bingo",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 13.3,
+"e": 13.52,
+"w": "was",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 13.6,
+"e": 13.74,
+"w": "his",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.26
+},
+{
+"t": 13.94,
+"e": 14.5,
+"w": "name-o.",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.13,
+"est": true
+},
+{
+"t": 15.8,
+"e": 16.0,
+"w": "There",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 16.06,
+"e": 16.34,
+"w": "was",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 16.42,
+"e": 16.44,
+"w": "a",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 16.58,
+"e": 17.02,
+"w": "farmer",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 17.12,
+"e": 17.42,
+"w": "had",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 17.48,
+"e": 17.5,
+"w": "a",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 17.66,
+"e": 17.92,
+"w": "dog,",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 17.98,
+"e": 18.1,
+"w": "And",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 18.18,
+"e": 18.5,
+"w": "Bingo",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 18.7,
+"e": 18.9,
+"w": "was",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 18.96,
+"e": 19.12,
+"w": "his",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 19.24,
+"e": 19.82,
+"w": "name-o.",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 20.38,
+"e": 23.2,
+"w": "(clap)-I-N-G-O,",
+"row": 8,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.66,
+"e": 26.41,
+"w": "(clap)-I-N-G-O,",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.93,
+"e": 29.65,
+"w": "(clap)-I-N-G-O,",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.95,
+"e": 30.26,
+"w": "And",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.26,
+"e": 30.77,
+"w": "Bingo",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.77,
+"e": 31.08,
+"w": "was",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.08,
+"e": 31.39,
+"w": "his",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.39,
+"e": 31.91,
+"w": "name-o.",
+"row": 11,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.21,
+"e": 33.69,
+"w": "There",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.69,
+"e": 33.98,
+"w": "was",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.98,
+"e": 34.08,
+"w": "a",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.08,
+"e": 34.65,
+"w": "farmer",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.65,
+"e": 34.94,
+"w": "had",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.94,
+"e": 35.04,
+"w": "a",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.04,
+"e": 35.33,
+"w": "dog,",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.63,
+"e": 35.92,
+"w": "And",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.92,
+"e": 36.4,
+"w": "Bingo",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.4,
+"e": 36.69,
+"w": "was",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.69,
+"e": 36.98,
+"w": "his",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.98,
+"e": 37.47,
+"w": "name-o.",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.03,
+"e": 41.9,
+"w": "(clap)-(clap)-N-G-O,",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.36,
+"e": 46.14,
+"w": "(clap)-(clap)-N-G-O,",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.66,
+"e": 50.4,
+"w": "(clap)-(clap)-N-G-O,",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.7,
+"e": 51.01,
+"w": "And",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.01,
+"e": 51.53,
+"w": "Bingo",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.53,
+"e": 51.84,
+"w": "was",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.84,
+"e": 52.15,
+"w": "his",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.15,
+"e": 52.66,
+"w": "name-o.",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.96,
+"e": 54.45,
+"w": "There",
+"row": 18,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.45,
+"e": 54.73,
+"w": "was",
+"row": 18,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.73,
+"e": 54.83,
+"w": "a",
+"row": 18,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.83,
+"e": 55.41,
+"w": "farmer",
+"row": 18,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.41,
+"e": 55.7,
+"w": "had",
+"row": 18,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.7,
+"e": 55.79,
+"w": "a",
+"row": 18,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.79,
+"e": 56.08,
+"w": "dog,",
+"row": 18,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.38,
+"e": 56.67,
+"w": "And",
+"row": 19,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.67,
+"e": 57.16,
+"w": "Bingo",
+"row": 19,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.16,
+"e": 57.45,
+"w": "was",
+"row": 19,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.45,
+"e": 57.74,
+"w": "his",
+"row": 19,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.74,
+"e": 58.22,
+"w": "name-o.",
+"row": 19,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.78,
+"e": 63.71,
+"w": "(clap)-(clap)-(clap)-G-O,",
+"row": 20,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.17,
+"e": 68.99,
+"w": "(clap)-(clap)-(clap)-G-O,",
+"row": 21,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.51,
+"e": 74.27,
+"w": "(clap)-(clap)-(clap)-G-O,",
+"row": 22,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.57,
+"e": 74.88,
+"w": "And",
+"row": 23,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.88,
+"e": 75.39,
+"w": "Bingo",
+"row": 23,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.39,
+"e": 75.7,
+"w": "was",
+"row": 23,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.7,
+"e": 76.01,
+"w": "his",
+"row": 23,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.01,
+"e": 76.53,
+"w": "name-o.",
+"row": 23,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.83,
+"e": 78.31,
+"w": "There",
+"row": 24,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.31,
+"e": 78.6,
+"w": "was",
+"row": 24,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.6,
+"e": 78.7,
+"w": "a",
+"row": 24,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.7,
+"e": 79.27,
+"w": "farmer",
+"row": 24,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.27,
+"e": 79.56,
+"w": "had",
+"row": 24,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.56,
+"e": 79.66,
+"w": "a",
+"row": 24,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.66,
+"e": 79.95,
+"w": "dog,",
+"row": 24,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.25,
+"e": 80.54,
+"w": "And",
+"row": 25,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.54,
+"e": 81.02,
+"w": "Bingo",
+"row": 25,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.02,
+"e": 81.31,
+"w": "was",
+"row": 25,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.31,
+"e": 81.6,
+"w": "his",
+"row": 25,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.6,
+"e": 82.09,
+"w": "name-o.",
+"row": 25,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.65,
+"e": 88.63,
+"w": "(clap)-(clap)-(clap)-(clap)-O,",
+"row": 26,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.09,
+"e": 94.94,
+"w": "(clap)-(clap)-(clap)-(clap)-O,",
+"row": 27,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.46,
+"e": 101.24,
+"w": "(clap)-(clap)-(clap)-(clap)-O,",
+"row": 28,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.54,
+"e": 101.85,
+"w": "And",
+"row": 29,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.85,
+"e": 102.37,
+"w": "Bingo",
+"row": 29,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.37,
+"e": 102.67,
+"w": "was",
+"row": 29,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.67,
+"e": 102.98,
+"w": "his",
+"row": 29,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.98,
+"e": 103.5,
+"w": "name-o.",
+"row": 29,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 104.8,
+"e": 105.28,
+"w": "There",
+"row": 30,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.28,
+"e": 105.57,
+"w": "was",
+"row": 30,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.57,
+"e": 105.67,
+"w": "a",
+"row": 30,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.67,
+"e": 106.25,
+"w": "farmer",
+"row": 30,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.25,
+"e": 106.53,
+"w": "had",
+"row": 30,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.53,
+"e": 106.63,
+"w": "a",
+"row": 30,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.63,
+"e": 106.92,
+"w": "dog,",
+"row": 30,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.22,
+"e": 107.51,
+"w": "And",
+"row": 31,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.51,
+"e": 107.99,
+"w": "Bingo",
+"row": 31,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.99,
+"e": 108.29,
+"w": "was",
+"row": 31,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.29,
+"e": 108.58,
+"w": "his",
+"row": 31,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.58,
+"e": 109.06,
+"w": "name-o.",
+"row": 31,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.62,
+"e": 116.66,
+"w": "(clap)-(clap)-(clap)-(clap)-(clap),",
+"row": 32,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.12,
+"e": 124.0,
+"w": "(clap)-(clap)-(clap)-(clap)-(clap),",
+"row": 33,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 124.52,
+"e": 131.32,
+"w": "(clap)-(clap)-(clap)-(clap)-(clap),",
+"row": 34,
+"line": 90,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 131.62,
+"e": 131.93,
+"w": "And",
+"row": 35,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 131.93,
+"e": 132.45,
+"w": "Bingo",
+"row": 35,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 132.45,
+"e": 132.75,
+"w": "was",
+"row": 35,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 132.75,
+"e": 133.06,
+"w": "his",
+"row": 35,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 133.06,
+"e": 133.58,
+"w": "name-o.",
+"row": 35,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 8,
+"pacing": "first 8 lines recorded; the rest paced like the most similar recorded line"
+}

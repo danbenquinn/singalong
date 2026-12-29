@@ -1,0 +1,413 @@
+{
+"version": 1,
+"song": "are-you-sleeping.txt",
+"title": "Are You Sleeping? (Frère Jacques)",
+"recording": "are-you-sleeping.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:35",
+"duration": 21.93,
+"lyrics": "45dfff200daf",
+"edited": [],
+"slots": [
+{
+"t": 1.58,
+"e": 1.98,
+"w": "Are",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.17
+},
+{
+"t": 1.98,
+"e": 2.39,
+"w": "you",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.03,
+"est": true
+},
+{
+"t": 2.39,
+"e": 3.46,
+"w": "sleeping,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.03,
+"est": true
+},
+{
+"t": 3.46,
+"e": 3.74,
+"w": "are",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 3.88,
+"e": 4.0,
+"w": "you",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 4.26,
+"e": 5.02,
+"w": "sleeping,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 5.26,
+"e": 5.92,
+"w": "Brother",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 6.24,
+"e": 6.6,
+"w": "John,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 7.2,
+"e": 7.86,
+"w": "Brother",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 8.12,
+"e": 8.48,
+"w": "John?",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 9.04,
+"e": 9.38,
+"w": "Morning",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 9.44,
+"e": 9.7,
+"w": "bells",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 9.76,
+"e": 9.9,
+"w": "are",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.31
+},
+{
+"t": 9.92,
+"e": 10.66,
+"w": "ringing,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.42
+},
+{
+"t": 10.88,
+"e": 11.22,
+"w": "morning",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.24
+},
+{
+"t": 11.3,
+"e": 11.54,
+"w": "bells",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 11.6,
+"e": 11.76,
+"w": "are",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 11.76,
+"e": 12.44,
+"w": "ringing,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.46
+},
+{
+"t": 12.72,
+"e": 12.96,
+"w": "Ding,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 13.16,
+"e": 13.5,
+"w": "dang,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 13.64,
+"e": 14.02,
+"w": "dong.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 14.64,
+"e": 14.9,
+"w": "Ding,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 15.1,
+"e": 15.42,
+"w": "dang,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.3
+},
+{
+"t": 15.56,
+"e": 15.92,
+"w": "dong.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.21
+},
+{
+"t": 16.52,
+"e": 17.24,
+"w": "Frère",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 17.24,
+"e": 18.24,
+"w": "Jacques,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.24,
+"e": 18.96,
+"w": "frère",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.96,
+"e": 19.96,
+"w": "Jacques,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.26,
+"e": 21.87,
+"w": "Dormez-vous?",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.87,
+"e": 23.48,
+"w": "Dormez-vous?",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.04,
+"e": 24.5,
+"w": "Sonnez",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.5,
+"e": 24.74,
+"w": "les",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.74,
+"e": 25.28,
+"w": "matines,",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.28,
+"e": 25.74,
+"w": "sonnez",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.74,
+"e": 25.97,
+"w": "les",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.97,
+"e": 26.51,
+"w": "matines,",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.81,
+"e": 27.35,
+"w": "Ding,",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.35,
+"e": 27.88,
+"w": "dang,",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.88,
+"e": 28.41,
+"w": "dong.",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.41,
+"e": 28.95,
+"w": "Ding,",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.95,
+"e": 29.48,
+"w": "dang,",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.48,
+"e": 30.01,
+"w": "dong.",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 4,
+"pacing": "first 4 lines recorded; the rest paced like the most similar recorded line"
+}

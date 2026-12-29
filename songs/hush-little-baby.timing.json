@@ -1,0 +1,1155 @@
+{
+"version": 1,
+"song": "hush-little-baby.txt",
+"title": "Hush, Little Baby",
+"recording": "hush-little-baby.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:28:47",
+"duration": 25.21,
+"lyrics": "077e0a5e001b",
+"edited": [],
+"slots": [
+{
+"t": 1.4,
+"e": 1.74,
+"w": "Hush,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 1.94,
+"e": 2.36,
+"w": "little",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 2.46,
+"e": 3.1,
+"w": "baby,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 3.5,
+"e": 3.8,
+"w": "don't",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 4.02,
+"e": 4.22,
+"w": "say",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 4.34,
+"e": 4.36,
+"w": "a",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 4.56,
+"e": 4.92,
+"w": "word,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 5.54,
+"e": 5.98,
+"w": "Papa's",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 6.06,
+"e": 6.38,
+"w": "gonna",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 6.54,
+"e": 6.9,
+"w": "buy",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 7.06,
+"e": 7.2,
+"w": "you",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 7.36,
+"e": 7.38,
+"w": "a",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 7.52,
+"e": 8.92,
+"w": "mockingbird.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 9.36,
+"e": 9.56,
+"w": "And",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 9.64,
+"e": 9.8,
+"w": "if",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 10.04,
+"e": 10.28,
+"w": "that",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 10.56,
+"e": 11.92,
+"w": "mockingbird",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 12.06,
+"e": 12.34,
+"w": "won't",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 12.56,
+"e": 12.9,
+"w": "sing,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 13.56,
+"e": 13.96,
+"w": "Papa's",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 14.04,
+"e": 14.32,
+"w": "gonna",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 14.5,
+"e": 14.86,
+"w": "buy",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 15.02,
+"e": 15.16,
+"w": "you",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 15.28,
+"e": 15.3,
+"w": "a",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 15.52,
+"e": 16.32,
+"w": "diamond",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 16.54,
+"e": 16.84,
+"w": "ring.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 17.32,
+"e": 17.52,
+"w": "And",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.87
+},
+{
+"t": 17.6,
+"e": 17.76,
+"w": "if",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.98,
+"e": 18.22,
+"w": "that",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 18.5,
+"e": 19.26,
+"w": "diamond",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 19.48,
+"e": 19.74,
+"w": "ring",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 19.92,
+"e": 20.3,
+"w": "turns",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 20.42,
+"e": 20.9,
+"w": "brass,",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 21.4,
+"e": 21.8,
+"w": "Papa's",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 21.86,
+"e": 22.12,
+"w": "gonna",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.43
+},
+{
+"t": 22.34,
+"e": 22.7,
+"w": "buy",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 22.84,
+"e": 22.96,
+"w": "you",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 23.12,
+"e": 23.14,
+"w": "a",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 23.3,
+"e": 24.06,
+"w": "looking",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 24.24,
+"e": 24.74,
+"w": "glass.",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 25.22,
+"e": 25.58,
+"w": "And",
+"row": 6,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.58,
+"e": 25.82,
+"w": "if",
+"row": 6,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.82,
+"e": 26.29,
+"w": "that",
+"row": 6,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.29,
+"e": 27.13,
+"w": "looking",
+"row": 6,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.13,
+"e": 27.73,
+"w": "glass",
+"row": 6,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.73,
+"e": 28.2,
+"w": "gets",
+"row": 6,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.2,
+"e": 28.8,
+"w": "broke,",
+"row": 6,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.3,
+"e": 29.94,
+"w": "Papa's",
+"row": 7,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.94,
+"e": 30.58,
+"w": "gonna",
+"row": 7,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.58,
+"e": 30.97,
+"w": "buy",
+"row": 7,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.97,
+"e": 31.36,
+"w": "you",
+"row": 7,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.36,
+"e": 31.48,
+"w": "a",
+"row": 7,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.48,
+"e": 32.13,
+"w": "billy",
+"row": 7,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.13,
+"e": 32.64,
+"w": "goat.",
+"row": 7,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.12,
+"e": 33.53,
+"w": "And",
+"row": 8,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.53,
+"e": 33.8,
+"w": "if",
+"row": 8,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.8,
+"e": 34.35,
+"w": "that",
+"row": 8,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.35,
+"e": 35.03,
+"w": "billy",
+"row": 8,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.03,
+"e": 35.57,
+"w": "goat",
+"row": 8,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.57,
+"e": 36.12,
+"w": "won't",
+"row": 8,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.12,
+"e": 36.66,
+"w": "pull,",
+"row": 8,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.32,
+"e": 37.91,
+"w": "Papa's",
+"row": 9,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.91,
+"e": 38.49,
+"w": "gonna",
+"row": 9,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.49,
+"e": 38.84,
+"w": "buy",
+"row": 9,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.84,
+"e": 39.19,
+"w": "you",
+"row": 9,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.19,
+"e": 39.31,
+"w": "a",
+"row": 9,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.31,
+"e": 39.78,
+"w": "cart",
+"row": 9,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.78,
+"e": 40.13,
+"w": "and",
+"row": 9,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.13,
+"e": 40.6,
+"w": "bull.",
+"row": 9,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.08,
+"e": 41.46,
+"w": "And",
+"row": 10,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.46,
+"e": 41.72,
+"w": "if",
+"row": 10,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.72,
+"e": 42.23,
+"w": "that",
+"row": 10,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.23,
+"e": 42.74,
+"w": "cart",
+"row": 10,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.74,
+"e": 43.13,
+"w": "and",
+"row": 10,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.13,
+"e": 43.64,
+"w": "bull",
+"row": 10,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.64,
+"e": 44.15,
+"w": "turn",
+"row": 10,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.15,
+"e": 44.66,
+"w": "over,",
+"row": 10,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.16,
+"e": 45.72,
+"w": "Papa's",
+"row": 11,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.72,
+"e": 46.27,
+"w": "gonna",
+"row": 11,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.27,
+"e": 46.61,
+"w": "buy",
+"row": 11,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.61,
+"e": 46.94,
+"w": "you",
+"row": 11,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.94,
+"e": 47.05,
+"w": "a",
+"row": 11,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.05,
+"e": 47.39,
+"w": "dog",
+"row": 11,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.39,
+"e": 47.94,
+"w": "named",
+"row": 11,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.94,
+"e": 48.5,
+"w": "Rover.",
+"row": 11,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.98,
+"e": 49.34,
+"w": "And",
+"row": 12,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.34,
+"e": 49.58,
+"w": "if",
+"row": 12,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.58,
+"e": 50.05,
+"w": "that",
+"row": 12,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.05,
+"e": 50.41,
+"w": "dog",
+"row": 12,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.41,
+"e": 51.01,
+"w": "named",
+"row": 12,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.01,
+"e": 51.61,
+"w": "Rover",
+"row": 12,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.61,
+"e": 52.08,
+"w": "won't",
+"row": 12,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.08,
+"e": 52.56,
+"w": "bark,",
+"row": 12,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.06,
+"e": 53.64,
+"w": "Papa's",
+"row": 13,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.64,
+"e": 54.21,
+"w": "gonna",
+"row": 13,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.21,
+"e": 54.56,
+"w": "buy",
+"row": 13,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.56,
+"e": 54.9,
+"w": "you",
+"row": 13,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.9,
+"e": 55.02,
+"w": "a",
+"row": 13,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.02,
+"e": 55.59,
+"w": "horse",
+"row": 13,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.59,
+"e": 55.94,
+"w": "and",
+"row": 13,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.94,
+"e": 56.4,
+"w": "cart.",
+"row": 13,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.88,
+"e": 57.25,
+"w": "And",
+"row": 14,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.25,
+"e": 57.49,
+"w": "if",
+"row": 14,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.49,
+"e": 57.98,
+"w": "that",
+"row": 14,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.98,
+"e": 58.59,
+"w": "horse",
+"row": 14,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.59,
+"e": 58.96,
+"w": "and",
+"row": 14,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.96,
+"e": 59.44,
+"w": "cart",
+"row": 14,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.44,
+"e": 59.93,
+"w": "fall",
+"row": 14,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.93,
+"e": 60.42,
+"w": "down,",
+"row": 14,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.08,
+"e": 61.76,
+"w": "You'll",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.76,
+"e": 62.43,
+"w": "still",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.43,
+"e": 62.7,
+"w": "be",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.7,
+"e": 63.11,
+"w": "the",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.11,
+"e": 64.19,
+"w": "sweetest",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.19,
+"e": 65.01,
+"w": "little",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.01,
+"e": 65.55,
+"w": "baby",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.55,
+"e": 65.82,
+"w": "in",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.82,
+"e": 66.36,
+"w": "town.",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 6,
+"pacing": "first 6 lines recorded; the rest paced like the most similar recorded line"
+}

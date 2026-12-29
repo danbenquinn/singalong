@@ -1,0 +1,1388 @@
+{
+"version": 1,
+"song": "the-wheels-on-the-bus.txt",
+"title": "The Wheels on the Bus",
+"recording": "the-wheels-on-the-bus.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:30:26",
+"duration": 13.31,
+"lyrics": "2c703385cb04",
+"edited": [],
+"slots": [
+{
+"t": 1.02,
+"e": 1.12,
+"w": "The",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 1.36,
+"e": 1.66,
+"w": "wheels",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 1.72,
+"e": 1.78,
+"w": "on",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 1.82,
+"e": 1.9,
+"w": "the",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 1.96,
+"e": 2.16,
+"w": "bus",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 2.26,
+"e": 2.34,
+"w": "go",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.53
+},
+{
+"t": 2.45,
+"e": 2.94,
+"w": "round",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.15,
+"est": true
+},
+{
+"t": 2.94,
+"e": 3.08,
+"w": "and",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.39
+},
+{
+"t": 3.2,
+"e": 3.5,
+"w": "round,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.35
+},
+{
+"t": 3.84,
+"e": 4.14,
+"w": "round",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.46
+},
+{
+"t": 4.2,
+"e": 4.34,
+"w": "and",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 4.46,
+"e": 4.72,
+"w": "round,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.41
+},
+{
+"t": 5.06,
+"e": 5.34,
+"w": "round",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 5.4,
+"e": 5.54,
+"w": "and",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 5.66,
+"e": 5.92,
+"w": "round.",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 6.14,
+"e": 6.22,
+"w": "The",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 6.28,
+"e": 6.58,
+"w": "wheels",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 6.64,
+"e": 6.7,
+"w": "on",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 6.74,
+"e": 6.82,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 6.86,
+"e": 7.06,
+"w": "bus",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 7.18,
+"e": 7.24,
+"w": "go",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 7.46,
+"e": 7.76,
+"w": "round",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 7.84,
+"e": 7.98,
+"w": "and",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 8.08,
+"e": 8.34,
+"w": "round,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 8.76,
+"e": 9.06,
+"w": "all",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 9.28,
+"e": 9.62,
+"w": "through",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 9.76,
+"e": 9.86,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 9.92,
+"e": 10.32,
+"w": "town.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.86,
+"e": 11.13,
+"w": "The",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 11.13,
+"e": 11.48,
+"w": "horn",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 11.48,
+"e": 11.66,
+"w": "on",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 11.66,
+"e": 11.93,
+"w": "the",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 11.93,
+"e": 12.2,
+"w": "bus",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 12.2,
+"e": 12.55,
+"w": "goes",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 12.55,
+"e": 12.91,
+"w": "beep",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 12.91,
+"e": 13.27,
+"w": "beep",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 13.27,
+"e": 13.62,
+"w": "beep,",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 13.62,
+"e": 13.98,
+"w": "beep",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 13.98,
+"e": 14.33,
+"w": "beep",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 14.33,
+"e": 14.69,
+"w": "beep,",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 14.69,
+"e": 15.05,
+"w": "beep",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 15.05,
+"e": 15.4,
+"w": "beep",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 15.4,
+"e": 15.76,
+"w": "beep.",
+"row": 2,
+"line": 18,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 16.06,
+"e": 16.32,
+"w": "The",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 16.32,
+"e": 16.67,
+"w": "horn",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 16.67,
+"e": 16.84,
+"w": "on",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 16.84,
+"e": 17.1,
+"w": "the",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 17.1,
+"e": 17.37,
+"w": "bus",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 17.37,
+"e": 17.71,
+"w": "goes",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 17.71,
+"e": 18.06,
+"w": "beep",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.06,
+"e": 18.41,
+"w": "beep",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.41,
+"e": 18.76,
+"w": "beep,",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.76,
+"e": 19.02,
+"w": "all",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.02,
+"e": 19.63,
+"w": "through",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.63,
+"e": 19.89,
+"w": "the",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.89,
+"e": 20.24,
+"w": "town.",
+"row": 3,
+"line": 20,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.78,
+"e": 21.01,
+"w": "The",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.01,
+"e": 21.47,
+"w": "wipers",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.47,
+"e": 21.62,
+"w": "on",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.62,
+"e": 21.85,
+"w": "the",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.85,
+"e": 22.08,
+"w": "bus",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.08,
+"e": 22.23,
+"w": "go",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.23,
+"e": 22.62,
+"w": "swish",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.62,
+"e": 23.0,
+"w": "swish",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.0,
+"e": 23.38,
+"w": "swish,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.38,
+"e": 23.77,
+"w": "swish",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.77,
+"e": 24.15,
+"w": "swish",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.15,
+"e": 24.53,
+"w": "swish,",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.53,
+"e": 24.91,
+"w": "swish",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.91,
+"e": 25.3,
+"w": "swish",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.3,
+"e": 25.68,
+"w": "swish.",
+"row": 4,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.98,
+"e": 26.23,
+"w": "The",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.23,
+"e": 26.72,
+"w": "wipers",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.72,
+"e": 26.88,
+"w": "on",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.88,
+"e": 27.13,
+"w": "the",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.13,
+"e": 27.37,
+"w": "bus",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.37,
+"e": 27.54,
+"w": "go",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.54,
+"e": 27.95,
+"w": "swish",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.95,
+"e": 28.36,
+"w": "swish",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.36,
+"e": 28.77,
+"w": "swish,",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.77,
+"e": 29.01,
+"w": "all",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.01,
+"e": 29.59,
+"w": "through",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.59,
+"e": 29.83,
+"w": "the",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.83,
+"e": 30.16,
+"w": "town.",
+"row": 5,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.7,
+"e": 31.02,
+"w": "The",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.02,
+"e": 31.45,
+"w": "baby",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.45,
+"e": 31.66,
+"w": "on",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.66,
+"e": 31.98,
+"w": "the",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.98,
+"e": 32.3,
+"w": "bus",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.3,
+"e": 32.72,
+"w": "goes",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.72,
+"e": 33.04,
+"w": "\"waa",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.04,
+"e": 33.36,
+"w": "waa",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.36,
+"e": 33.68,
+"w": "waa\",",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.68,
+"e": 34.0,
+"w": "\"waa",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.0,
+"e": 34.32,
+"w": "waa",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.32,
+"e": 34.64,
+"w": "waa\",",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.64,
+"e": 34.96,
+"w": "\"waa",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.96,
+"e": 35.28,
+"w": "waa",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.28,
+"e": 35.6,
+"w": "waa\".",
+"row": 6,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.9,
+"e": 36.18,
+"w": "The",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.18,
+"e": 36.55,
+"w": "baby",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.55,
+"e": 36.74,
+"w": "on",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.74,
+"e": 37.01,
+"w": "the",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.01,
+"e": 37.29,
+"w": "bus",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.29,
+"e": 37.66,
+"w": "goes",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.66,
+"e": 37.94,
+"w": "\"waa",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.94,
+"e": 38.22,
+"w": "waa",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.22,
+"e": 38.5,
+"w": "waa\",",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.5,
+"e": 38.78,
+"w": "all",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.78,
+"e": 39.43,
+"w": "through",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.43,
+"e": 39.71,
+"w": "the",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.71,
+"e": 40.08,
+"w": "town.",
+"row": 7,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.62,
+"e": 40.95,
+"w": "The",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.95,
+"e": 41.71,
+"w": "parents",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.71,
+"e": 41.93,
+"w": "on",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.93,
+"e": 42.25,
+"w": "the",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.25,
+"e": 42.58,
+"w": "bus",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.58,
+"e": 42.91,
+"w": "say",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.91,
+"e": 43.02,
+"w": "\"I",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.02,
+"e": 43.45,
+"w": "love",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.45,
+"e": 43.78,
+"w": "you\",",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.78,
+"e": 43.89,
+"w": "\"I",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.89,
+"e": 44.32,
+"w": "love",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.32,
+"e": 44.65,
+"w": "you\",",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.65,
+"e": 44.76,
+"w": "\"I",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.76,
+"e": 45.19,
+"w": "love",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.19,
+"e": 45.52,
+"w": "you\".",
+"row": 8,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.82,
+"e": 46.09,
+"w": "The",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.09,
+"e": 46.73,
+"w": "parents",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.73,
+"e": 46.91,
+"w": "on",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.91,
+"e": 47.18,
+"w": "the",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.18,
+"e": 47.46,
+"w": "bus",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.46,
+"e": 47.73,
+"w": "say",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.73,
+"e": 47.82,
+"w": "\"I",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.82,
+"e": 48.18,
+"w": "love",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.18,
+"e": 48.46,
+"w": "you\",",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.46,
+"e": 48.73,
+"w": "all",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.73,
+"e": 49.36,
+"w": "through",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.36,
+"e": 49.64,
+"w": "the",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.64,
+"e": 50.0,
+"w": "town.",
+"row": 9,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 2,
+"pacing": "first 2 lines recorded; the rest paced like the most similar recorded line"
+}

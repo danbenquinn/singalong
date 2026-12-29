@@ -1,0 +1,1608 @@
+{
+"version": 1,
+"song": "clementine.txt",
+"title": "Oh My Darling, Clementine",
+"recording": "clementine.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:29:20",
+"duration": 29.4,
+"lyrics": "14fa739d6c18",
+"edited": [],
+"slots": [
+{
+"t": 1.22,
+"e": 1.4,
+"w": "In",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 1.5,
+"e": 1.52,
+"w": "a",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 1.64,
+"e": 2.4,
+"w": "cavern,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 2.76,
+"e": 2.94,
+"w": "in",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 3.04,
+"e": 3.06,
+"w": "a",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 3.16,
+"e": 3.84,
+"w": "canyon,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 4.22,
+"e": 5.38,
+"w": "Excavating",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 5.64,
+"e": 5.88,
+"w": "for",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 6.02,
+"e": 6.04,
+"w": "a",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 6.16,
+"e": 6.66,
+"w": "mine,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 7.28,
+"e": 7.6,
+"w": "Dwelt",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 7.68,
+"e": 7.7,
+"w": "a",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 7.82,
+"e": 8.5,
+"w": "miner,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 8.84,
+"e": 9.96,
+"w": "forty-niner,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 10.36,
+"e": 10.52,
+"w": "And",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 10.56,
+"e": 10.72,
+"w": "his",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 10.78,
+"e": 11.48,
+"w": "daughter",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 11.74,
+"e": 12.78,
+"w": "Clementine.",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 13.54,
+"e": 13.66,
+"w": "Oh",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.36
+},
+{
+"t": 13.8,
+"e": 13.94,
+"w": "my",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 14.02,
+"e": 14.74,
+"w": "darling,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 15.1,
+"e": 15.36,
+"w": "oh",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.31
+},
+{
+"t": 15.36,
+"e": 15.5,
+"w": "my",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 15.58,
+"e": 16.28,
+"w": "darling,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.44
+},
+{
+"t": 16.68,
+"e": 16.8,
+"w": "Oh",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.27
+},
+{
+"t": 16.94,
+"e": 17.06,
+"w": "my",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 17.16,
+"e": 18.1,
+"w": "darling,",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 18.14,
+"e": 19.18,
+"w": "Clementine!",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 19.9,
+"e": 20.12,
+"w": "Thou",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 20.24,
+"e": 20.38,
+"w": "art",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.46,
+"e": 20.82,
+"w": "lost",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.98,
+"e": 21.18,
+"w": "and",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 21.38,
+"e": 21.62,
+"w": "gone",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 21.68,
+"e": 22.56,
+"w": "forever,",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 22.9,
+"e": 23.34,
+"w": "Dreadful",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 23.42,
+"e": 24.08,
+"w": "sorry,",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 24.46,
+"e": 25.46,
+"w": "Clementine.",
+"row": 7,
+"line": 27,
+"kind": "word",
+"conf": 0.7
+},
+{
+"t": 26.38,
+"e": 26.62,
+"w": "Light",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 26.7,
+"e": 26.8,
+"w": "she",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 26.9,
+"e": 27.28,
+"w": "was",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 27.48,
+"e": 27.76,
+"w": "and",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 27.94,
+"e": 28.28,
+"w": "like",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 28.32,
+"e": 28.34,
+"w": "a",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 28.44,
+"e": 29.08,
+"w": "fairy,",
+"row": 8,
+"line": 31,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 29.38,
+"e": 29.79,
+"w": "And",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.79,
+"e": 30.19,
+"w": "her",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.19,
+"e": 30.87,
+"w": "shoes",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.87,
+"e": 31.41,
+"w": "were",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.41,
+"e": 32.23,
+"w": "number",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.23,
+"e": 32.77,
+"w": "nine;",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.39,
+"e": 34.14,
+"w": "Herring",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.14,
+"e": 34.68,
+"w": "boxes",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.68,
+"e": 35.43,
+"w": "without",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.43,
+"e": 36.07,
+"w": "topses,",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.47,
+"e": 37.17,
+"w": "Sandals",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.17,
+"e": 37.58,
+"w": "were",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.58,
+"e": 37.88,
+"w": "for",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.88,
+"e": 38.89,
+"w": "Clementine.",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.65,
+"e": 39.9,
+"w": "Oh",
+"row": 12,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 39.9,
+"e": 40.15,
+"w": "my",
+"row": 12,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 40.15,
+"e": 41.02,
+"w": "darling,",
+"row": 12,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 41.02,
+"e": 41.27,
+"w": "oh",
+"row": 12,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 41.27,
+"e": 41.52,
+"w": "my",
+"row": 12,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 41.52,
+"e": 42.39,
+"w": "darling,",
+"row": 12,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 42.79,
+"e": 43.03,
+"w": "Oh",
+"row": 13,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 43.03,
+"e": 43.27,
+"w": "my",
+"row": 13,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 43.27,
+"e": 44.1,
+"w": "darling,",
+"row": 13,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 44.1,
+"e": 45.29,
+"w": "Clementine!",
+"row": 13,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 46.01,
+"e": 46.43,
+"w": "Thou",
+"row": 14,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 46.43,
+"e": 46.75,
+"w": "art",
+"row": 14,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 46.75,
+"e": 47.18,
+"w": "lost",
+"row": 14,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 47.18,
+"e": 47.5,
+"w": "and",
+"row": 14,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 47.5,
+"e": 47.92,
+"w": "gone",
+"row": 14,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 47.92,
+"e": 48.67,
+"w": "forever,",
+"row": 14,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 49.01,
+"e": 49.9,
+"w": "Dreadful",
+"row": 15,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 49.9,
+"e": 50.46,
+"w": "sorry,",
+"row": 15,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 50.46,
+"e": 51.57,
+"w": "Clementine.",
+"row": 15,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 52.49,
+"e": 52.99,
+"w": "Drove",
+"row": 16,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.99,
+"e": 53.29,
+"w": "she",
+"row": 16,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.29,
+"e": 54.19,
+"w": "ducklings",
+"row": 16,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.19,
+"e": 54.39,
+"w": "to",
+"row": 16,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.39,
+"e": 54.69,
+"w": "the",
+"row": 16,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.69,
+"e": 55.19,
+"w": "water",
+"row": 16,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.49,
+"e": 56.04,
+"w": "Every",
+"row": 17,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.04,
+"e": 56.82,
+"w": "morning",
+"row": 17,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.82,
+"e": 57.26,
+"w": "just",
+"row": 17,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.26,
+"e": 57.49,
+"w": "at",
+"row": 17,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.49,
+"e": 57.93,
+"w": "nine;",
+"row": 17,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.55,
+"e": 58.86,
+"w": "Hit",
+"row": 18,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.86,
+"e": 59.17,
+"w": "her",
+"row": 18,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.17,
+"e": 59.58,
+"w": "foot",
+"row": 18,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.58,
+"e": 60.3,
+"w": "against",
+"row": 18,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.3,
+"e": 60.4,
+"w": "a",
+"row": 18,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.4,
+"e": 61.23,
+"w": "splinter,",
+"row": 18,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.63,
+"e": 62.05,
+"w": "Fell",
+"row": 19,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.05,
+"e": 62.47,
+"w": "into",
+"row": 19,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.47,
+"e": 62.79,
+"w": "the",
+"row": 19,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.79,
+"e": 63.52,
+"w": "foaming",
+"row": 19,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.52,
+"e": 64.05,
+"w": "brine.",
+"row": 19,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.81,
+"e": 65.06,
+"w": "Oh",
+"row": 20,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 65.06,
+"e": 65.31,
+"w": "my",
+"row": 20,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 65.31,
+"e": 66.18,
+"w": "darling,",
+"row": 20,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 66.18,
+"e": 66.43,
+"w": "oh",
+"row": 20,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 66.43,
+"e": 66.68,
+"w": "my",
+"row": 20,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 66.68,
+"e": 67.55,
+"w": "darling,",
+"row": 20,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 67.95,
+"e": 68.19,
+"w": "Oh",
+"row": 21,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 68.19,
+"e": 68.43,
+"w": "my",
+"row": 21,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 68.43,
+"e": 69.26,
+"w": "darling,",
+"row": 21,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 69.26,
+"e": 70.45,
+"w": "Clementine!",
+"row": 21,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 71.17,
+"e": 71.59,
+"w": "Thou",
+"row": 22,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 71.59,
+"e": 71.91,
+"w": "art",
+"row": 22,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 71.91,
+"e": 72.34,
+"w": "lost",
+"row": 22,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 72.34,
+"e": 72.66,
+"w": "and",
+"row": 22,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 72.66,
+"e": 73.08,
+"w": "gone",
+"row": 22,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 73.08,
+"e": 73.83,
+"w": "forever,",
+"row": 22,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 74.17,
+"e": 75.06,
+"w": "Dreadful",
+"row": 23,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 75.06,
+"e": 75.62,
+"w": "sorry,",
+"row": 23,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 75.62,
+"e": 76.73,
+"w": "Clementine.",
+"row": 23,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 77.65,
+"e": 78.16,
+"w": "Ruby",
+"row": 24,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.16,
+"e": 78.68,
+"w": "lips",
+"row": 24,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.68,
+"e": 79.32,
+"w": "above",
+"row": 24,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.32,
+"e": 79.71,
+"w": "the",
+"row": 24,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.71,
+"e": 80.35,
+"w": "water,",
+"row": 24,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.65,
+"e": 81.6,
+"w": "Blowing",
+"row": 25,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.6,
+"e": 82.55,
+"w": "bubbles",
+"row": 25,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.55,
+"e": 83.09,
+"w": "soft",
+"row": 25,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.09,
+"e": 83.5,
+"w": "and",
+"row": 25,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.5,
+"e": 84.04,
+"w": "fine;",
+"row": 25,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.66,
+"e": 85.06,
+"w": "But",
+"row": 26,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.06,
+"e": 85.6,
+"w": "alas,",
+"row": 26,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.6,
+"e": 85.73,
+"w": "I",
+"row": 26,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.73,
+"e": 86.13,
+"w": "was",
+"row": 26,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.13,
+"e": 86.4,
+"w": "no",
+"row": 26,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.4,
+"e": 87.34,
+"w": "swimmer,",
+"row": 26,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.74,
+"e": 87.99,
+"w": "So",
+"row": 27,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.99,
+"e": 88.12,
+"w": "I",
+"row": 27,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.12,
+"e": 88.63,
+"w": "lost",
+"row": 27,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.63,
+"e": 88.88,
+"w": "my",
+"row": 27,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.88,
+"e": 90.16,
+"w": "Clementine.",
+"row": 27,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.92,
+"e": 91.17,
+"w": "Oh",
+"row": 28,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 91.17,
+"e": 91.42,
+"w": "my",
+"row": 28,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 91.42,
+"e": 92.29,
+"w": "darling,",
+"row": 28,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 92.29,
+"e": 92.54,
+"w": "oh",
+"row": 28,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 92.54,
+"e": 92.79,
+"w": "my",
+"row": 28,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 92.79,
+"e": 93.66,
+"w": "darling,",
+"row": 28,
+"line": 21,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 94.06,
+"e": 94.3,
+"w": "Oh",
+"row": 29,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 94.3,
+"e": 94.53,
+"w": "my",
+"row": 29,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 94.53,
+"e": 95.37,
+"w": "darling,",
+"row": 29,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 95.37,
+"e": 96.56,
+"w": "Clementine!",
+"row": 29,
+"line": 23,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 97.28,
+"e": 97.7,
+"w": "Thou",
+"row": 30,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 97.7,
+"e": 98.02,
+"w": "art",
+"row": 30,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 98.02,
+"e": 98.45,
+"w": "lost",
+"row": 30,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 98.45,
+"e": 98.77,
+"w": "and",
+"row": 30,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 98.77,
+"e": 99.19,
+"w": "gone",
+"row": 30,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 99.19,
+"e": 99.94,
+"w": "forever,",
+"row": 30,
+"line": 25,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 100.28,
+"e": 101.17,
+"w": "Dreadful",
+"row": 31,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 101.17,
+"e": 101.72,
+"w": "sorry,",
+"row": 31,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 101.72,
+"e": 102.84,
+"w": "Clementine.",
+"row": 31,
+"line": 27,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 9,
+"pacing": "first 9 lines recorded; the rest paced like the most similar recorded line"
+}

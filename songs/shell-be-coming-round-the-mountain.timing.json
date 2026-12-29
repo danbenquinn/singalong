@@ -1,0 +1,2823 @@
+{
+"version": 1,
+"song": "shell-be-coming-round-the-mountain.txt",
+"title": "She'll Be Coming 'Round the Mountain",
+"recording": "shell-be-coming-round-the-mountain.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:29:33",
+"duration": 20.86,
+"lyrics": "295fea8ab650",
+"edited": [],
+"slots": [
+{
+"t": 1.02,
+"e": 1.22,
+"w": "She'll",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.02
+},
+{
+"t": 1.39,
+"e": 1.54,
+"w": "be",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 1.54,
+"e": 1.98,
+"w": "coming",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 1.98,
+"e": 2.35,
+"w": "'round",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 2.35,
+"e": 2.57,
+"w": "the",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 2.57,
+"e": 3.16,
+"w": "mountain",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 3.16,
+"e": 3.46,
+"w": "when",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 3.46,
+"e": 3.68,
+"w": "she",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 3.68,
+"e": 4.05,
+"w": "comes,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 4.05,
+"e": 4.34,
+"w": "(Toot!",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 4.34,
+"e": 4.64,
+"w": "Toot!)",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 4.92,
+"e": 5.12,
+"w": "She'll",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.05
+},
+{
+"t": 5.28,
+"e": 5.42,
+"w": "be",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.02,
+"est": true
+},
+{
+"t": 5.42,
+"e": 5.76,
+"w": "coming",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.64
+},
+{
+"t": 5.94,
+"e": 6.28,
+"w": "'round",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 6.32,
+"e": 6.4,
+"w": "the",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 6.4,
+"e": 6.78,
+"w": "mountain",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 6.86,
+"e": 7.0,
+"w": "when",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 7.1,
+"e": 7.18,
+"w": "she",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 7.32,
+"e": 7.72,
+"w": "comes,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 7.88,
+"e": 8.32,
+"w": "(Toot!",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.15,
+"est": true
+},
+{
+"t": 8.32,
+"e": 8.52,
+"w": "Toot!)",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.38
+},
+{
+"t": 8.82,
+"e": 9.0,
+"w": "She'll",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 9.06,
+"e": 9.14,
+"w": "be",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 9.3,
+"e": 9.64,
+"w": "coming",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 9.84,
+"e": 10.14,
+"w": "'round",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 10.2,
+"e": 10.28,
+"w": "the",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.55
+},
+{
+"t": 10.3,
+"e": 10.72,
+"w": "mountain,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 10.82,
+"e": 11.0,
+"w": "She'll",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.29
+},
+{
+"t": 11.06,
+"e": 11.14,
+"w": "be",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 11.3,
+"e": 11.58,
+"w": "coming",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.23
+},
+{
+"t": 11.88,
+"e": 12.16,
+"w": "'round",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.54
+},
+{
+"t": 12.22,
+"e": 12.3,
+"w": "the",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 12.34,
+"e": 12.72,
+"w": "mountain,",
+"row": 2,
+"line": 15,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 12.82,
+"e": 13.02,
+"w": "She'll",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.51
+},
+{
+"t": 13.06,
+"e": 13.14,
+"w": "be",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 13.3,
+"e": 13.58,
+"w": "coming",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 13.88,
+"e": 14.18,
+"w": "'round",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 14.24,
+"e": 14.32,
+"w": "the",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 14.34,
+"e": 14.7,
+"w": "mountain",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 14.8,
+"e": 14.94,
+"w": "when",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 15.04,
+"e": 15.12,
+"w": "she",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 15.3,
+"e": 15.66,
+"w": "comes.",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.24
+},
+{
+"t": 15.78,
+"e": 16.16,
+"w": "(Toot!",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 16.16,
+"e": 16.54,
+"w": "Toot!)",
+"row": 3,
+"line": 17,
+"kind": "word",
+"conf": 0.08,
+"est": true
+},
+{
+"t": 16.86,
+"e": 17.04,
+"w": "She'll",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.47
+},
+{
+"t": 17.12,
+"e": 17.18,
+"w": "be",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 17.36,
+"e": 17.78,
+"w": "driving",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 17.88,
+"e": 18.02,
+"w": "six",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 18.12,
+"e": 18.34,
+"w": "white",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 18.36,
+"e": 18.78,
+"w": "horses",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 18.86,
+"e": 19.0,
+"w": "when",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 19.1,
+"e": 19.18,
+"w": "she",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 19.34,
+"e": 19.62,
+"w": "comes,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 19.88,
+"e": 20.16,
+"w": "(Whoa,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.42
+},
+{
+"t": 20.34,
+"e": 20.64,
+"w": "back!)",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 20.76,
+"e": 21.15,
+"w": "She'll",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.15,
+"e": 21.31,
+"w": "be",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.31,
+"e": 21.86,
+"w": "driving",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.86,
+"e": 22.1,
+"w": "six",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.1,
+"e": 22.49,
+"w": "white",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.49,
+"e": 22.96,
+"w": "horses",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.96,
+"e": 23.28,
+"w": "when",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.28,
+"e": 23.52,
+"w": "she",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.52,
+"e": 23.91,
+"w": "comes,",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.91,
+"e": 24.22,
+"w": "(Whoa,",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.22,
+"e": 24.54,
+"w": "back!)",
+"row": 5,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.84,
+"e": 25.19,
+"w": "She'll",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.19,
+"e": 25.33,
+"w": "be",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.33,
+"e": 25.82,
+"w": "driving",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.82,
+"e": 26.02,
+"w": "six",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.02,
+"e": 26.37,
+"w": "white",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.37,
+"e": 26.79,
+"w": "horses,",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.79,
+"e": 27.14,
+"w": "She'll",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.14,
+"e": 27.28,
+"w": "be",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.28,
+"e": 27.77,
+"w": "driving",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.77,
+"e": 27.97,
+"w": "six",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.97,
+"e": 28.32,
+"w": "white",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.32,
+"e": 28.74,
+"w": "horses,",
+"row": 6,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.04,
+"e": 29.43,
+"w": "She'll",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.43,
+"e": 29.59,
+"w": "be",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.59,
+"e": 30.14,
+"w": "driving",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.14,
+"e": 30.38,
+"w": "six",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.38,
+"e": 30.77,
+"w": "white",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.77,
+"e": 31.25,
+"w": "horses",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.25,
+"e": 31.56,
+"w": "when",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.56,
+"e": 31.8,
+"w": "she",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.8,
+"e": 32.19,
+"w": "comes.",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.19,
+"e": 32.51,
+"w": "(Whoa,",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.51,
+"e": 32.82,
+"w": "back!)",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.12,
+"e": 33.3,
+"w": "Oh,",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.3,
+"e": 33.67,
+"w": "we'll",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.67,
+"e": 33.95,
+"w": "all",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.95,
+"e": 34.13,
+"w": "go",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.13,
+"e": 34.41,
+"w": "out",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.41,
+"e": 34.6,
+"w": "to",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.6,
+"e": 34.96,
+"w": "meet",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.96,
+"e": 35.24,
+"w": "her",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.24,
+"e": 35.61,
+"w": "when",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.61,
+"e": 35.89,
+"w": "she",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.89,
+"e": 36.35,
+"w": "comes,",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.35,
+"e": 36.53,
+"w": "(Hi,",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.53,
+"e": 36.9,
+"w": "babe!)",
+"row": 8,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.2,
+"e": 37.38,
+"w": "Oh,",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.38,
+"e": 37.73,
+"w": "we'll",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.73,
+"e": 37.99,
+"w": "all",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.99,
+"e": 38.17,
+"w": "go",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.17,
+"e": 38.43,
+"w": "out",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.43,
+"e": 38.6,
+"w": "to",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.6,
+"e": 38.96,
+"w": "meet",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.96,
+"e": 39.22,
+"w": "her",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.22,
+"e": 39.57,
+"w": "when",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.57,
+"e": 39.83,
+"w": "she",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.83,
+"e": 40.27,
+"w": "comes,",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.27,
+"e": 40.45,
+"w": "(Hi,",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.45,
+"e": 40.8,
+"w": "babe!)",
+"row": 9,
+"line": 33,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.1,
+"e": 41.27,
+"w": "Oh,",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.27,
+"e": 41.61,
+"w": "we'll",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.61,
+"e": 41.86,
+"w": "all",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.86,
+"e": 42.03,
+"w": "go",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.03,
+"e": 42.29,
+"w": "out",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.29,
+"e": 42.46,
+"w": "to",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.46,
+"e": 42.8,
+"w": "meet",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.8,
+"e": 43.05,
+"w": "her,",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.05,
+"e": 43.22,
+"w": "oh,",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.22,
+"e": 43.56,
+"w": "we'll",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.56,
+"e": 43.81,
+"w": "all",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.81,
+"e": 43.98,
+"w": "go",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.98,
+"e": 44.24,
+"w": "out",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.24,
+"e": 44.41,
+"w": "to",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.41,
+"e": 44.75,
+"w": "meet",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.75,
+"e": 45.0,
+"w": "her,",
+"row": 10,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.3,
+"e": 45.48,
+"w": "Oh,",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.48,
+"e": 45.84,
+"w": "we'll",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.84,
+"e": 46.12,
+"w": "all",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.12,
+"e": 46.3,
+"w": "go",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.3,
+"e": 46.57,
+"w": "out",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.57,
+"e": 46.75,
+"w": "to",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.75,
+"e": 47.11,
+"w": "meet",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.11,
+"e": 47.39,
+"w": "her",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.39,
+"e": 47.75,
+"w": "when",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.75,
+"e": 48.02,
+"w": "she",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.02,
+"e": 48.48,
+"w": "comes.",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.48,
+"e": 48.66,
+"w": "(Hi,",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.66,
+"e": 49.02,
+"w": "babe!)",
+"row": 11,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.34,
+"e": 49.49,
+"w": "Oh,",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.49,
+"e": 49.79,
+"w": "we'll",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.79,
+"e": 50.02,
+"w": "all",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.02,
+"e": 50.32,
+"w": "have",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.32,
+"e": 50.85,
+"w": "chicken",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.85,
+"e": 51.08,
+"w": "and",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.08,
+"e": 51.76,
+"w": "dumplings",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.76,
+"e": 52.06,
+"w": "when",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.06,
+"e": 52.29,
+"w": "she",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.29,
+"e": 52.67,
+"w": "comes,",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.67,
+"e": 52.89,
+"w": "(Yum,",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.89,
+"e": 53.12,
+"w": "yum!)",
+"row": 12,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.42,
+"e": 53.56,
+"w": "Oh,",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.56,
+"e": 53.85,
+"w": "we'll",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.85,
+"e": 54.07,
+"w": "all",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.07,
+"e": 54.36,
+"w": "have",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.36,
+"e": 54.86,
+"w": "chicken",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.86,
+"e": 55.08,
+"w": "and",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.08,
+"e": 55.72,
+"w": "dumplings",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.72,
+"e": 56.01,
+"w": "when",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.01,
+"e": 56.23,
+"w": "she",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.23,
+"e": 56.59,
+"w": "comes,",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.59,
+"e": 56.8,
+"w": "(Yum,",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.8,
+"e": 57.02,
+"w": "yum!)",
+"row": 13,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.32,
+"e": 57.44,
+"w": "Oh,",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.44,
+"e": 57.69,
+"w": "we'll",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.69,
+"e": 57.87,
+"w": "all",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.87,
+"e": 58.11,
+"w": "have",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.11,
+"e": 58.54,
+"w": "chicken",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.54,
+"e": 58.72,
+"w": "and",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.72,
+"e": 59.27,
+"w": "dumplings,",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.27,
+"e": 59.39,
+"w": "oh,",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.39,
+"e": 59.64,
+"w": "we'll",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.64,
+"e": 59.82,
+"w": "all",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.82,
+"e": 60.06,
+"w": "have",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.06,
+"e": 60.49,
+"w": "chicken",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.49,
+"e": 60.67,
+"w": "and",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.67,
+"e": 61.22,
+"w": "dumplings,",
+"row": 14,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.52,
+"e": 61.67,
+"w": "Oh,",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.67,
+"e": 61.97,
+"w": "we'll",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.97,
+"e": 62.19,
+"w": "all",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.19,
+"e": 62.49,
+"w": "have",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.49,
+"e": 63.01,
+"w": "chicken",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.01,
+"e": 63.23,
+"w": "and",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.23,
+"e": 63.9,
+"w": "dumplings",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.9,
+"e": 64.2,
+"w": "when",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.2,
+"e": 64.42,
+"w": "she",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.42,
+"e": 64.79,
+"w": "comes.",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.79,
+"e": 65.02,
+"w": "(Yum,",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.02,
+"e": 65.24,
+"w": "yum!)",
+"row": 15,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.56,
+"e": 65.93,
+"w": "She'll",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.93,
+"e": 66.08,
+"w": "be",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.08,
+"e": 66.6,
+"w": "wearing",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.6,
+"e": 66.89,
+"w": "pink",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.89,
+"e": 67.41,
+"w": "pajamas",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.41,
+"e": 67.71,
+"w": "when",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.71,
+"e": 67.93,
+"w": "she",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.93,
+"e": 68.3,
+"w": "comes,",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.3,
+"e": 68.82,
+"w": "(Scratch,",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.82,
+"e": 69.34,
+"w": "scratch!)",
+"row": 16,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.64,
+"e": 69.99,
+"w": "She'll",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.99,
+"e": 70.13,
+"w": "be",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.13,
+"e": 70.63,
+"w": "wearing",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.63,
+"e": 70.91,
+"w": "pink",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.91,
+"e": 71.4,
+"w": "pajamas",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.4,
+"e": 71.69,
+"w": "when",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.69,
+"e": 71.9,
+"w": "she",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.9,
+"e": 72.25,
+"w": "comes,",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.25,
+"e": 72.75,
+"w": "(Scratch,",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.75,
+"e": 73.24,
+"w": "scratch!)",
+"row": 17,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.54,
+"e": 73.93,
+"w": "She'll",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.93,
+"e": 74.09,
+"w": "be",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.09,
+"e": 74.63,
+"w": "wearing",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.63,
+"e": 74.94,
+"w": "pink",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.94,
+"e": 75.49,
+"w": "pajamas,",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.49,
+"e": 75.88,
+"w": "She'll",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.88,
+"e": 76.04,
+"w": "be",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.04,
+"e": 76.58,
+"w": "wearing",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.58,
+"e": 76.89,
+"w": "pink",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.89,
+"e": 77.44,
+"w": "pajamas,",
+"row": 18,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.74,
+"e": 78.1,
+"w": "She'll",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.1,
+"e": 78.25,
+"w": "be",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.25,
+"e": 78.76,
+"w": "wearing",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.76,
+"e": 79.05,
+"w": "pink",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.05,
+"e": 79.56,
+"w": "pajamas",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.56,
+"e": 79.86,
+"w": "when",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.86,
+"e": 80.07,
+"w": "she",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.07,
+"e": 80.44,
+"w": "comes.",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.44,
+"e": 80.95,
+"w": "(Scratch,",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.95,
+"e": 81.46,
+"w": "scratch!)",
+"row": 19,
+"line": 57,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.78,
+"e": 82.0,
+"w": "She",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.0,
+"e": 82.3,
+"w": "will",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.3,
+"e": 82.6,
+"w": "have",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.6,
+"e": 82.74,
+"w": "to",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.74,
+"e": 83.11,
+"w": "sleep",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.11,
+"e": 83.41,
+"w": "with",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.41,
+"e": 83.93,
+"w": "Grandma",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.93,
+"e": 84.23,
+"w": "when",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.23,
+"e": 84.45,
+"w": "she",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.45,
+"e": 84.82,
+"w": "comes,",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.82,
+"e": 85.19,
+"w": "(Snore,",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.19,
+"e": 85.56,
+"w": "snore!)",
+"row": 20,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.86,
+"e": 86.07,
+"w": "She",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.07,
+"e": 86.35,
+"w": "will",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.35,
+"e": 86.64,
+"w": "have",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.64,
+"e": 86.78,
+"w": "to",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.78,
+"e": 87.13,
+"w": "sleep",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.13,
+"e": 87.41,
+"w": "with",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.41,
+"e": 87.91,
+"w": "Grandma",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.91,
+"e": 88.19,
+"w": "when",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.19,
+"e": 88.4,
+"w": "she",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.4,
+"e": 88.75,
+"w": "comes,",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.75,
+"e": 89.11,
+"w": "(Snore,",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.11,
+"e": 89.46,
+"w": "snore!)",
+"row": 21,
+"line": 63,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.76,
+"e": 89.96,
+"w": "She",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.96,
+"e": 90.23,
+"w": "will",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.23,
+"e": 90.5,
+"w": "have",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.5,
+"e": 90.63,
+"w": "to",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.63,
+"e": 90.97,
+"w": "sleep",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.97,
+"e": 91.24,
+"w": "with",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.24,
+"e": 91.71,
+"w": "Grandma,",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.71,
+"e": 91.91,
+"w": "She",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.91,
+"e": 92.18,
+"w": "will",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.18,
+"e": 92.45,
+"w": "have",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.45,
+"e": 92.58,
+"w": "to",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.58,
+"e": 92.92,
+"w": "sleep",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.92,
+"e": 93.19,
+"w": "with",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.19,
+"e": 93.66,
+"w": "Grandma,",
+"row": 22,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.96,
+"e": 94.18,
+"w": "She",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.18,
+"e": 94.47,
+"w": "will",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.47,
+"e": 94.76,
+"w": "have",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.76,
+"e": 94.91,
+"w": "to",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.91,
+"e": 95.27,
+"w": "sleep",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.27,
+"e": 95.56,
+"w": "with",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.56,
+"e": 96.08,
+"w": "Grandma",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.08,
+"e": 96.37,
+"w": "when",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.37,
+"e": 96.59,
+"w": "she",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.59,
+"e": 96.95,
+"w": "comes.",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.95,
+"e": 97.32,
+"w": "(Snore,",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.32,
+"e": 97.68,
+"w": "snore!)",
+"row": 23,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 5,
+"pacing": "first 5 lines recorded; the rest paced like the most similar recorded line"
+}

@@ -1,0 +1,1170 @@
+{
+"version": 1,
+"song": "you-are-my-sunshine.txt",
+"title": "You Are My Sunshine",
+"recording": "you-are-my-sunshine.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:30:38",
+"duration": 34.62,
+"lyrics": "618128c9dfd8",
+"edited": [],
+"slots": [
+{
+"t": 1.06,
+"e": 1.16,
+"w": "The",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 1.36,
+"e": 1.66,
+"w": "other",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 1.8,
+"e": 2.08,
+"w": "night",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 2.3,
+"e": 2.6,
+"w": "dear",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 3.08,
+"e": 3.24,
+"w": "as",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.42,
+"e": 3.44,
+"w": "I",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.52,
+"e": 3.64,
+"w": "lay",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 3.74,
+"e": 4.56,
+"w": "sleeping",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 5.1,
+"e": 5.12,
+"w": "I",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.22,
+"e": 5.52,
+"w": "dreamed",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.64,
+"e": 5.66,
+"w": "I",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 5.76,
+"e": 6.2,
+"w": "held",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.3,
+"e": 6.52,
+"w": "you",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 7.32,
+"e": 7.42,
+"w": "in",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.5,
+"e": 7.66,
+"w": "my",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.86,
+"e": 8.48,
+"w": "arms",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 8.96,
+"e": 9.1,
+"w": "When",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 9.4,
+"e": 9.42,
+"w": "I",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 9.52,
+"e": 10.06,
+"w": "awoke",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 10.24,
+"e": 10.54,
+"w": "dear",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 11.08,
+"e": 11.1,
+"w": "I",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.18,
+"e": 11.36,
+"w": "was",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.44,
+"e": 12.42,
+"w": "mistaken",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 13.14,
+"e": 13.24,
+"w": "So",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 13.54,
+"e": 13.56,
+"w": "I",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 13.66,
+"e": 14.04,
+"w": "bowed",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 14.4,
+"e": 14.56,
+"w": "my",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.64,
+"e": 14.92,
+"w": "head",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.18,
+"e": 15.34,
+"w": "and",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 15.52,
+"e": 15.54,
+"w": "I",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.62,
+"e": 16.24,
+"w": "cried",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.96,
+"e": 17.08,
+"w": "You",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 17.22,
+"e": 17.36,
+"w": "are",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 17.38,
+"e": 17.52,
+"w": "my",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 17.64,
+"e": 18.54,
+"w": "sunshine,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 18.88,
+"e": 19.04,
+"w": "my",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 19.18,
+"e": 19.44,
+"w": "only",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 19.6,
+"e": 20.48,
+"w": "sunshine",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 20.86,
+"e": 20.96,
+"w": "You",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.06,
+"e": 21.3,
+"w": "make",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.34,
+"e": 21.4,
+"w": "me",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.56,
+"e": 22.18,
+"w": "happy",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 22.76,
+"e": 22.9,
+"w": "when",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.25
+},
+{
+"t": 22.96,
+"e": 23.28,
+"w": "skies",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 23.36,
+"e": 23.48,
+"w": "are",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 23.54,
+"e": 23.9,
+"w": "gray",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 24.74,
+"e": 24.92,
+"w": "You'll",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 24.98,
+"e": 25.34,
+"w": "never",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 25.46,
+"e": 25.74,
+"w": "know",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 26.0,
+"e": 26.32,
+"w": "dear,",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 26.74,
+"e": 26.88,
+"w": "how",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 26.94,
+"e": 27.2,
+"w": "much",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 27.32,
+"e": 27.34,
+"w": "I",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 27.46,
+"e": 27.8,
+"w": "love",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 28.0,
+"e": 28.2,
+"w": "you",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 28.94,
+"e": 29.16,
+"w": "Please",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 29.2,
+"e": 29.38,
+"w": "don't",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 29.44,
+"e": 29.8,
+"w": "take",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 30.22,
+"e": 30.36,
+"w": "my",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 30.46,
+"e": 31.18,
+"w": "sunshine",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 31.22,
+"e": 31.66,
+"w": "away",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 31.66,
+"e": 42.15,
+"w": "",
+"row": 8,
+"line": 31,
+"kind": "instr"
+},
+{
+"t": 42.15,
+"e": 52.64,
+"w": "",
+"row": 9,
+"line": 32,
+"kind": "instr"
+},
+{
+"t": 52.64,
+"e": 52.97,
+"w": "I've",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.97,
+"e": 53.62,
+"w": "always",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.62,
+"e": 54.17,
+"w": "loved",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.17,
+"e": 54.5,
+"w": "you",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.5,
+"e": 54.83,
+"w": "and",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.83,
+"e": 55.27,
+"w": "made",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.27,
+"e": 55.59,
+"w": "you",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.59,
+"e": 56.14,
+"w": "happy",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.68,
+"e": 57.02,
+"w": "and",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.02,
+"e": 57.81,
+"w": "nothing",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.81,
+"e": 58.26,
+"w": "else",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.26,
+"e": 58.82,
+"w": "could",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.82,
+"e": 59.27,
+"w": "come",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.27,
+"e": 60.06,
+"w": "between",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.54,
+"e": 60.89,
+"w": "but",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.89,
+"e": 61.23,
+"w": "now",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.23,
+"e": 61.81,
+"w": "you've",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.81,
+"e": 62.27,
+"w": "left",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.27,
+"e": 62.5,
+"w": "me",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.5,
+"e": 62.73,
+"w": "to",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.73,
+"e": 63.19,
+"w": "love",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.19,
+"e": 64.0,
+"w": "another",
+"row": 12,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.72,
+"e": 65.04,
+"w": "you",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.04,
+"e": 65.47,
+"w": "have",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.47,
+"e": 66.43,
+"w": "shattered",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.43,
+"e": 66.75,
+"w": "all",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.75,
+"e": 66.96,
+"w": "of",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.96,
+"e": 67.18,
+"w": "my",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.18,
+"e": 67.82,
+"w": "dreams",
+"row": 13,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.54,
+"e": 68.89,
+"w": "You",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.89,
+"e": 69.24,
+"w": "are",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.24,
+"e": 69.48,
+"w": "my",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.48,
+"e": 70.42,
+"w": "sunshine,",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.42,
+"e": 70.65,
+"w": "my",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.65,
+"e": 71.12,
+"w": "only",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.12,
+"e": 72.06,
+"w": "sunshine",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.44,
+"e": 72.74,
+"w": "You",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.74,
+"e": 73.15,
+"w": "make",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.15,
+"e": 73.35,
+"w": "me",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.35,
+"e": 73.86,
+"w": "happy",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.86,
+"e": 74.26,
+"w": "when",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.26,
+"e": 74.77,
+"w": "skies",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.77,
+"e": 75.07,
+"w": "are",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.07,
+"e": 75.48,
+"w": "gray",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.32,
+"e": 76.84,
+"w": "You'll",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.84,
+"e": 77.37,
+"w": "never",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.37,
+"e": 77.79,
+"w": "know",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.79,
+"e": 78.21,
+"w": "dear,",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.21,
+"e": 78.52,
+"w": "how",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.52,
+"e": 78.94,
+"w": "much",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.94,
+"e": 79.05,
+"w": "I",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.05,
+"e": 79.47,
+"w": "love",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.47,
+"e": 79.78,
+"w": "you",
+"row": 16,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.52,
+"e": 81.1,
+"w": "Please",
+"row": 17,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.1,
+"e": 81.49,
+"w": "don't",
+"row": 17,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.49,
+"e": 81.88,
+"w": "take",
+"row": 17,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.88,
+"e": 82.07,
+"w": "my",
+"row": 17,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.07,
+"e": 82.85,
+"w": "sunshine",
+"row": 17,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.85,
+"e": 83.24,
+"w": "away",
+"row": 17,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 8,
+"pacing": "first 8 lines recorded; the rest paced like the most similar recorded line; skipped instrumentals given time chord for chord"
+}

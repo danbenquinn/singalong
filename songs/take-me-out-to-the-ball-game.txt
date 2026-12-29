@@ -5,26 +5,9 @@ low: D4
 high: D5
 tags: kids, americana
 speed: 4
-# verse chords are a simple best guess; range estimated from the chorus melody; correct as you sing
+# range estimated from the chorus melody; correct as you sing
+# chorus only (the verses are not sung)
 ---
-[Verse 1]
-C
-Katie Casey was baseball mad,
-G7
-Had the fever and had it bad.
-C
-Just to root for the home town crew,
-G7
-Ev'ry sou Katie blew.
-C
-On a Saturday her young beau
-F
-Called to see if she'd like to go
-D7
-To see a show, but Miss Kate said "No,
-G7
-I'll tell you what you can do:"
-
 [Chorus]
 C                  G7
 Take me out to the ball game,
@@ -42,23 +25,3 @@ C                        A7
 For it's one, two, three strikes, you're out
 D7         G7   C
 At the old ball game.
-
-[Verse 2]
-C
-Katie Casey saw all the games,
-G7
-Knew the players by their first names.
-C
-Told the umpire he was wrong,
-G7
-All along, good and strong.
-C
-When the score was just two to two,
-F
-Katie Casey knew what to do,
-D7
-Just to cheer up the boys she knew,
-G7
-She made the gang sing this song:
-
-[Chorus]

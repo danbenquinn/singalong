@@ -6,23 +6,8 @@ high: D5
 tags: americana
 speed: 5
 # written in England by Harry Dacre, a hit in America; range estimated; correct as you sing
+# chorus only (the verses are not sung)
 ---
-[Verse 1]
-G                                  D7
-There is a flower within my heart, Daisy, Daisy!
-G                             C
-Planted one day by a glancing dart,
-A7               D7
-Planted by Daisy Bell!
-G                                C
-Whether she loves me or loves me not,
-G                      D7
-Sometimes it's hard to tell;
-G                             C
-Yet I am longing to share the lot
-G            D7    G
-Of beautiful Daisy Bell!
-
 [Chorus]
 G             C                    G
 Daisy, Daisy, give me your answer, do!

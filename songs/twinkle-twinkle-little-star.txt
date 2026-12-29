@@ -5,6 +5,7 @@ low: D4
 high: B4
 tags: kids
 speed: 4
+layout: page
 ---
 [Verse]
 D                 G      D

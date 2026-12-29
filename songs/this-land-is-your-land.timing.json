@@ -1,0 +1,3830 @@
+{
+"version": 1,
+"song": "this-land-is-your-land.txt",
+"title": "This Land Is Your Land",
+"recording": "this-land-is-your-land.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:30:23",
+"duration": 41.21,
+"lyrics": "af80ad46ef6d",
+"edited": [],
+"slots": [
+{
+"t": 1.58,
+"e": 1.76,
+"w": "This",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 1.9,
+"e": 2.18,
+"w": "land",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.24,
+"e": 2.36,
+"w": "is",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 2.46,
+"e": 2.86,
+"w": "your",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 3.04,
+"e": 3.56,
+"w": "land,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 3.82,
+"e": 3.9,
+"w": "and",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 3.9,
+"e": 4.06,
+"w": "this",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 4.16,
+"e": 4.42,
+"w": "land",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 4.46,
+"e": 4.58,
+"w": "is",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 4.68,
+"e": 5.08,
+"w": "my",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 5.26,
+"e": 5.72,
+"w": "land",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.04,
+"e": 6.2,
+"w": "From",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.32,
+"e": 7.62,
+"w": "California,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 8.32,
+"e": 8.4,
+"w": "to",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.44,
+"e": 8.52,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.58,
+"e": 8.76,
+"w": "New",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.86,
+"e": 9.08,
+"w": "York",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 9.54,
+"e": 10.2,
+"w": "Island",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 10.56,
+"e": 10.7,
+"w": "From",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.72,
+"e": 10.8,
+"w": "the",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 10.84,
+"e": 11.28,
+"w": "Redwood",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 11.38,
+"e": 12.56,
+"w": "Forest,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 12.86,
+"e": 12.92,
+"w": "to",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 12.98,
+"e": 13.06,
+"w": "the",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 13.08,
+"e": 13.26,
+"w": "Gulf",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 13.32,
+"e": 13.58,
+"w": "stream",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 13.66,
+"e": 15.34,
+"w": "waters,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 15.88,
+"e": 16.08,
+"w": "this",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 16.18,
+"e": 16.62,
+"w": "land",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 16.72,
+"e": 16.88,
+"w": "was",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 17.0,
+"e": 17.34,
+"w": "made",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 17.4,
+"e": 17.5,
+"w": "for",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 17.58,
+"e": 17.68,
+"w": "you",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.31
+},
+{
+"t": 17.78,
+"e": 18.0,
+"w": "and",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.32
+},
+{
+"t": 18.1,
+"e": 18.2,
+"w": "me",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 19.66,
+"e": 19.86,
+"w": "As",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 20.06,
+"e": 20.08,
+"w": "I",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.16,
+"e": 20.32,
+"w": "was",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.44,
+"e": 21.28,
+"w": "walking",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 21.88,
+"e": 21.9,
+"w": "a",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 22.06,
+"e": 22.34,
+"w": "ribbon",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 22.38,
+"e": 22.48,
+"w": "of",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 22.62,
+"e": 23.5,
+"w": "highway",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 24.1,
+"e": 24.12,
+"w": "I",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 24.26,
+"e": 24.42,
+"w": "saw",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 24.58,
+"e": 25.24,
+"w": "above",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 25.38,
+"e": 25.46,
+"w": "me",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 26.18,
+"e": 26.28,
+"w": "an",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 26.46,
+"e": 26.86,
+"w": "endless",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 26.94,
+"e": 27.88,
+"w": "skyway",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 28.46,
+"e": 28.48,
+"w": "I",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 28.6,
+"e": 28.8,
+"w": "saw",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 28.9,
+"e": 29.48,
+"w": "below",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 29.76,
+"e": 29.86,
+"w": "me",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 30.62,
+"e": 30.64,
+"w": "a",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 30.86,
+"e": 31.26,
+"w": "golden",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 31.4,
+"e": 32.26,
+"w": "valley",
+"row": 6,
+"line": 26,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 33.52,
+"e": 33.7,
+"w": "This",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 33.8,
+"e": 34.24,
+"w": "land",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 34.36,
+"e": 34.52,
+"w": "was",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 34.64,
+"e": 34.98,
+"w": "made",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 35.02,
+"e": 35.14,
+"w": "for",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 35.18,
+"e": 35.28,
+"w": "you",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.32
+},
+{
+"t": 35.36,
+"e": 35.58,
+"w": "and",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.33
+},
+{
+"t": 35.72,
+"e": 35.82,
+"w": "me",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 37.1,
+"e": 37.26,
+"w": "This",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.36,
+"e": 37.62,
+"w": "land",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.66,
+"e": 37.78,
+"w": "is",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 37.86,
+"e": 38.22,
+"w": "your",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 38.42,
+"e": 38.84,
+"w": "land,",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 38.84,
+"e": 39.16,
+"w": "and",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 39.16,
+"e": 39.32,
+"w": "this",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 39.42,
+"e": 39.7,
+"w": "land",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 39.74,
+"e": 39.86,
+"w": "is",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 39.96,
+"e": 40.28,
+"w": "my",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 40.48,
+"e": 40.92,
+"w": "land",
+"row": 8,
+"line": 32,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 41.56,
+"e": 42.08,
+"w": "From",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.08,
+"e": 43.38,
+"w": "California,",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.38,
+"e": 43.64,
+"w": "to",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.64,
+"e": 44.03,
+"w": "the",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.03,
+"e": 44.42,
+"w": "New",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.42,
+"e": 44.94,
+"w": "York",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.94,
+"e": 45.72,
+"w": "Island",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.08,
+"e": 46.55,
+"w": "From",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.55,
+"e": 46.9,
+"w": "the",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.9,
+"e": 47.71,
+"w": "Redwood",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.71,
+"e": 48.41,
+"w": "Forest,",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.41,
+"e": 48.64,
+"w": "to",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.64,
+"e": 48.99,
+"w": "the",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.99,
+"e": 49.46,
+"w": "Gulf",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.46,
+"e": 50.16,
+"w": "stream",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.16,
+"e": 50.86,
+"w": "waters,",
+"row": 10,
+"line": 36,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.4,
+"e": 51.76,
+"w": "this",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.76,
+"e": 52.11,
+"w": "land",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.11,
+"e": 52.38,
+"w": "was",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.38,
+"e": 52.74,
+"w": "made",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.74,
+"e": 53.01,
+"w": "for",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.01,
+"e": 53.27,
+"w": "you",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.27,
+"e": 53.54,
+"w": "and",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.54,
+"e": 53.72,
+"w": "me",
+"row": 11,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.18,
+"e": 55.58,
+"w": "I've",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.58,
+"e": 56.37,
+"w": "roamed",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.37,
+"e": 56.77,
+"w": "and",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.77,
+"e": 57.7,
+"w": "rambled",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.7,
+"e": 58.09,
+"w": "and",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.09,
+"e": 58.49,
+"w": "I've",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.49,
+"e": 59.55,
+"w": "followed",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.55,
+"e": 59.81,
+"w": "my",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.81,
+"e": 61.01,
+"w": "footsteps",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.61,
+"e": 61.9,
+"w": "To",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.9,
+"e": 62.33,
+"w": "the",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.33,
+"e": 63.64,
+"w": "sparkling",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.64,
+"e": 64.37,
+"w": "sands",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.37,
+"e": 64.66,
+"w": "of",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.66,
+"e": 65.1,
+"w": "her",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.1,
+"e": 66.11,
+"w": "diamond",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.11,
+"e": 67.13,
+"w": "deserts",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.71,
+"e": 68.08,
+"w": "And",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.08,
+"e": 68.45,
+"w": "all",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.45,
+"e": 69.18,
+"w": "around",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.18,
+"e": 69.43,
+"w": "me",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.43,
+"e": 69.55,
+"w": "a",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.55,
+"e": 70.16,
+"w": "voice",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.16,
+"e": 70.53,
+"w": "was",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.53,
+"e": 71.51,
+"w": "sounding",
+"row": 14,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.77,
+"e": 73.12,
+"w": "This",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.12,
+"e": 73.48,
+"w": "land",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.48,
+"e": 73.74,
+"w": "was",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.74,
+"e": 74.1,
+"w": "made",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.1,
+"e": 74.36,
+"w": "for",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.36,
+"e": 74.63,
+"w": "you",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.63,
+"e": 74.89,
+"w": "and",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.89,
+"e": 75.07,
+"w": "me",
+"row": 15,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.35,
+"e": 76.76,
+"w": "This",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.76,
+"e": 77.18,
+"w": "land",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.18,
+"e": 77.38,
+"w": "is",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.38,
+"e": 77.8,
+"w": "your",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.8,
+"e": 78.21,
+"w": "land,",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.21,
+"e": 78.52,
+"w": "and",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.52,
+"e": 78.93,
+"w": "this",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.93,
+"e": 79.34,
+"w": "land",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.34,
+"e": 79.55,
+"w": "is",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.55,
+"e": 79.76,
+"w": "my",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.76,
+"e": 80.17,
+"w": "land",
+"row": 16,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.81,
+"e": 81.33,
+"w": "From",
+"row": 17,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.33,
+"e": 82.63,
+"w": "California,",
+"row": 17,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.63,
+"e": 82.89,
+"w": "to",
+"row": 17,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.89,
+"e": 83.28,
+"w": "the",
+"row": 17,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.28,
+"e": 83.67,
+"w": "New",
+"row": 17,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.67,
+"e": 84.19,
+"w": "York",
+"row": 17,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.19,
+"e": 84.97,
+"w": "Island",
+"row": 17,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.33,
+"e": 85.8,
+"w": "From",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.8,
+"e": 86.15,
+"w": "the",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.15,
+"e": 86.96,
+"w": "Redwood",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.96,
+"e": 87.66,
+"w": "Forest,",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.66,
+"e": 87.9,
+"w": "to",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.9,
+"e": 88.25,
+"w": "the",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.25,
+"e": 88.71,
+"w": "Gulf",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.71,
+"e": 89.41,
+"w": "stream",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.41,
+"e": 90.11,
+"w": "waters,",
+"row": 18,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.65,
+"e": 91.01,
+"w": "this",
+"row": 19,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.01,
+"e": 91.36,
+"w": "land",
+"row": 19,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.36,
+"e": 91.63,
+"w": "was",
+"row": 19,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.63,
+"e": 91.99,
+"w": "made",
+"row": 19,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.99,
+"e": 92.26,
+"w": "for",
+"row": 19,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.26,
+"e": 92.52,
+"w": "you",
+"row": 19,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.52,
+"e": 92.79,
+"w": "and",
+"row": 19,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.79,
+"e": 92.97,
+"w": "me",
+"row": 19,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.43,
+"e": 94.78,
+"w": "The",
+"row": 20,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.78,
+"e": 95.13,
+"w": "sun",
+"row": 20,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.13,
+"e": 95.71,
+"w": "comes",
+"row": 20,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 95.71,
+"e": 96.53,
+"w": "shining",
+"row": 20,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.53,
+"e": 96.76,
+"w": "as",
+"row": 20,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.76,
+"e": 96.87,
+"w": "I",
+"row": 20,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 96.87,
+"e": 97.22,
+"w": "was",
+"row": 20,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.22,
+"e": 98.27,
+"w": "strolling",
+"row": 20,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.87,
+"e": 99.31,
+"w": "The",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.31,
+"e": 100.03,
+"w": "wheat",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.03,
+"e": 100.91,
+"w": "fields",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.91,
+"e": 101.78,
+"w": "waving",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.78,
+"e": 102.21,
+"w": "and",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.21,
+"e": 102.65,
+"w": "the",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.65,
+"e": 103.23,
+"w": "dust",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.23,
+"e": 104.1,
+"w": "clouds",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 104.1,
+"e": 105.12,
+"w": "rolling",
+"row": 21,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.7,
+"e": 106.18,
+"w": "The",
+"row": 22,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.18,
+"e": 106.65,
+"w": "fog",
+"row": 22,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.65,
+"e": 107.13,
+"w": "was",
+"row": 22,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.13,
+"e": 108.24,
+"w": "lifting",
+"row": 22,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.24,
+"e": 108.39,
+"w": "a",
+"row": 22,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.39,
+"e": 109.19,
+"w": "voice",
+"row": 22,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.19,
+"e": 109.82,
+"w": "come",
+"row": 22,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.82,
+"e": 111.09,
+"w": "chanting",
+"row": 22,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.35,
+"e": 112.7,
+"w": "This",
+"row": 23,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.7,
+"e": 113.05,
+"w": "land",
+"row": 23,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.05,
+"e": 113.32,
+"w": "was",
+"row": 23,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.32,
+"e": 113.67,
+"w": "made",
+"row": 23,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.67,
+"e": 113.94,
+"w": "for",
+"row": 23,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.94,
+"e": 114.2,
+"w": "you",
+"row": 23,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.2,
+"e": 114.47,
+"w": "and",
+"row": 23,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.47,
+"e": 114.65,
+"w": "me",
+"row": 23,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.93,
+"e": 116.34,
+"w": "This",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.34,
+"e": 116.75,
+"w": "land",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.75,
+"e": 116.96,
+"w": "is",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.96,
+"e": 117.37,
+"w": "your",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.37,
+"e": 117.78,
+"w": "land,",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.78,
+"e": 118.09,
+"w": "and",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.09,
+"e": 118.51,
+"w": "this",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.51,
+"e": 118.92,
+"w": "land",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.92,
+"e": 119.13,
+"w": "is",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 119.13,
+"e": 119.33,
+"w": "my",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 119.33,
+"e": 119.75,
+"w": "land",
+"row": 24,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 120.39,
+"e": 120.91,
+"w": "From",
+"row": 25,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 120.91,
+"e": 122.21,
+"w": "California,",
+"row": 25,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 122.21,
+"e": 122.47,
+"w": "to",
+"row": 25,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 122.47,
+"e": 122.86,
+"w": "the",
+"row": 25,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 122.86,
+"e": 123.25,
+"w": "New",
+"row": 25,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 123.25,
+"e": 123.77,
+"w": "York",
+"row": 25,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 123.77,
+"e": 124.55,
+"w": "Island",
+"row": 25,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 124.91,
+"e": 125.37,
+"w": "From",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.37,
+"e": 125.72,
+"w": "the",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.72,
+"e": 126.54,
+"w": "Redwood",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 126.54,
+"e": 127.24,
+"w": "Forest,",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 127.24,
+"e": 127.47,
+"w": "to",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 127.47,
+"e": 127.82,
+"w": "the",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 127.82,
+"e": 128.29,
+"w": "Gulf",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 128.29,
+"e": 128.99,
+"w": "stream",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 128.99,
+"e": 129.69,
+"w": "waters,",
+"row": 26,
+"line": 76,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 130.23,
+"e": 130.58,
+"w": "this",
+"row": 27,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 130.58,
+"e": 130.94,
+"w": "land",
+"row": 27,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 130.94,
+"e": 131.21,
+"w": "was",
+"row": 27,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 131.21,
+"e": 131.56,
+"w": "made",
+"row": 27,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 131.56,
+"e": 131.83,
+"w": "for",
+"row": 27,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 131.83,
+"e": 132.1,
+"w": "you",
+"row": 27,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 132.1,
+"e": 132.37,
+"w": "and",
+"row": 27,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 132.37,
+"e": 132.55,
+"w": "me",
+"row": 27,
+"line": 78,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 134.01,
+"e": 134.3,
+"w": "As",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 134.3,
+"e": 134.45,
+"w": "I",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 134.45,
+"e": 134.89,
+"w": "was",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 134.89,
+"e": 135.78,
+"w": "walkin'",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.78,
+"e": 135.78,
+"w": "-",
+"row": 28,
+"line": 82,
+"kind": "silent"
+},
+{
+"t": 135.78,
+"e": 135.93,
+"w": "I",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.93,
+"e": 136.37,
+"w": "saw",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 136.37,
+"e": 136.52,
+"w": "a",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 136.52,
+"e": 137.11,
+"w": "sign",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 137.11,
+"e": 137.85,
+"w": "there",
+"row": 28,
+"line": 82,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 138.45,
+"e": 138.85,
+"w": "And",
+"row": 29,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 138.85,
+"e": 139.39,
+"w": "that",
+"row": 29,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 139.39,
+"e": 139.93,
+"w": "sign",
+"row": 29,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 139.93,
+"e": 140.47,
+"w": "said",
+"row": 29,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 140.47,
+"e": 140.47,
+"w": "-",
+"row": 29,
+"line": 84,
+"kind": "silent"
+},
+{
+"t": 140.47,
+"e": 140.74,
+"w": "no",
+"row": 29,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 140.74,
+"e": 141.42,
+"w": "tress",
+"row": 29,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 141.42,
+"e": 142.23,
+"w": "passin'",
+"row": 29,
+"line": 84,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 142.81,
+"e": 143.28,
+"w": "But",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 143.28,
+"e": 143.6,
+"w": "on",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 143.6,
+"e": 144.07,
+"w": "the",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 144.07,
+"e": 144.86,
+"w": "other",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 144.86,
+"e": 145.5,
+"w": "side",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 145.5,
+"e": 145.5,
+"w": "....",
+"row": 30,
+"line": 86,
+"kind": "silent"
+},
+{
+"t": 145.5,
+"e": 145.81,
+"w": "it",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 145.81,
+"e": 146.61,
+"w": "didn't",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 146.61,
+"e": 147.08,
+"w": "say",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 147.08,
+"e": 148.03,
+"w": "nothin!",
+"row": 30,
+"line": 86,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.29,
+"e": 149.53,
+"w": "Now",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.53,
+"e": 149.85,
+"w": "that",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.85,
+"e": 150.16,
+"w": "side",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 150.16,
+"e": 150.4,
+"w": "was",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 150.4,
+"e": 150.72,
+"w": "made",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 150.72,
+"e": 150.96,
+"w": "for",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 150.96,
+"e": 151.19,
+"w": "you",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 151.19,
+"e": 151.43,
+"w": "and",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 151.43,
+"e": 151.59,
+"w": "me!",
+"row": 31,
+"line": 88,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 152.87,
+"e": 153.28,
+"w": "This",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 153.28,
+"e": 153.7,
+"w": "land",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 153.7,
+"e": 153.9,
+"w": "is",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 153.9,
+"e": 154.32,
+"w": "your",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.32,
+"e": 154.73,
+"w": "land,",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.73,
+"e": 155.04,
+"w": "and",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.04,
+"e": 155.45,
+"w": "this",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.45,
+"e": 155.86,
+"w": "land",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.86,
+"e": 156.07,
+"w": "is",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.07,
+"e": 156.28,
+"w": "my",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.28,
+"e": 156.69,
+"w": "land",
+"row": 32,
+"line": 92,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 157.33,
+"e": 157.85,
+"w": "From",
+"row": 33,
+"line": 94,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 157.85,
+"e": 159.15,
+"w": "California,",
+"row": 33,
+"line": 94,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 159.15,
+"e": 159.41,
+"w": "to",
+"row": 33,
+"line": 94,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 159.41,
+"e": 159.8,
+"w": "the",
+"row": 33,
+"line": 94,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 159.8,
+"e": 160.19,
+"w": "New",
+"row": 33,
+"line": 94,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 160.19,
+"e": 160.71,
+"w": "York",
+"row": 33,
+"line": 94,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 160.71,
+"e": 161.49,
+"w": "Island",
+"row": 33,
+"line": 94,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 161.85,
+"e": 162.32,
+"w": "From",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 162.32,
+"e": 162.67,
+"w": "the",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 162.67,
+"e": 163.48,
+"w": "Redwood",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 163.48,
+"e": 164.18,
+"w": "Forest,",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 164.18,
+"e": 164.42,
+"w": "to",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 164.42,
+"e": 164.77,
+"w": "the",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 164.77,
+"e": 165.23,
+"w": "Gulf",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 165.23,
+"e": 165.93,
+"w": "stream",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 165.93,
+"e": 166.63,
+"w": "waters,",
+"row": 34,
+"line": 96,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 167.17,
+"e": 167.53,
+"w": "this",
+"row": 35,
+"line": 98,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 167.53,
+"e": 167.88,
+"w": "land",
+"row": 35,
+"line": 98,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 167.88,
+"e": 168.15,
+"w": "was",
+"row": 35,
+"line": 98,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 168.15,
+"e": 168.51,
+"w": "made",
+"row": 35,
+"line": 98,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 168.51,
+"e": 168.78,
+"w": "for",
+"row": 35,
+"line": 98,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 168.78,
+"e": 169.04,
+"w": "you",
+"row": 35,
+"line": 98,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 169.04,
+"e": 169.31,
+"w": "and",
+"row": 35,
+"line": 98,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 169.31,
+"e": 169.49,
+"w": "me",
+"row": 35,
+"line": 98,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 170.95,
+"e": 171.22,
+"w": "In",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 171.22,
+"e": 171.61,
+"w": "the",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 171.61,
+"e": 172.54,
+"w": "squares",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 172.54,
+"e": 172.8,
+"w": "of",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 172.8,
+"e": 173.2,
+"w": "the",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 173.2,
+"e": 173.73,
+"w": "city",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 173.73,
+"e": 173.73,
+"w": "-",
+"row": 36,
+"line": 102,
+"kind": "silent"
+},
+{
+"t": 173.73,
+"e": 174.0,
+"w": "In",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 174.0,
+"e": 174.39,
+"w": "the",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 174.39,
+"e": 175.19,
+"w": "shadow",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 175.19,
+"e": 175.45,
+"w": "of",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 175.45,
+"e": 175.85,
+"w": "the",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 175.85,
+"e": 176.78,
+"w": "steeple",
+"row": 36,
+"line": 102,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 177.38,
+"e": 177.86,
+"w": "Near",
+"row": 37,
+"line": 104,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 177.86,
+"e": 178.23,
+"w": "the",
+"row": 37,
+"line": 104,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 178.23,
+"e": 178.96,
+"w": "relief",
+"row": 37,
+"line": 104,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 178.96,
+"e": 179.69,
+"w": "office",
+"row": 37,
+"line": 104,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 179.69,
+"e": 179.69,
+"w": "-",
+"row": 37,
+"line": 104,
+"kind": "silent"
+},
+{
+"t": 179.69,
+"e": 179.82,
+"w": "I",
+"row": 37,
+"line": 104,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 179.82,
+"e": 180.18,
+"w": "see",
+"row": 37,
+"line": 104,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 180.18,
+"e": 180.43,
+"w": "my",
+"row": 37,
+"line": 104,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 180.43,
+"e": 181.16,
+"w": "people",
+"row": 37,
+"line": 104,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 181.74,
+"e": 182.21,
+"w": "And",
+"row": 38,
+"line": 106,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 182.21,
+"e": 182.85,
+"w": "some",
+"row": 38,
+"line": 106,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 182.85,
+"e": 183.32,
+"w": "are",
+"row": 38,
+"line": 106,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 183.32,
+"e": 184.59,
+"w": "grumblin'",
+"row": 38,
+"line": 106,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 184.59,
+"e": 185.06,
+"w": "and",
+"row": 38,
+"line": 106,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 185.06,
+"e": 185.7,
+"w": "some",
+"row": 38,
+"line": 106,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 185.7,
+"e": 186.17,
+"w": "are",
+"row": 38,
+"line": 106,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 186.17,
+"e": 187.44,
+"w": "wonderin'",
+"row": 38,
+"line": 106,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 188.7,
+"e": 188.85,
+"w": "If",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 188.85,
+"e": 189.14,
+"w": "this",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 189.14,
+"e": 189.51,
+"w": "land's",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 189.51,
+"e": 189.88,
+"w": "still",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 189.88,
+"e": 190.18,
+"w": "made",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 190.18,
+"e": 190.4,
+"w": "for",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 190.4,
+"e": 190.63,
+"w": "you",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 190.63,
+"e": 190.85,
+"w": "and",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 190.85,
+"e": 191.0,
+"w": "me.",
+"row": 39,
+"line": 108,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 192.28,
+"e": 192.69,
+"w": "This",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 192.69,
+"e": 193.1,
+"w": "land",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 193.1,
+"e": 193.31,
+"w": "is",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 193.31,
+"e": 193.72,
+"w": "your",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 193.72,
+"e": 194.14,
+"w": "land,",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 194.14,
+"e": 194.45,
+"w": "and",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 194.45,
+"e": 194.86,
+"w": "this",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 194.86,
+"e": 195.27,
+"w": "land",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 195.27,
+"e": 195.48,
+"w": "is",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 195.48,
+"e": 195.68,
+"w": "my",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 195.68,
+"e": 196.1,
+"w": "land",
+"row": 40,
+"line": 112,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 196.74,
+"e": 197.26,
+"w": "From",
+"row": 41,
+"line": 114,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 197.26,
+"e": 198.56,
+"w": "California,",
+"row": 41,
+"line": 114,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 198.56,
+"e": 198.82,
+"w": "to",
+"row": 41,
+"line": 114,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 198.82,
+"e": 199.21,
+"w": "the",
+"row": 41,
+"line": 114,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 199.21,
+"e": 199.6,
+"w": "New",
+"row": 41,
+"line": 114,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 199.6,
+"e": 200.12,
+"w": "York",
+"row": 41,
+"line": 114,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 200.12,
+"e": 200.9,
+"w": "Island",
+"row": 41,
+"line": 114,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 201.26,
+"e": 201.72,
+"w": "From",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 201.72,
+"e": 202.07,
+"w": "the",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 202.07,
+"e": 202.89,
+"w": "Redwood",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 202.89,
+"e": 203.59,
+"w": "Forest,",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 203.59,
+"e": 203.82,
+"w": "to",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 203.82,
+"e": 204.17,
+"w": "the",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 204.17,
+"e": 204.64,
+"w": "Gulf",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 204.64,
+"e": 205.34,
+"w": "stream",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 205.34,
+"e": 206.04,
+"w": "waters,",
+"row": 42,
+"line": 116,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 206.58,
+"e": 206.93,
+"w": "this",
+"row": 43,
+"line": 118,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 206.93,
+"e": 207.29,
+"w": "land",
+"row": 43,
+"line": 118,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 207.29,
+"e": 207.56,
+"w": "was",
+"row": 43,
+"line": 118,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 207.56,
+"e": 207.92,
+"w": "made",
+"row": 43,
+"line": 118,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 207.92,
+"e": 208.18,
+"w": "for",
+"row": 43,
+"line": 118,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 208.18,
+"e": 208.45,
+"w": "you",
+"row": 43,
+"line": 118,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 208.45,
+"e": 208.72,
+"w": "and",
+"row": 43,
+"line": 118,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 208.72,
+"e": 208.9,
+"w": "me",
+"row": 43,
+"line": 118,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 210.36,
+"e": 210.71,
+"w": "this",
+"row": 44,
+"line": 122,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 210.71,
+"e": 211.06,
+"w": "land",
+"row": 44,
+"line": 122,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 211.06,
+"e": 211.33,
+"w": "was",
+"row": 44,
+"line": 122,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 211.33,
+"e": 211.68,
+"w": "made",
+"row": 44,
+"line": 122,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 211.68,
+"e": 211.95,
+"w": "for",
+"row": 44,
+"line": 122,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 211.95,
+"e": 212.21,
+"w": "you",
+"row": 44,
+"line": 122,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 212.21,
+"e": 212.48,
+"w": "and",
+"row": 44,
+"line": 122,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 212.48,
+"e": 212.66,
+"w": "me",
+"row": 44,
+"line": 122,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 9,
+"pacing": "first 9 lines recorded; the rest paced like the most similar recorded line"
+}

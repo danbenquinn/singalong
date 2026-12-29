@@ -1,0 +1,3162 @@
+{
+"version": 1,
+"song": "wagon-wheel.txt",
+"title": "Wagon Wheel",
+"recording": "wagon-wheel.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:15",
+"duration": 52.8,
+"lyrics": "e3a568cf830e",
+"edited": [],
+"slots": [
+{
+"t": -17.28,
+"e": -10.97,
+"w": "(piano",
+"row": 0,
+"line": 11,
+"kind": "direction",
+"lead": true
+},
+{
+"t": -10.97,
+"e": -4.65,
+"w": "+",
+"row": 0,
+"line": 11,
+"kind": "direction",
+"lead": true
+},
+{
+"t": -4.65,
+"e": 1.66,
+"w": "fiddle)",
+"row": 0,
+"line": 11,
+"kind": "direction",
+"lead": true
+},
+{
+"t": 1.66,
+"e": 1.92,
+"w": "Headin’",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.61
+},
+{
+"t": 1.96,
+"e": 2.2,
+"w": "down",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 2.32,
+"e": 2.78,
+"w": "south",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 2.86,
+"e": 2.98,
+"w": "to",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 3.12,
+"e": 3.2,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 3.28,
+"e": 3.66,
+"w": "land",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.74,
+"e": 3.84,
+"w": "of",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 3.96,
+"e": 4.04,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 4.1,
+"e": 4.62,
+"w": "pines",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 4.84,
+"e": 4.9,
+"w": "I'm",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.0
+},
+{
+"t": 5.0,
+"e": 5.24,
+"w": "thumbin’",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 5.3,
+"e": 5.52,
+"w": "my",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 5.68,
+"e": 5.96,
+"w": "way",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 6.1,
+"e": 6.28,
+"w": "into",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.42,
+"e": 6.72,
+"w": "North",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 6.82,
+"e": 7.66,
+"w": "Caroline",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 8.12,
+"e": 8.62,
+"w": "Starin’",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 8.66,
+"e": 8.76,
+"w": "up",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.92,
+"e": 9.0,
+"w": "the",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 9.06,
+"e": 9.52,
+"w": "road",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 9.52,
+"e": 9.86,
+"w": "and",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.0,
+"est": true
+},
+{
+"t": 9.86,
+"e": 10.04,
+"w": "pray",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 10.06,
+"e": 10.12,
+"w": "to",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.45
+},
+{
+"t": 10.18,
+"e": 10.56,
+"w": "God",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 10.76,
+"e": 10.78,
+"w": "I",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 10.96,
+"e": 11.14,
+"w": "see",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 11.38,
+"e": 12.5,
+"w": "headlights",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 14.44,
+"e": 14.46,
+"w": "I",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 14.64,
+"e": 14.82,
+"w": "made",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 14.82,
+"e": 14.88,
+"w": "it",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 14.94,
+"e": 15.1,
+"w": "down",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 15.12,
+"e": 15.2,
+"w": "the",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 15.26,
+"e": 15.84,
+"w": "coast",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 15.9,
+"e": 16.0,
+"w": "in",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.22,
+"e": 16.8,
+"w": "seventeen",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.56
+},
+{
+"t": 16.94,
+"e": 17.44,
+"w": "hours",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 17.86,
+"e": 18.08,
+"w": "Pickin’",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 18.14,
+"e": 18.2,
+"w": "me",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 18.42,
+"e": 18.44,
+"w": "a",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 18.54,
+"e": 19.08,
+"w": "bouquet",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.3
+},
+{
+"t": 19.1,
+"e": 19.26,
+"w": "of",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.03,
+"est": true
+},
+{
+"t": 19.26,
+"e": 19.9,
+"w": "dogwood",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 20.06,
+"e": 20.54,
+"w": "flowers",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 20.6,
+"e": 20.7,
+"w": "And",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 20.86,
+"e": 20.94,
+"w": "I'm",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.65
+},
+{
+"t": 21.0,
+"e": 21.42,
+"w": "a-hopin'",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 21.5,
+"e": 21.6,
+"w": "for",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 21.76,
+"e": 22.44,
+"w": "Raleigh,",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.53
+},
+{
+"t": 22.54,
+"e": 22.56,
+"w": "I",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 22.64,
+"e": 22.76,
+"w": "can",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 22.82,
+"e": 23.0,
+"w": "see",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 23.08,
+"e": 23.16,
+"w": "my",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 23.52,
+"e": 24.0,
+"w": "baby",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.58
+},
+{
+"t": 24.08,
+"e": 25.24,
+"w": "tonight",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 27.18,
+"e": 27.28,
+"w": "So",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 27.58,
+"e": 27.86,
+"w": "rock",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 28.08,
+"e": 28.16,
+"w": "me",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 28.44,
+"e": 28.8,
+"w": "momma",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.6
+},
+{
+"t": 28.88,
+"e": 29.2,
+"w": "like",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 29.2,
+"e": 29.22,
+"w": "a",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 29.34,
+"e": 29.98,
+"w": "wagon",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 30.24,
+"e": 30.54,
+"w": "wheel",
+"row": 7,
+"line": 28,
+"kind": "word",
+"conf": 0.66
+},
+{
+"t": 31.1,
+"e": 31.38,
+"w": "Rock",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 31.54,
+"e": 31.62,
+"w": "me",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 31.92,
+"e": 32.28,
+"w": "momma",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 32.44,
+"e": 32.72,
+"w": "any",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 32.82,
+"e": 33.06,
+"w": "way",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 33.26,
+"e": 33.38,
+"w": "you",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 33.5,
+"e": 33.8,
+"w": "feel",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 34.48,
+"e": 34.84,
+"w": "Hey--",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.48
+},
+{
+"t": 37.06,
+"e": 37.54,
+"w": "momma",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 37.7,
+"e": 38.02,
+"w": "rock",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 38.18,
+"e": 38.26,
+"w": "me",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.57
+},
+{
+"t": 41.0,
+"e": 41.32,
+"w": "Rock",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 41.46,
+"e": 41.54,
+"w": "me",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 41.84,
+"e": 42.18,
+"w": "momma",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 42.26,
+"e": 42.5,
+"w": "like",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 42.56,
+"e": 42.64,
+"w": "the",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.89
+},
+{
+"t": 42.74,
+"e": 43.14,
+"w": "wind",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.22,
+"e": 43.36,
+"w": "and",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 43.4,
+"e": 43.5,
+"w": "the",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 43.6,
+"e": 44.0,
+"w": "rain",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 44.46,
+"e": 44.74,
+"w": "Rock",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 44.88,
+"e": 44.96,
+"w": "me",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 45.26,
+"e": 45.64,
+"w": "momma",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.59
+},
+{
+"t": 45.72,
+"e": 46.0,
+"w": "like",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 46.04,
+"e": 46.06,
+"w": "a",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 46.16,
+"e": 46.48,
+"w": "south",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 46.58,
+"e": 46.9,
+"w": "bound",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 47.0,
+"e": 47.36,
+"w": "train",
+"row": 11,
+"line": 36,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 47.88,
+"e": 48.26,
+"w": "Hey--",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 50.4,
+"e": 50.88,
+"w": "momma",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.54
+},
+{
+"t": 51.06,
+"e": 51.38,
+"w": "rock",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 51.5,
+"e": 51.6,
+"w": "me",
+"row": 12,
+"line": 38,
+"kind": "word",
+"conf": 0.91
+},
+{
+"t": 51.6,
+"e": 55.77,
+"w": "(piano",
+"row": 13,
+"line": 41,
+"kind": "direction"
+},
+{
+"t": 55.77,
+"e": 59.95,
+"w": "+",
+"row": 13,
+"line": 41,
+"kind": "direction"
+},
+{
+"t": 59.95,
+"e": 64.12,
+"w": "fiddle)",
+"row": 13,
+"line": 41,
+"kind": "direction"
+},
+{
+"t": 64.12,
+"e": 64.69,
+"w": "Runnin’",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.69,
+"e": 65.07,
+"w": "from",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.07,
+"e": 65.36,
+"w": "the",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.36,
+"e": 65.74,
+"w": "cold",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.74,
+"e": 65.93,
+"w": "up",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.93,
+"e": 66.13,
+"w": "in",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.13,
+"e": 66.41,
+"w": "New",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.41,
+"e": 67.08,
+"w": "England",
+"row": 14,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.38,
+"e": 67.47,
+"w": "I",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.47,
+"e": 67.74,
+"w": "was",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.74,
+"e": 68.11,
+"w": "born",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.11,
+"e": 68.29,
+"w": "to",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.29,
+"e": 68.47,
+"w": "be",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.47,
+"e": 68.56,
+"w": "a",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.56,
+"e": 69.2,
+"w": "fiddler",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.2,
+"e": 69.38,
+"w": "in",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.38,
+"e": 69.56,
+"w": "an",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.56,
+"e": 69.84,
+"w": "old",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.84,
+"e": 70.2,
+"w": "time",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.2,
+"e": 70.75,
+"w": "string",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.75,
+"e": 71.11,
+"w": "band",
+"row": 15,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.57,
+"e": 71.84,
+"w": "My",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.84,
+"e": 72.39,
+"w": "baby",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.39,
+"e": 73.08,
+"w": "plays",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.08,
+"e": 73.21,
+"w": "a",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.21,
+"e": 74.03,
+"w": "guitar,",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.03,
+"e": 74.17,
+"w": "I",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.17,
+"e": 74.72,
+"w": "pick",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.72,
+"e": 74.85,
+"w": "a",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.85,
+"e": 75.54,
+"w": "banjo",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.54,
+"e": 75.95,
+"w": "now",
+"row": 16,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.89,
+"e": 78.05,
+"w": "Oh--",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.05,
+"e": 78.44,
+"w": "north",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.44,
+"e": 78.99,
+"w": "country",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.99,
+"e": 79.55,
+"w": "winters",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.55,
+"e": 79.86,
+"w": "keep",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.86,
+"e": 80.42,
+"w": "a-gettin’",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.42,
+"e": 80.57,
+"w": "me",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.57,
+"e": 80.89,
+"w": "down",
+"row": 17,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.31,
+"e": 81.38,
+"w": "I",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.38,
+"e": 81.64,
+"w": "lost",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.64,
+"e": 81.78,
+"w": "my",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 81.78,
+"e": 82.11,
+"w": "money",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.11,
+"e": 82.52,
+"w": "playin’",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.52,
+"e": 82.85,
+"w": "poker",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.85,
+"e": 82.98,
+"w": "so",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 82.98,
+"e": 83.05,
+"w": "I",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.05,
+"e": 83.25,
+"w": "had",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.25,
+"e": 83.39,
+"w": "to",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.39,
+"e": 83.72,
+"w": "leave",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.72,
+"e": 83.99,
+"w": "town",
+"row": 18,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.29,
+"e": 84.61,
+"w": "But",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.61,
+"e": 84.72,
+"w": "I",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.72,
+"e": 85.15,
+"w": "ain't",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.15,
+"e": 85.91,
+"w": "turning",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.91,
+"e": 86.34,
+"w": "back",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.34,
+"e": 86.56,
+"w": "to",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.56,
+"e": 87.1,
+"w": "livin’",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.1,
+"e": 87.53,
+"w": "that",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.53,
+"e": 87.85,
+"w": "old",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.85,
+"e": 88.28,
+"w": "life",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.28,
+"e": 88.5,
+"w": "no",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.5,
+"e": 88.93,
+"w": "more",
+"row": 19,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.87,
+"e": 91.11,
+"w": "So",
+"row": 20,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 91.11,
+"e": 91.59,
+"w": "rock",
+"row": 20,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 91.59,
+"e": 91.83,
+"w": "me",
+"row": 20,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 91.83,
+"e": 92.43,
+"w": "momma",
+"row": 20,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 92.43,
+"e": 92.91,
+"w": "like",
+"row": 20,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 92.91,
+"e": 93.03,
+"w": "a",
+"row": 20,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 93.03,
+"e": 93.63,
+"w": "wagon",
+"row": 20,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 93.63,
+"e": 94.23,
+"w": "wheel",
+"row": 20,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 94.79,
+"e": 95.24,
+"w": "Rock",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 95.24,
+"e": 95.46,
+"w": "me",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 95.46,
+"e": 96.03,
+"w": "momma",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 96.03,
+"e": 96.36,
+"w": "any",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 96.36,
+"e": 96.7,
+"w": "way",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 96.7,
+"e": 97.04,
+"w": "you",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 97.04,
+"e": 97.49,
+"w": "feel",
+"row": 21,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 98.17,
+"e": 98.98,
+"w": "Hey--",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 98.98,
+"e": 100.33,
+"w": "momma",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 100.33,
+"e": 101.41,
+"w": "rock",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 101.41,
+"e": 101.95,
+"w": "me",
+"row": 22,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 104.69,
+"e": 105.06,
+"w": "Rock",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 105.06,
+"e": 105.25,
+"w": "me",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 105.25,
+"e": 105.72,
+"w": "momma",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 105.72,
+"e": 106.1,
+"w": "like",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 106.1,
+"e": 106.38,
+"w": "the",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 106.38,
+"e": 106.75,
+"w": "wind",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 106.75,
+"e": 107.03,
+"w": "and",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 107.03,
+"e": 107.31,
+"w": "the",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 107.31,
+"e": 107.69,
+"w": "rain",
+"row": 23,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 108.15,
+"e": 108.52,
+"w": "Rock",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 108.52,
+"e": 108.71,
+"w": "me",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 108.71,
+"e": 109.18,
+"w": "momma",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 109.18,
+"e": 109.55,
+"w": "like",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 109.55,
+"e": 109.65,
+"w": "a",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 109.65,
+"e": 110.11,
+"w": "south",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 110.11,
+"e": 110.58,
+"w": "bound",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 110.58,
+"e": 111.05,
+"w": "train",
+"row": 24,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 111.57,
+"e": 112.37,
+"w": "Hey--",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 112.37,
+"e": 113.7,
+"w": "momma",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 113.7,
+"e": 114.76,
+"w": "rock",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 114.76,
+"e": 115.29,
+"w": "me",
+"row": 25,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 115.29,
+"e": 123.71,
+"w": "(piano",
+"row": 26,
+"line": 59,
+"kind": "direction"
+},
+{
+"t": 123.71,
+"e": 132.13,
+"w": "+",
+"row": 26,
+"line": 59,
+"kind": "direction"
+},
+{
+"t": 132.13,
+"e": 140.55,
+"w": "fiddle)",
+"row": 26,
+"line": 59,
+"kind": "direction"
+},
+{
+"t": 140.55,
+"e": 141.18,
+"w": "Walkin'",
+"row": 27,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 141.18,
+"e": 141.4,
+"w": "to",
+"row": 27,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 141.4,
+"e": 141.71,
+"w": "the",
+"row": 27,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 141.71,
+"e": 142.24,
+"w": "south",
+"row": 27,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 142.24,
+"e": 142.56,
+"w": "out",
+"row": 27,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 142.56,
+"e": 142.77,
+"w": "of",
+"row": 27,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 142.77,
+"e": 143.51,
+"w": "Roanoke",
+"row": 27,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 143.81,
+"e": 143.9,
+"w": "I",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 143.9,
+"e": 144.45,
+"w": "caught",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 144.45,
+"e": 144.54,
+"w": "a",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 144.54,
+"e": 145.17,
+"w": "trucker",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 145.17,
+"e": 145.45,
+"w": "out",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 145.45,
+"e": 145.63,
+"w": "of",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 145.63,
+"e": 146.17,
+"w": "Philly",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 146.17,
+"e": 146.45,
+"w": "had",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 146.45,
+"e": 146.54,
+"w": "a",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 146.54,
+"e": 146.9,
+"w": "nice",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 146.9,
+"e": 147.27,
+"w": "long",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 147.27,
+"e": 147.63,
+"w": "toke",
+"row": 28,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 148.09,
+"e": 148.33,
+"w": "But",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 148.33,
+"e": 148.57,
+"w": "he's",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 148.57,
+"e": 148.65,
+"w": "a",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 148.65,
+"e": 149.13,
+"w": "headin’",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.13,
+"e": 149.45,
+"w": "west",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.45,
+"e": 149.77,
+"w": "from",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.77,
+"e": 150.01,
+"w": "the",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 150.01,
+"e": 150.81,
+"w": "Cumberland",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 150.81,
+"e": 151.05,
+"w": "gap",
+"row": 29,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 151.35,
+"e": 151.52,
+"w": "To",
+"row": 30,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 151.52,
+"e": 152.12,
+"w": "Johnson",
+"row": 30,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 152.12,
+"e": 152.46,
+"w": "City,",
+"row": 30,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 152.46,
+"e": 153.24,
+"w": "Tennessee",
+"row": 30,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 153.66,
+"e": 153.92,
+"w": "And",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 153.92,
+"e": 154.0,
+"w": "I",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.0,
+"e": 154.43,
+"w": "gotta",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.43,
+"e": 154.69,
+"w": "get",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.69,
+"e": 154.78,
+"w": "a",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.78,
+"e": 155.13,
+"w": "move",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.13,
+"e": 155.3,
+"w": "on",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.3,
+"e": 155.82,
+"w": "before",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.82,
+"e": 156.08,
+"w": "the",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.08,
+"e": 156.34,
+"w": "sun",
+"row": 31,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.64,
+"e": 156.73,
+"w": "I",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.73,
+"e": 157.11,
+"w": "hear",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 157.11,
+"e": 157.3,
+"w": "my",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 157.3,
+"e": 157.68,
+"w": "baby",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 157.68,
+"e": 158.25,
+"w": "callin’",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 158.25,
+"e": 158.44,
+"w": "my",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 158.44,
+"e": 158.81,
+"w": "name",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 158.81,
+"e": 159.1,
+"w": "and",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 159.1,
+"e": 159.19,
+"w": "I",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 159.19,
+"e": 159.57,
+"w": "know",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 159.57,
+"e": 159.95,
+"w": "that",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 159.95,
+"e": 160.33,
+"w": "she's",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 160.33,
+"e": 160.61,
+"w": "the",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 160.61,
+"e": 160.99,
+"w": "only",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 160.99,
+"e": 161.28,
+"w": "one",
+"row": 32,
+"line": 72,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 163.22,
+"e": 163.58,
+"w": "And",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 163.58,
+"e": 163.83,
+"w": "if",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 163.83,
+"e": 163.95,
+"w": "I",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 163.95,
+"e": 164.44,
+"w": "died",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 164.44,
+"e": 164.68,
+"w": "in",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 164.68,
+"e": 165.54,
+"w": "Raleigh",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 165.54,
+"e": 165.78,
+"w": "at",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 165.78,
+"e": 166.39,
+"w": "least",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 166.39,
+"e": 166.51,
+"w": "I",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 166.51,
+"e": 167.0,
+"w": "will",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 167.0,
+"e": 167.37,
+"w": "die",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 167.37,
+"e": 167.86,
+"w": "free",
+"row": 33,
+"line": 74,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 169.8,
+"e": 170.04,
+"w": "So",
+"row": 34,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 170.04,
+"e": 170.52,
+"w": "rock",
+"row": 34,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 170.52,
+"e": 170.76,
+"w": "me",
+"row": 34,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 170.76,
+"e": 171.36,
+"w": "momma",
+"row": 34,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 171.36,
+"e": 171.84,
+"w": "like",
+"row": 34,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 171.84,
+"e": 171.96,
+"w": "a",
+"row": 34,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 171.96,
+"e": 172.56,
+"w": "wagon",
+"row": 34,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 172.56,
+"e": 173.16,
+"w": "wheel",
+"row": 34,
+"line": 28,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 173.72,
+"e": 174.17,
+"w": "Rock",
+"row": 35,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 174.17,
+"e": 174.39,
+"w": "me",
+"row": 35,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 174.39,
+"e": 174.95,
+"w": "momma",
+"row": 35,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 174.95,
+"e": 175.29,
+"w": "any",
+"row": 35,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 175.29,
+"e": 175.63,
+"w": "way",
+"row": 35,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 175.63,
+"e": 175.97,
+"w": "you",
+"row": 35,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 175.97,
+"e": 176.42,
+"w": "feel",
+"row": 35,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 177.1,
+"e": 177.91,
+"w": "Hey--",
+"row": 36,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 177.91,
+"e": 179.26,
+"w": "momma",
+"row": 36,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 179.26,
+"e": 180.34,
+"w": "rock",
+"row": 36,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 180.34,
+"e": 180.88,
+"w": "me",
+"row": 36,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 183.62,
+"e": 183.99,
+"w": "Rock",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 183.99,
+"e": 184.18,
+"w": "me",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 184.18,
+"e": 184.65,
+"w": "momma",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 184.65,
+"e": 185.02,
+"w": "like",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 185.02,
+"e": 185.3,
+"w": "the",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 185.3,
+"e": 185.68,
+"w": "wind",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 185.68,
+"e": 185.96,
+"w": "and",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 185.96,
+"e": 186.24,
+"w": "the",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 186.24,
+"e": 186.62,
+"w": "rain",
+"row": 37,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 187.08,
+"e": 187.45,
+"w": "Rock",
+"row": 38,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 187.45,
+"e": 187.64,
+"w": "me",
+"row": 38,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 187.64,
+"e": 188.11,
+"w": "momma",
+"row": 38,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 188.11,
+"e": 188.48,
+"w": "like",
+"row": 38,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 188.48,
+"e": 188.57,
+"w": "a",
+"row": 38,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 188.57,
+"e": 189.04,
+"w": "south",
+"row": 38,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 189.04,
+"e": 189.51,
+"w": "bound",
+"row": 38,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 189.51,
+"e": 189.98,
+"w": "train",
+"row": 38,
+"line": 36,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 190.5,
+"e": 191.29,
+"w": "Hey--",
+"row": 39,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 191.29,
+"e": 192.62,
+"w": "momma",
+"row": 39,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 192.62,
+"e": 193.68,
+"w": "rock",
+"row": 39,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 193.68,
+"e": 194.22,
+"w": "me",
+"row": 39,
+"line": 38,
+"kind": "word",
+"repeat": true,
+"est": true,
+"copied": true
+},
+{
+"t": 194.22,
+"e": 195.74,
+"w": "(piano",
+"row": 40,
+"line": 79,
+"kind": "direction"
+},
+{
+"t": 195.74,
+"e": 197.26,
+"w": "+",
+"row": 40,
+"line": 79,
+"kind": "direction"
+},
+{
+"t": 197.26,
+"e": 198.78,
+"w": "fiddle)",
+"row": 40,
+"line": 79,
+"kind": "direction"
+}
+],
+"recorded_rows": 12,
+"pacing": "first 12 lines recorded; the rest paced like the most similar recorded line; skipped instrumentals given time chord for chord"
+}

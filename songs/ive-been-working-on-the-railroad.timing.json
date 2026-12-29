@@ -1,0 +1,1078 @@
+{
+"version": 1,
+"song": "ive-been-working-on-the-railroad.txt",
+"title": "I've Been Working on the Railroad",
+"recording": "ive-been-working-on-the-railroad.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:29:10",
+"duration": 49.21,
+"lyrics": "3f82f2accd4c",
+"edited": [],
+"slots": [
+{
+"t": 1.62,
+"e": 1.88,
+"w": "I've",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.68
+},
+{
+"t": 2.04,
+"e": 2.18,
+"w": "been",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.24,
+"e": 2.66,
+"w": "working",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 2.72,
+"e": 2.86,
+"w": "on",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.92,
+"e": 3.0,
+"w": "the",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 3.1,
+"e": 4.38,
+"w": "railroad,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 4.94,
+"e": 5.18,
+"w": "All",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 5.54,
+"e": 5.62,
+"w": "the",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.86
+},
+{
+"t": 5.72,
+"e": 6.5,
+"w": "live-long",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 6.62,
+"e": 6.94,
+"w": "day.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 8.42,
+"e": 8.64,
+"w": "I've",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.52
+},
+{
+"t": 8.88,
+"e": 9.04,
+"w": "been",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 9.08,
+"e": 9.5,
+"w": "working",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 9.58,
+"e": 9.7,
+"w": "on",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 9.78,
+"e": 9.86,
+"w": "the",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 9.96,
+"e": 11.16,
+"w": "railroad,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 11.26,
+"e": 11.48,
+"w": "Just",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 11.54,
+"e": 11.62,
+"w": "to",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 11.7,
+"e": 12.04,
+"w": "pass",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.16,
+"e": 12.28,
+"w": "the",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 12.58,
+"e": 12.96,
+"w": "time",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 13.12,
+"e": 13.8,
+"w": "away.",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 15.12,
+"e": 15.6,
+"w": "Can't",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 15.88,
+"e": 15.98,
+"w": "you",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 16.0,
+"e": 16.18,
+"w": "hear",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 16.28,
+"e": 16.36,
+"w": "the",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 16.44,
+"e": 16.84,
+"w": "whistle",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 16.86,
+"e": 18.1,
+"w": "blowing,",
+"row": 4,
+"line": 20,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 18.74,
+"e": 19.16,
+"w": "Rise",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 19.2,
+"e": 19.3,
+"w": "up",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 19.4,
+"e": 19.48,
+"w": "so",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 19.6,
+"e": 19.92,
+"w": "early",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 20.04,
+"e": 20.16,
+"w": "in",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 20.26,
+"e": 20.34,
+"w": "the",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 20.42,
+"e": 21.02,
+"w": "morn;",
+"row": 5,
+"line": 22,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 22.16,
+"e": 22.52,
+"w": "Can't",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 22.9,
+"e": 23.0,
+"w": "you",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 23.04,
+"e": 23.24,
+"w": "hear",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 23.32,
+"e": 23.4,
+"w": "the",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 23.46,
+"e": 23.84,
+"w": "captain",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 23.92,
+"e": 25.14,
+"w": "shouting,",
+"row": 6,
+"line": 24,
+"kind": "word",
+"conf": 0.79
+},
+{
+"t": 25.78,
+"e": 26.4,
+"w": "\"Dinah,",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.12
+},
+{
+"t": 26.46,
+"e": 27.0,
+"w": "blow",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 27.0,
+"e": 27.54,
+"w": "your",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.09,
+"est": true
+},
+{
+"t": 27.54,
+"e": 28.08,
+"w": "horn!\"",
+"row": 7,
+"line": 26,
+"kind": "word",
+"conf": 0.12,
+"est": true
+},
+{
+"t": 29.4,
+"e": 29.74,
+"w": "Dinah,",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.62
+},
+{
+"t": 29.8,
+"e": 30.06,
+"w": "won't",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.42
+},
+{
+"t": 30.1,
+"e": 30.2,
+"w": "you",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.69
+},
+{
+"t": 30.24,
+"e": 30.52,
+"w": "blow,",
+"row": 8,
+"line": 30,
+"kind": "word",
+"conf": 0.83
+},
+{
+"t": 31.1,
+"e": 31.44,
+"w": "Dinah,",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 31.52,
+"e": 31.76,
+"w": "won't",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 31.8,
+"e": 31.88,
+"w": "you",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.93
+},
+{
+"t": 31.94,
+"e": 32.2,
+"w": "blow,",
+"row": 9,
+"line": 32,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 32.8,
+"e": 33.14,
+"w": "Dinah,",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 33.22,
+"e": 33.48,
+"w": "won't",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.72
+},
+{
+"t": 33.52,
+"e": 33.6,
+"w": "you",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.63
+},
+{
+"t": 33.66,
+"e": 33.9,
+"w": "blow",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.25
+},
+{
+"t": 34.12,
+"e": 34.32,
+"w": "your",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.2
+},
+{
+"t": 34.78,
+"e": 35.44,
+"w": "horn?",
+"row": 10,
+"line": 34,
+"kind": "word",
+"conf": 0.13,
+"est": true
+},
+{
+"t": 36.3,
+"e": 36.66,
+"w": "Dinah,",
+"row": 11,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"conf": 0.37
+},
+{
+"t": 36.7,
+"e": 37.02,
+"w": "won't",
+"row": 11,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"conf": 0.09,
+"est": true
+},
+{
+"t": 37.02,
+"e": 37.1,
+"w": "you",
+"row": 11,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"conf": 0.38
+},
+{
+"t": 37.14,
+"e": 37.4,
+"w": "blow,",
+"row": 11,
+"line": 30,
+"kind": "word",
+"repeat": true,
+"conf": 0.44
+},
+{
+"t": 38.04,
+"e": 38.38,
+"w": "Dinah,",
+"row": 12,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"conf": 0.56
+},
+{
+"t": 38.38,
+"e": 38.65,
+"w": "won't",
+"row": 12,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"conf": 0.05,
+"est": true
+},
+{
+"t": 38.65,
+"e": 38.85,
+"w": "you",
+"row": 12,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"conf": 0.15,
+"est": true
+},
+{
+"t": 38.85,
+"e": 39.12,
+"w": "blow,",
+"row": 12,
+"line": 32,
+"kind": "word",
+"repeat": true,
+"conf": 0.06,
+"est": true
+},
+{
+"t": 39.78,
+"e": 40.12,
+"w": "Dinah,",
+"row": 13,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"conf": 0.42
+},
+{
+"t": 40.2,
+"e": 40.44,
+"w": "won't",
+"row": 13,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"conf": 0.73
+},
+{
+"t": 40.5,
+"e": 40.6,
+"w": "you",
+"row": 13,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"conf": 0.84
+},
+{
+"t": 40.64,
+"e": 40.84,
+"w": "blow",
+"row": 13,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"conf": 0.86
+},
+{
+"t": 41.1,
+"e": 41.3,
+"w": "your",
+"row": 13,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"conf": 0.73
+},
+{
+"t": 41.46,
+"e": 41.84,
+"w": "horn?",
+"row": 13,
+"line": 34,
+"kind": "word",
+"repeat": true,
+"conf": 0.88
+},
+{
+"t": 43.34,
+"e": 43.78,
+"w": "Someone's",
+"row": 14,
+"line": 40,
+"kind": "word",
+"conf": 0.8
+},
+{
+"t": 43.84,
+"e": 43.92,
+"w": "in",
+"row": 14,
+"line": 40,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 43.98,
+"e": 44.06,
+"w": "the",
+"row": 14,
+"line": 40,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 44.14,
+"e": 44.5,
+"w": "kitchen",
+"row": 14,
+"line": 40,
+"kind": "word",
+"conf": 0.71
+},
+{
+"t": 44.58,
+"e": 44.8,
+"w": "with",
+"row": 14,
+"line": 40,
+"kind": "word",
+"conf": 0.9
+},
+{
+"t": 45.0,
+"e": 47.76,
+"w": "Dinah,",
+"row": 14,
+"line": 40,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 46.66,
+"e": 48.07,
+"w": "Someone's",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.07,
+"e": 48.43,
+"w": "in",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.43,
+"e": 48.96,
+"w": "the",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.96,
+"e": 50.2,
+"w": "kitchen",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.2,
+"e": 50.37,
+"w": "I",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.37,
+"e": 51.08,
+"w": "know,",
+"row": 15,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.38,
+"e": 52.6,
+"w": "Someone's",
+"row": 16,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.6,
+"e": 52.9,
+"w": "in",
+"row": 16,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.9,
+"e": 53.36,
+"w": "the",
+"row": 16,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.36,
+"e": 54.43,
+"w": "kitchen",
+"row": 16,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.43,
+"e": 55.04,
+"w": "with",
+"row": 16,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.04,
+"e": 55.8,
+"w": "Dinah,",
+"row": 16,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.1,
+"e": 57.28,
+"w": "Strummin'",
+"row": 17,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.28,
+"e": 57.57,
+"w": "on",
+"row": 17,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.57,
+"e": 58.02,
+"w": "the",
+"row": 17,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.02,
+"e": 58.46,
+"w": "old",
+"row": 17,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.46,
+"e": 59.19,
+"w": "banjo,",
+"row": 17,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.19,
+"e": 59.64,
+"w": "and",
+"row": 17,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.64,
+"e": 60.52,
+"w": "singin'",
+"row": 17,
+"line": 46,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.82,
+"e": 61.28,
+"w": "Fee,",
+"row": 18,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.28,
+"e": 61.58,
+"w": "fi,",
+"row": 18,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.58,
+"e": 62.8,
+"w": "fiddly-i-o,",
+"row": 18,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.1,
+"e": 63.48,
+"w": "Fee,",
+"row": 19,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.48,
+"e": 63.73,
+"w": "fi,",
+"row": 19,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.73,
+"e": 65.1,
+"w": "fiddly-i-o-o-o-o,",
+"row": 19,
+"line": 52,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.58,
+"e": 66.89,
+"w": "Fee,",
+"row": 20,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.89,
+"e": 67.09,
+"w": "fi,",
+"row": 20,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.09,
+"e": 67.9,
+"w": "fiddly-i-o,",
+"row": 20,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.2,
+"e": 69.17,
+"w": "Strummin'",
+"row": 21,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.17,
+"e": 69.41,
+"w": "on",
+"row": 21,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.41,
+"e": 69.77,
+"w": "the",
+"row": 21,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.77,
+"e": 70.14,
+"w": "old",
+"row": 21,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.14,
+"e": 70.74,
+"w": "banjo.",
+"row": 21,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 15,
+"pacing": "first 15 lines recorded; the rest paced like the most similar recorded line"
+}

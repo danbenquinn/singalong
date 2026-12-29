@@ -6,6 +6,7 @@ high: D5
 tags: kids
 speed: 3
 # range estimated from the standard melody; correct as you sing
+layout: page
 ---
 [Verse]
 G                D7

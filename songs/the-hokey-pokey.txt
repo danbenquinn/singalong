@@ -6,6 +6,7 @@ high:
 tags: kids
 speed: 4
 # from your own chord sheet; fill in low/high
+layout: page
 ---
              C
 You put your ___ in

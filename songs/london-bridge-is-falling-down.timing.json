@@ -1,0 +1,2139 @@
+{
+"version": 1,
+"song": "london-bridge-is-falling-down.txt",
+"title": "London Bridge Is Falling Down",
+"recording": "london-bridge-is-falling-down.m4a",
+"engine": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"created": "2026-12-29T15:27:04",
+"duration": 17.73,
+"lyrics": "3d863b9e0f18",
+"edited": [],
+"slots": [
+{
+"t": 1.4,
+"e": 1.84,
+"w": "London",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 1.9,
+"e": 2.22,
+"w": "Bridge",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.28,
+"e": 2.32,
+"w": "is",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 2.4,
+"e": 2.84,
+"w": "falling",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 2.92,
+"e": 3.16,
+"w": "down,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 3.34,
+"e": 4.08,
+"w": "falling",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.09,
+"est": true
+},
+{
+"t": 4.08,
+"e": 4.5,
+"w": "down,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 4.5,
+"e": 4.92,
+"w": "falling",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.32
+},
+{
+"t": 5.0,
+"e": 5.22,
+"w": "down,",
+"row": 0,
+"line": 11,
+"kind": "word",
+"conf": 0.37
+},
+{
+"t": 5.56,
+"e": 6.0,
+"w": "London",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 6.04,
+"e": 6.36,
+"w": "Bridge",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.96
+},
+{
+"t": 6.44,
+"e": 6.48,
+"w": "is",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.5
+},
+{
+"t": 6.54,
+"e": 6.96,
+"w": "falling",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 7.04,
+"e": 7.26,
+"w": "down,",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 7.56,
+"e": 7.84,
+"w": "my",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.95
+},
+{
+"t": 8.02,
+"e": 8.32,
+"w": "fair",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.84
+},
+{
+"t": 8.54,
+"e": 8.92,
+"w": "lady.",
+"row": 1,
+"line": 13,
+"kind": "word",
+"conf": 0.82
+},
+{
+"t": 9.62,
+"e": 9.98,
+"w": "Build",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 9.99,
+"e": 10.14,
+"w": "it",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 10.14,
+"e": 10.24,
+"w": "up",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.34,
+"e": 10.5,
+"w": "with",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.99
+},
+{
+"t": 10.58,
+"e": 10.76,
+"w": "wood",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 10.88,
+"e": 11.0,
+"w": "and",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.75
+},
+{
+"t": 11.08,
+"e": 11.28,
+"w": "clay,",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.74
+},
+{
+"t": 11.62,
+"e": 11.78,
+"w": "wood",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.42
+},
+{
+"t": 11.9,
+"e": 12.02,
+"w": "and",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.49
+},
+{
+"t": 12.08,
+"e": 12.28,
+"w": "clay,",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.4
+},
+{
+"t": 12.6,
+"e": 12.76,
+"w": "wood",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.67
+},
+{
+"t": 12.86,
+"e": 12.98,
+"w": "and",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.78
+},
+{
+"t": 13.06,
+"e": 13.24,
+"w": "clay,",
+"row": 2,
+"line": 17,
+"kind": "word",
+"conf": 0.76
+},
+{
+"t": 13.58,
+"e": 13.95,
+"w": "Build",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.88
+},
+{
+"t": 13.95,
+"e": 14.1,
+"w": "it",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.01,
+"est": true
+},
+{
+"t": 14.1,
+"e": 14.2,
+"w": "up",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.97
+},
+{
+"t": 14.3,
+"e": 14.44,
+"w": "with",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 14.52,
+"e": 14.68,
+"w": "wood",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.98
+},
+{
+"t": 14.8,
+"e": 14.9,
+"w": "and",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.94
+},
+{
+"t": 15.0,
+"e": 15.18,
+"w": "clay,",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.92
+},
+{
+"t": 15.54,
+"e": 15.82,
+"w": "my",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.85
+},
+{
+"t": 16.0,
+"e": 16.28,
+"w": "fair",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.77
+},
+{
+"t": 16.48,
+"e": 16.86,
+"w": "lady.",
+"row": 3,
+"line": 19,
+"kind": "word",
+"conf": 0.81
+},
+{
+"t": 17.64,
+"e": 18.01,
+"w": "Wood",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.01,
+"e": 18.29,
+"w": "and",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.29,
+"e": 18.66,
+"w": "clay",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.66,
+"e": 19.03,
+"w": "will",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.03,
+"e": 19.4,
+"w": "wash",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.4,
+"e": 19.77,
+"w": "away,",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 19.77,
+"e": 20.15,
+"w": "wash",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.15,
+"e": 20.52,
+"w": "away,",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.52,
+"e": 20.89,
+"w": "wash",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.89,
+"e": 21.26,
+"w": "away,",
+"row": 4,
+"line": 23,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.6,
+"e": 22.0,
+"w": "Wood",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.0,
+"e": 22.3,
+"w": "and",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.3,
+"e": 22.69,
+"w": "clay",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.69,
+"e": 23.09,
+"w": "will",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.09,
+"e": 23.49,
+"w": "wash",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.49,
+"e": 23.89,
+"w": "away,",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.89,
+"e": 24.08,
+"w": "my",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.08,
+"e": 24.48,
+"w": "fair",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.48,
+"e": 24.88,
+"w": "lady.",
+"row": 5,
+"line": 25,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.66,
+"e": 25.97,
+"w": "Build",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.97,
+"e": 26.1,
+"w": "it",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.1,
+"e": 26.22,
+"w": "up",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.22,
+"e": 26.47,
+"w": "with",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.47,
+"e": 26.85,
+"w": "bricks",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.85,
+"e": 27.03,
+"w": "and",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.03,
+"e": 27.41,
+"w": "mortar,",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.41,
+"e": 27.78,
+"w": "bricks",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.78,
+"e": 27.97,
+"w": "and",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.97,
+"e": 28.34,
+"w": "mortar,",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.34,
+"e": 28.72,
+"w": "bricks",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.72,
+"e": 28.91,
+"w": "and",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.91,
+"e": 29.28,
+"w": "mortar,",
+"row": 6,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.62,
+"e": 30.05,
+"w": "Build",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.05,
+"e": 30.22,
+"w": "it",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.22,
+"e": 30.4,
+"w": "up",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.4,
+"e": 30.74,
+"w": "with",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.74,
+"e": 31.26,
+"w": "bricks",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.26,
+"e": 31.52,
+"w": "and",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.52,
+"e": 32.04,
+"w": "mortar,",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.04,
+"e": 32.21,
+"w": "my",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.21,
+"e": 32.55,
+"w": "fair",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.55,
+"e": 32.9,
+"w": "lady.",
+"row": 7,
+"line": 31,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.68,
+"e": 34.13,
+"w": "Bricks",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.13,
+"e": 34.36,
+"w": "and",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.36,
+"e": 34.81,
+"w": "mortar",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.81,
+"e": 35.11,
+"w": "will",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.11,
+"e": 35.34,
+"w": "not",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.34,
+"e": 35.64,
+"w": "stay,",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.64,
+"e": 35.94,
+"w": "will",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.94,
+"e": 36.17,
+"w": "not",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.17,
+"e": 36.47,
+"w": "stay,",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.47,
+"e": 36.77,
+"w": "will",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.77,
+"e": 37.0,
+"w": "not",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.0,
+"e": 37.3,
+"w": "stay,",
+"row": 8,
+"line": 35,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.64,
+"e": 38.19,
+"w": "Bricks",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.19,
+"e": 38.46,
+"w": "and",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.46,
+"e": 39.01,
+"w": "mortar",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.01,
+"e": 39.37,
+"w": "will",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.37,
+"e": 39.64,
+"w": "not",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.64,
+"e": 40.01,
+"w": "stay,",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.01,
+"e": 40.19,
+"w": "my",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.19,
+"e": 40.56,
+"w": "fair",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 40.56,
+"e": 40.92,
+"w": "lady.",
+"row": 9,
+"line": 37,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.7,
+"e": 42.07,
+"w": "Build",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.07,
+"e": 42.22,
+"w": "it",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.22,
+"e": 42.36,
+"w": "up",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.36,
+"e": 42.66,
+"w": "with",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.66,
+"e": 42.96,
+"w": "iron",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 42.96,
+"e": 43.18,
+"w": "and",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.18,
+"e": 43.55,
+"w": "steel,",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.55,
+"e": 43.84,
+"w": "iron",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 43.84,
+"e": 44.06,
+"w": "and",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.06,
+"e": 44.43,
+"w": "steel,",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.43,
+"e": 44.73,
+"w": "iron",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.73,
+"e": 44.95,
+"w": "and",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.95,
+"e": 45.32,
+"w": "steel,",
+"row": 10,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 45.66,
+"e": 46.13,
+"w": "Build",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.13,
+"e": 46.32,
+"w": "it",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.32,
+"e": 46.5,
+"w": "up",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.5,
+"e": 46.88,
+"w": "with",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 46.88,
+"e": 47.25,
+"w": "iron",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.25,
+"e": 47.53,
+"w": "and",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 47.53,
+"e": 48.0,
+"w": "steel,",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.0,
+"e": 48.19,
+"w": "my",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.19,
+"e": 48.57,
+"w": "fair",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 48.57,
+"e": 48.94,
+"w": "lady.",
+"row": 11,
+"line": 43,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 49.72,
+"e": 50.03,
+"w": "Iron",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.03,
+"e": 50.27,
+"w": "and",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.27,
+"e": 50.66,
+"w": "steel",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.66,
+"e": 50.98,
+"w": "will",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 50.98,
+"e": 51.29,
+"w": "bend",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.29,
+"e": 51.53,
+"w": "and",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.53,
+"e": 51.77,
+"w": "bow,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.77,
+"e": 52.08,
+"w": "bend",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.08,
+"e": 52.32,
+"w": "and",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.32,
+"e": 52.55,
+"w": "bow,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.55,
+"e": 52.87,
+"w": "bend",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.87,
+"e": 53.1,
+"w": "and",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.1,
+"e": 53.34,
+"w": "bow,",
+"row": 12,
+"line": 47,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.68,
+"e": 54.04,
+"w": "Iron",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.04,
+"e": 54.32,
+"w": "and",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.32,
+"e": 54.77,
+"w": "steel",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 54.77,
+"e": 55.14,
+"w": "will",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.14,
+"e": 55.5,
+"w": "bend",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.5,
+"e": 55.78,
+"w": "and",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 55.78,
+"e": 56.05,
+"w": "bow,",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.05,
+"e": 56.23,
+"w": "my",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.23,
+"e": 56.6,
+"w": "fair",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.6,
+"e": 56.96,
+"w": "lady.",
+"row": 13,
+"line": 49,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.74,
+"e": 58.09,
+"w": "Build",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.09,
+"e": 58.23,
+"w": "it",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.23,
+"e": 58.37,
+"w": "up",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.37,
+"e": 58.65,
+"w": "with",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.65,
+"e": 59.06,
+"w": "silver",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.06,
+"e": 59.27,
+"w": "and",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.27,
+"e": 59.55,
+"w": "gold,",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.55,
+"e": 59.97,
+"w": "silver",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.97,
+"e": 60.18,
+"w": "and",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.18,
+"e": 60.46,
+"w": "gold,",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.46,
+"e": 60.87,
+"w": "silver",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.87,
+"e": 61.08,
+"w": "and",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.08,
+"e": 61.36,
+"w": "gold,",
+"row": 14,
+"line": 53,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.7,
+"e": 62.16,
+"w": "Build",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.16,
+"e": 62.34,
+"w": "it",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.34,
+"e": 62.52,
+"w": "up",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.52,
+"e": 62.88,
+"w": "with",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.88,
+"e": 63.43,
+"w": "silver",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.43,
+"e": 63.7,
+"w": "and",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.7,
+"e": 64.07,
+"w": "gold,",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.07,
+"e": 64.25,
+"w": "my",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.25,
+"e": 64.62,
+"w": "fair",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.62,
+"e": 64.98,
+"w": "lady.",
+"row": 15,
+"line": 55,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.76,
+"e": 66.2,
+"w": "Silver",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.2,
+"e": 66.42,
+"w": "and",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.42,
+"e": 66.72,
+"w": "gold",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.72,
+"e": 67.02,
+"w": "will",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.02,
+"e": 67.16,
+"w": "be",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.16,
+"e": 67.61,
+"w": "stolen",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.61,
+"e": 67.9,
+"w": "away,",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 67.9,
+"e": 68.35,
+"w": "stolen",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.35,
+"e": 68.64,
+"w": "away,",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 68.64,
+"e": 69.08,
+"w": "stolen",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.08,
+"e": 69.38,
+"w": "away,",
+"row": 16,
+"line": 59,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.72,
+"e": 70.22,
+"w": "Silver",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.22,
+"e": 70.48,
+"w": "and",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.48,
+"e": 70.81,
+"w": "gold",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.81,
+"e": 71.15,
+"w": "will",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.15,
+"e": 71.32,
+"w": "be",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.32,
+"e": 71.82,
+"w": "stolen",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.82,
+"e": 72.16,
+"w": "away,",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.16,
+"e": 72.33,
+"w": "my",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.33,
+"e": 72.66,
+"w": "fair",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.66,
+"e": 73.0,
+"w": "lady.",
+"row": 17,
+"line": 61,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.78,
+"e": 74.14,
+"w": "Take",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.14,
+"e": 74.41,
+"w": "the",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.41,
+"e": 74.69,
+"w": "key",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.69,
+"e": 74.96,
+"w": "and",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.96,
+"e": 75.32,
+"w": "lock",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.32,
+"e": 75.59,
+"w": "her",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.59,
+"e": 75.77,
+"w": "up,",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.77,
+"e": 76.13,
+"w": "lock",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.13,
+"e": 76.4,
+"w": "her",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.4,
+"e": 76.59,
+"w": "up,",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.59,
+"e": 76.95,
+"w": "lock",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 76.95,
+"e": 77.22,
+"w": "her",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.22,
+"e": 77.4,
+"w": "up,",
+"row": 18,
+"line": 65,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.74,
+"e": 78.15,
+"w": "Take",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.15,
+"e": 78.46,
+"w": "the",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.46,
+"e": 78.77,
+"w": "key",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.77,
+"e": 79.07,
+"w": "and",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.07,
+"e": 79.48,
+"w": "lock",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.48,
+"e": 79.79,
+"w": "her",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.79,
+"e": 80.0,
+"w": "up,",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.0,
+"e": 80.2,
+"w": "my",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.2,
+"e": 80.61,
+"w": "fair",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.61,
+"e": 81.02,
+"w": "lady.",
+"row": 19,
+"line": 67,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 4,
+"pacing": "first 4 lines recorded; the rest paced like the most similar recorded line"
+}
