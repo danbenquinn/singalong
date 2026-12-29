@@ -1,0 +1,20 @@
+title: Row, Row, Row Your Boat
+artist: Traditional (printed 1852)
+key: C
+low: C4
+high: C5
+tags: kids
+speed: 4
+# can be sung as a round: the next group starts when the first reaches "Gently"
+---
+[Verse]
+C
+Row, row, row your boat,
+C
+Gently down the stream.
+C
+Merrily, merrily, merrily, merrily,
+G7        C
+Life is but a dream.
+
+[Verse]

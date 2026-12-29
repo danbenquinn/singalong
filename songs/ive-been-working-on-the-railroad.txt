@@ -1,0 +1,56 @@
+title: I've Been Working on the Railroad
+artist: Traditional (American; printed 1894)
+key: G
+low: D4
+high: E5
+tags: americana
+speed: 4
+# range estimated from the standard melody; correct as you sing
+---
+[Railroad]
+G                        C   G
+I've been working on the railroad,
+A7                D7
+All the live-long day.
+G                        C   G
+I've been working on the railroad,
+D7                     G
+Just to pass the time away.
+C                          G
+Can't you hear the whistle blowing,
+A7                      D7
+Rise up so early in the morn;
+G                  C
+Can't you hear the captain shouting,
+ D7               G
+"Dinah, blow your horn!"
+
+[Dinah]
+G
+Dinah, won't you blow,
+C
+Dinah, won't you blow,
+D7                         G
+Dinah, won't you blow your horn?
+
+[Dinah]
+
+[Kitchen]
+G
+Someone's in the kitchen with Dinah,
+D7
+Someone's in the kitchen I know,
+G                             C
+Someone's in the kitchen with Dinah,
+D7                      G
+Strummin' on the old banjo, and singin'
+
+[Fee Fi]
+G
+Fee, fi, fiddly-i-o,
+D7
+Fee, fi, fiddly-i-o-o-o-o,
+G        C
+Fee, fi, fiddly-i-o,
+D7                      G
+Strummin' on the old banjo.

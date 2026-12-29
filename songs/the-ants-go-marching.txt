@@ -1,0 +1,168 @@
+title: The Ants Go Marching
+artist: Traditional (tune: When Johnny Comes Marching Home, 1863)
+key: Am
+low: E4
+high: E5
+tags: kids
+speed: 4
+# range estimated from the standard melody; correct as you sing
+---
+[Verse 1]
+Am                               C
+The ants go marching one by one, hurrah, hurrah,
+Am                               E7
+The ants go marching one by one, hurrah, hurrah,
+Am                       C
+The ants go marching one by one,
+G                                Am
+The little one stops to suck his thumb,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 2]
+Am                               C
+The ants go marching two by two, hurrah, hurrah,
+Am                               E7
+The ants go marching two by two, hurrah, hurrah,
+Am                       C
+The ants go marching two by two,
+G                               Am
+The little one stops to tie his shoe,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 3]
+Am                                   C
+The ants go marching three by three, hurrah, hurrah,
+Am                                   E7
+The ants go marching three by three, hurrah, hurrah,
+Am                         C
+The ants go marching three by three,
+G                               Am
+The little one stops to climb a tree,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 4]
+Am                                 C
+The ants go marching four by four, hurrah, hurrah,
+Am                                 E7
+The ants go marching four by four, hurrah, hurrah,
+Am                        C
+The ants go marching four by four,
+G                                Am
+The little one stops to shut the door,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 5]
+Am                                 C
+The ants go marching five by five, hurrah, hurrah,
+Am                                 E7
+The ants go marching five by five, hurrah, hurrah,
+Am                        C
+The ants go marching five by five,
+G                              Am
+The little one stops to take a dive,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 6]
+Am                               C
+The ants go marching six by six, hurrah, hurrah,
+Am                               E7
+The ants go marching six by six, hurrah, hurrah,
+Am                       C
+The ants go marching six by six,
+G                               Am
+The little one stops to pick up sticks,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 7]
+Am                                   C
+The ants go marching seven by seven, hurrah, hurrah,
+Am                                   E7
+The ants go marching seven by seven, hurrah, hurrah,
+Am                         C
+The ants go marching seven by seven,
+G                               Am
+The little one stops to pray to heaven,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 8]
+Am                                   C
+The ants go marching eight by eight, hurrah, hurrah,
+Am                                   E7
+The ants go marching eight by eight, hurrah, hurrah,
+Am                         C
+The ants go marching eight by eight,
+G                                Am
+The little one stops to shut the gate,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 9]
+Am                                 C
+The ants go marching nine by nine, hurrah, hurrah,
+Am                                 E7
+The ants go marching nine by nine, hurrah, hurrah,
+Am                        C
+The ants go marching nine by nine,
+G                                 Am
+The little one stops to check the time,
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!
+
+[Verse 10]
+Am                               C
+The ants go marching ten by ten, hurrah, hurrah,
+Am                               E7
+The ants go marching ten by ten, hurrah, hurrah,
+Am                       C
+The ants go marching ten by ten,
+G                                Am
+The little one stops to say "The end",
+Am                                   C
+And they all go marching down to the ground
+   E7             Am
+To get out of the rain.
+Am    E7    Am
+Boom! Boom! Boom!

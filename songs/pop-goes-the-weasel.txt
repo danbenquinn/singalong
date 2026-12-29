@@ -1,0 +1,38 @@
+title: Pop! Goes the Weasel
+artist: Traditional (1850s)
+key: G
+low: D4
+high: E5
+tags: kids
+speed: 4
+# range estimated from the standard melody; correct as you sing
+---
+[Verse 1]
+G
+All around the mulberry bush,
+D7                    G
+The monkey chased the weasel;
+G
+The monkey thought 'twas all in fun,
+C         D7  G
+Pop! goes the weasel.
+
+[Verse 2]
+G
+A penny for a spool of thread,
+D7            G
+A penny for a needle;
+G
+That's the way the money goes,
+C         D7  G
+Pop! goes the weasel.
+
+[Verse 3]
+G
+I've no time to plead and pine,
+D7              G
+I've no time to wheedle;
+G
+Kiss me quick and then I'm gone,
+C         D7  G
+Pop! goes the weasel.

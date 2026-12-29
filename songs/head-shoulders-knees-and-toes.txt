@@ -1,0 +1,24 @@
+title: Head, Shoulders, Knees and Toes
+artist: Traditional
+key: G
+low: D4
+high: D5
+tags: kids
+speed: 3
+# range estimated from the standard melody; correct as you sing
+---
+[Verse]
+G                D7
+Head, shoulders, knees and toes, knees and toes,
+D7               G
+Head, shoulders, knees and toes, knees and toes,
+    C                 G
+And eyes and ears and mouth and nose,
+D7               G
+Head, shoulders, knees and toes, knees and toes!
+
+(Again, a little faster!)
+[Verse]
+
+(Once more, as fast as you can!)
+[Verse]

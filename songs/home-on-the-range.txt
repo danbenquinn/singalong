@@ -1,9 +1,9 @@
 title: Home on the Range
-artist: Brewster Higley
+artist: Brewster M. Higley & Daniel E. Kelley (1872)
 key: G
 low: D4
 high: D5
-tags: pop
+tags: americana
 speed: 7
 ---
 [Verse 1]

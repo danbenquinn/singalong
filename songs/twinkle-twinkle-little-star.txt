@@ -1,0 +1,21 @@
+title: Twinkle, Twinkle, Little Star
+artist: Jane Taylor (1806)
+key: D
+low: D4
+high: B4
+tags: kids
+speed: 4
+---
+[Verse]
+D                 G      D
+Twinkle, twinkle, little star,
+G     D      A7       D
+How I wonder what you are.
+D   G        D        A7
+Up above the world so high,
+D      G       D      A7
+Like a diamond in the sky.
+D                 G      D
+Twinkle, twinkle, little star,
+G     D      A7       D
+How I wonder what you are.

@@ -1,0 +1,18 @@
+title: The Hokey Pokey
+artist: Traditional / Larry LaPrise (1949)
+key: C
+low: 
+high: 
+tags: kids
+speed: 4
+# from your own chord sheet; fill in low/high
+---
+             C
+You put your ___ in
+You put your ___ out
+You put your ___ in
+        G
+And you shake it all about
+You do the hokey pokey and you turn yourself around
+                     C
+That's what it's all about!

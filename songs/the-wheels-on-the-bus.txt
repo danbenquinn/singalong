@@ -1,0 +1,38 @@
+title: The Wheels on the Bus
+artist: Verna Hills (1939)
+key: C
+low: 
+high: 
+tags: kids
+speed: 4
+# from your own chord sheet; fill in low/high
+---
+[Verse 1]
+    C                                     G7               C
+The wheels on the bus go round and round, round and round, round and round.
+    C                                     G7              C
+The wheels on the bus go round and round, all through the town.
+
+[Verse 2]
+    C                                    G7              C
+The horn on the bus goes beep beep beep, beep beep beep, beep beep beep.
+    C                                    G7              C
+The horn on the bus goes beep beep beep, all through the town.
+
+[Verse 3]
+    C                                       G7                 C
+The wipers on the bus go swish swish swish, swish swish swish, swish swish swish.
+    C                                       G7              C
+The wipers on the bus go swish swish swish, all through the town.
+
+[Verse 4]
+    C                                    G7             C
+The baby on the bus goes "waa waa waa", "waa waa waa", "waa waa waa".
+    C                                   G7              C
+The baby on the bus goes "waa waa waa", all through the town.
+
+[Verse 5]
+    C                                     G7            C
+The parents on the bus say "I love you", "I love you", "I love you".
+    C                                    G7              C
+The parents on the bus say "I love you", all through the town.

@@ -1,0 +1,28 @@
+title: Ring Around the Rosie
+artist: Traditional (printed 1881)
+key: G
+low: D4
+high: B4
+tags: kids
+speed: 3
+# range estimated from the standard melody; correct as you sing
+---
+[Verse 1]
+G
+Ring around the rosie,
+  D7             G
+A pocket full of posies,
+G      D7
+Ashes! Ashes!
+G      D7   G
+We all fall down!
+
+[Verse 2]
+    G
+The cows are in the meadow
+D7           G
+Eating buttercups,
+G        D7
+Thunder! Lightning!
+G      D7    G
+We all stand up!

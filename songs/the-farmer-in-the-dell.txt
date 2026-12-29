@@ -1,0 +1,107 @@
+title: The Farmer in the Dell
+artist: Traditional (printed 1883)
+key: G
+low: D4
+high: E5
+tags: kids
+speed: 4
+---
+[Verse 1]
+    G
+The farmer in the dell,
+    G
+The farmer in the dell,
+G
+Hi-ho, the derry-o,
+    D7            G
+The farmer in the dell.
+
+[Verse 2]
+    G
+The farmer takes a wife,
+    G
+The farmer takes a wife,
+G
+Hi-ho, the derry-o,
+    D7             G
+The farmer takes a wife.
+
+[Verse 3]
+    G
+The wife takes a child,
+    G
+The wife takes a child,
+G
+Hi-ho, the derry-o,
+    D7           G
+The wife takes a child.
+
+[Verse 4]
+    G
+The child takes a nurse,
+    G
+The child takes a nurse,
+G
+Hi-ho, the derry-o,
+    D7            G
+The child takes a nurse.
+
+[Verse 5]
+    G
+The nurse takes a cow,
+    G
+The nurse takes a cow,
+G
+Hi-ho, the derry-o,
+    D7            G
+The nurse takes a cow.
+
+[Verse 6]
+    G
+The cow takes a dog,
+    G
+The cow takes a dog,
+G
+Hi-ho, the derry-o,
+    D7          G
+The cow takes a dog.
+
+[Verse 7]
+    G
+The dog takes a cat,
+    G
+The dog takes a cat,
+G
+Hi-ho, the derry-o,
+    D7          G
+The dog takes a cat.
+
+[Verse 8]
+    G
+The cat takes a rat,
+    G
+The cat takes a rat,
+G
+Hi-ho, the derry-o,
+    D7          G
+The cat takes a rat.
+
+[Verse 9]
+    G
+The rat takes the cheese,
+    G
+The rat takes the cheese,
+G
+Hi-ho, the derry-o,
+    D7            G
+The rat takes the cheese.
+
+[Verse 10]
+    G
+The cheese stands alone,
+    G
+The cheese stands alone,
+G
+Hi-ho, the derry-o,
+    D7            G
+The cheese stands alone.

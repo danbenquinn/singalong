@@ -1,0 +1,48 @@
+title: Oh! Susanna
+artist: Stephen Foster (1848)
+key: D
+low: D4
+high: B4
+tags: kids, americana
+speed: 5
+# verses 1, 4 and 5 of the original (the others are left out)
+---
+[Verse 1]
+  D                               A7
+I come from Alabama with my banjo on my knee,
+    D                                A7     D
+I'm going to Louisiana, my true love for to see.
+   D                                    A7
+It rained all night the day I left, the weather it was dry,
+    D                                     A7        D
+The sun so hot I froze to death; Susanna, don't you cry.
+
+[Chorus]
+    G           D                 A7
+Oh! Susanna, oh don't you cry for me,
+      D                               A7    D
+For I come from Alabama with my banjo on my knee.
+
+[Verse 2]
+  D                                 A7
+I had a dream the other night, when everything was still;
+  D                                    A7       D
+I thought I saw Susanna dear, a-coming down the hill.
+  D              A7
+A buckwheat cake was in her mouth, a tear was in her eye,
+     D                                      A7        D
+Says I, I'm coming from the South, Susanna, don't you cry.
+
+[Chorus]
+
+[Verse 3]
+  D                                     A7
+I soon will be in New Orleans, and then I'll look around,
+    D                                A7       D
+And when I find Susanna, I will fall upon the ground.
+    D  A7
+But if I do not find her, then I will surely die,
+    D                                  A7        D
+And when I'm dead and buried, Susanna, don't you cry.
+
+[Chorus]

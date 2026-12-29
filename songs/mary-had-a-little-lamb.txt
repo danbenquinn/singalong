@@ -1,0 +1,49 @@
+title: Mary Had a Little Lamb
+artist: Sarah Josepha Hale (1830)
+key: G
+low: G4
+high: D5
+tags: kids
+speed: 4
+---
+[Verse 1]
+G                       D7           G
+Mary had a little lamb, little lamb, little lamb,
+G                           D7                  G
+Mary had a little lamb, its fleece was white as snow.
+
+[Verse 2]
+G                          D7         G
+Everywhere that Mary went, Mary went, Mary went,
+G                              D7               G
+Everywhere that Mary went, the lamb was sure to go.
+
+[Verse 3]
+G                                  D7              G
+It followed her to school one day, school one day, school one day,
+G                                        D7              G
+It followed her to school one day, which was against the rules.
+
+[Verse 4]
+G                                    D7              G
+It made the children laugh and play, laugh and play, laugh and play,
+G                                       D7            G
+It made the children laugh and play, to see a lamb at school.
+
+[Verse 5]
+G                                 D7             G
+And so the teacher turned it out, turned it out, turned it out,
+G                                     D7                G
+And so the teacher turned it out, but still it lingered near.
+
+[Verse 6]
+G                               D7       G
+Why does the lamb love Mary so, Mary so, Mary so,
+G                                   D7             G
+Why does the lamb love Mary so, the eager children cry.
+
+[Verse 7]
+G                                   D7              G
+Why, Mary loves the lamb, you know, lamb, you know, lamb, you know,
+G                                       D7            G
+Why, Mary loves the lamb, you know, the teacher did reply.

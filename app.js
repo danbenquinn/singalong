@@ -1124,11 +1124,11 @@ async function stopSharing() {
 
 
 /* ---------- Requests ----------
-   Followers tap Request: the Christmas songs, and the list of requests so far. Tapping a song asks the
+   Followers tap Request: the songs in REQUEST_GROUPS, and the list of requests so far. Tapping a song asks the
    leader to add it; ✕ takes back your own (each phone has its own id, kept on that phone). The leader's
    phone keeps the list and sends it with its state, so everyone sees the same list. The leader taps
    Requests to see it: tapping one plays it (and takes it off the list); ✕ drops one. */
-const REQUEST_TAG = 'xmas';                 // only these songs can be requested for now
+const REQUEST_GROUPS = [['xmas', 'Christmas'], ['kids', 'Kids'], ['americana', 'Americana']];   // [tag, heading]: only these songs can be requested
 let requests = [];                          // [{song, title, by}] in the order they were asked for
 try { requests = JSON.parse(sessionStorage.getItem('requests') || '[]'); } catch (e) { requests = []; }
 const MY_ID = (() => {                      // this phone, so a follower can ✕ only their own requests
@@ -1206,12 +1206,17 @@ function renderRequests() {
   const q = document.getElementById('req-search').value.trim().toLowerCase();
   const list = document.getElementById('req-songs');
   list.innerHTML = '';
-  for (const sng of library.filter(x => x.tags.includes(REQUEST_TAG) && (!q || x.title.toLowerCase().includes(q)))) {
-    const asked = requests.some(r => r.song === sng.file);
-    const li = el('li', asked ? 'asked' : '', sng.title);
-    li.appendChild(el('span', 'req-state', asked ? 'Requested' : 'Request'));
-    if (!asked) li.addEventListener('click', () => askFor(sng.file));
-    list.appendChild(li);
+  for (const [tag, heading] of REQUEST_GROUPS) {
+    const songs = library.filter(x => x.tags.includes(tag) && (!q || x.title.toLowerCase().includes(q)));
+    if (!songs.length) continue;
+    list.appendChild(el('li', 'req-group', heading));
+    for (const sng of songs) {
+      const asked = requests.some(r => r.song === sng.file);
+      const li = el('li', asked ? 'asked' : '', sng.title);
+      li.appendChild(el('span', 'req-state', asked ? 'Requested' : 'Request'));
+      if (!asked) li.addEventListener('click', () => askFor(sng.file));
+      list.appendChild(li);
+    }
   }
 }
 async function openRequests() {

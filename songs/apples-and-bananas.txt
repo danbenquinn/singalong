@@ -1,0 +1,44 @@
+title: Apples and Bananas
+artist: Traditional
+key: C
+low: C4
+high: A4
+tags: kids
+speed: 3
+# each verse swaps in a new vowel sound; range estimated from the standard melody; correct as you sing
+---
+[Verse 1]
+C                       G7
+I like to eat, eat, eat apples and bananas,
+G7                      C
+I like to eat, eat, eat apples and bananas.
+
+[Verse 2]
+C                       G7
+I lake to ate, ate, ate ay-ples and ba-nay-nays,
+G7                      C
+I lake to ate, ate, ate ay-ples and ba-nay-nays.
+
+[Verse 3]
+C                       G7
+I leek to eet, eet, eet ee-ples and bee-nee-nees,
+G7                      C
+I leek to eet, eet, eet ee-ples and bee-nee-nees.
+
+[Verse 4]
+C                       G7
+I lyke to ite, ite, ite eye-ples and by-ny-nys,
+G7                      C
+I lyke to ite, ite, ite eye-ples and by-ny-nys.
+
+[Verse 5]
+C                       G7
+I loke to ote, ote, ote oh-ples and bo-no-nos,
+G7                      C
+I loke to ote, ote, ote oh-ples and bo-no-nos.
+
+[Verse 6]
+C                       G7
+I luke to oot, oot, oot oo-ples and boo-noo-noos,
+G7                      C
+I luke to oot, oot, oot oo-ples and boo-noo-noos.

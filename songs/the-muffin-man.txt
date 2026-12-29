@@ -1,0 +1,20 @@
+title: The Muffin Man
+artist: Traditional (printed c. 1820)
+key: G
+low: D4
+high: D5
+tags: kids
+speed: 4
+# range estimated from the standard melody; correct as you sing
+---
+[Verse 1]
+G                               C               D7
+Oh, do you know the muffin man, the muffin man, the muffin man?
+G                               D7                 G
+Oh, do you know the muffin man, who lives on Drury Lane?
+
+[Verse 2]
+G                               C               D7
+Oh, yes, I know the muffin man, the muffin man, the muffin man,
+G                               D7                 G
+Oh, yes, I know the muffin man, who lives on Drury Lane.

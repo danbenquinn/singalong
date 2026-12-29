@@ -1,0 +1,112 @@
+title: Big Rock Candy Mountain
+artist: Harry McClintock (1928)
+key: D
+low: A3
+high: D5
+tags: americana
+speed: 4
+# the 1928 words; verse 3 mentions alcohol and whiskey. Range estimated; correct as you sing
+---
+[Intro]
+D
+One evening as the sun went down
+A7
+And the jungle fire was burning,
+D
+Down the track came a hobo hiking,
+A7                          D
+And he said, "Boys, I'm not turning;
+G                                D
+I'm headed for a land that's far away
+E7                 A7
+Beside the crystal fountains,
+D                             G
+So come with me, we'll go and see
+D                  A7
+The Big Rock Candy Mountains."
+
+[Verse 1]
+D
+In the Big Rock Candy Mountains,
+A7
+There's a land that's fair and bright,
+D
+Where the handouts grow on bushes
+A7                      D
+And you sleep out every night,
+G                         D
+Where the boxcars all are empty
+E7                       A7
+And the sun shines every day
+D                                           G
+On the birds and the bees and the cigarette trees,
+D                                       A7
+The lemonade springs where the bluebird sings,
+A7                    D
+In the Big Rock Candy Mountains.
+
+[Verse 2]
+D
+In the Big Rock Candy Mountains,
+A7
+All the cops have wooden legs,
+D
+And the bulldogs all have rubber teeth,
+A7                           D
+And the hens lay soft-boiled eggs.
+G                              D
+The farmers' trees are full of fruit,
+E7                        A7
+And the barns are full of hay.
+D                                        G
+Oh, I'm bound to go where there ain't no snow,
+D                                            A7
+Where the rain don't fall and the wind don't blow,
+A7                    D
+In the Big Rock Candy Mountains.
+
+[Verse 3]
+D
+In the Big Rock Candy Mountains,
+A7
+You never change your socks,
+D
+And the little streams of alcohol
+A7                        D
+Come a-trickling down the rocks.
+G                              D
+The brakemen have to tip their hats,
+E7                         A7
+And the railroad bulls are blind.
+D                                      G
+There's a lake of stew, and of whiskey too,
+D                                      A7
+You can paddle all around 'em in a big canoe,
+A7                    D
+In the Big Rock Candy Mountains.
+
+[Verse 4]
+D
+In the Big Rock Candy Mountains,
+A7
+The jails are made of tin,
+D
+And you can walk right out again
+A7                 D
+As soon as you are in.
+G                            D
+There ain't no short-handled shovels,
+E7                A7
+No axes, saws nor picks.
+D                                       G
+I'm a-goin' to stay where you sleep all day,
+D                                      A7
+Where they hung the jerk that invented work,
+A7                    D
+In the Big Rock Candy Mountains.
+
+[End]
+D                            G
+I'll see you all this coming fall
+A7                    D
+In the Big Rock Candy Mountains.

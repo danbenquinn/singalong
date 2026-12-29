@@ -1,0 +1,67 @@
+title: London Bridge Is Falling Down
+artist: Traditional (printed 1744)
+key: C
+low: C4
+high: A4
+tags: kids
+speed: 4
+---
+[Verse 1]
+C                              G7            C
+London Bridge is falling down, falling down, falling down,
+C                              G7      C
+London Bridge is falling down, my fair lady.
+
+[Verse 2]
+C                               G7             C
+Build it up with wood and clay, wood and clay, wood and clay,
+C                               G7      C
+Build it up with wood and clay, my fair lady.
+
+[Verse 3]
+C                             G7         C
+Wood and clay will wash away, wash away, wash away,
+C                             G7      C
+Wood and clay will wash away, my fair lady.
+
+[Verse 4]
+C                                   G7                 C
+Build it up with bricks and mortar, bricks and mortar, bricks and mortar,
+C                                   G7      C
+Build it up with bricks and mortar, my fair lady.
+
+[Verse 5]
+C                                G7             C
+Bricks and mortar will not stay, will not stay, will not stay,
+C                                G7      C
+Bricks and mortar will not stay, my fair lady.
+
+[Verse 6]
+C                                G7              C
+Build it up with iron and steel, iron and steel, iron and steel,
+C                                G7      C
+Build it up with iron and steel, my fair lady.
+
+[Verse 7]
+C                                 G7            C
+Iron and steel will bend and bow, bend and bow, bend and bow,
+C                                 G7      C
+Iron and steel will bend and bow, my fair lady.
+
+[Verse 8]
+C                                 G7               C
+Build it up with silver and gold, silver and gold, silver and gold,
+C                                 G7      C
+Build it up with silver and gold, my fair lady.
+
+[Verse 9]
+C                                    G7           C
+Silver and gold will be stolen away, stolen away, stolen away,
+C                                    G7      C
+Silver and gold will be stolen away, my fair lady.
+
+[Verse 10]
+C                             G7           C
+Take the key and lock her up, lock her up, lock her up,
+C                             G7      C
+Take the key and lock her up, my fair lady.

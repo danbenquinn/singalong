@@ -1,0 +1,92 @@
+title: Bingo
+artist: Traditional (English, 1780s)
+key: G
+low: D4
+high: C5
+tags: kids
+speed: 4
+# (clap) = clap instead of singing the letter
+---
+[Verse 1]
+G                        C
+There was a farmer had a dog,
+    G             D7   G
+And Bingo was his name-o.
+C
+B-I-N-G-O,
+G
+B-I-N-G-O,
+D7
+B-I-N-G-O,
+D7                G
+And Bingo was his name-o.
+
+[Verse 2]
+G                        C
+There was a farmer had a dog,
+    G             D7   G
+And Bingo was his name-o.
+C
+(clap)-I-N-G-O,
+G
+(clap)-I-N-G-O,
+D7
+(clap)-I-N-G-O,
+D7                G
+And Bingo was his name-o.
+
+[Verse 3]
+G                        C
+There was a farmer had a dog,
+    G             D7   G
+And Bingo was his name-o.
+C
+(clap)-(clap)-N-G-O,
+G
+(clap)-(clap)-N-G-O,
+D7
+(clap)-(clap)-N-G-O,
+D7                G
+And Bingo was his name-o.
+
+[Verse 4]
+G                        C
+There was a farmer had a dog,
+    G             D7   G
+And Bingo was his name-o.
+C
+(clap)-(clap)-(clap)-G-O,
+G
+(clap)-(clap)-(clap)-G-O,
+D7
+(clap)-(clap)-(clap)-G-O,
+D7                G
+And Bingo was his name-o.
+
+[Verse 5]
+G                        C
+There was a farmer had a dog,
+    G             D7   G
+And Bingo was his name-o.
+C
+(clap)-(clap)-(clap)-(clap)-O,
+G
+(clap)-(clap)-(clap)-(clap)-O,
+D7
+(clap)-(clap)-(clap)-(clap)-O,
+D7                G
+And Bingo was his name-o.
+
+[Verse 6]
+G                        C
+There was a farmer had a dog,
+    G             D7   G
+And Bingo was his name-o.
+C
+(clap)-(clap)-(clap)-(clap)-(clap),
+G
+(clap)-(clap)-(clap)-(clap)-(clap),
+D7
+(clap)-(clap)-(clap)-(clap)-(clap),
+D7                G
+And Bingo was his name-o.

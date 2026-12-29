@@ -1,0 +1,28 @@
+title: Are You Sleeping? (Frère Jacques)
+artist: Traditional (French, c. 1780)
+key: G
+low: D4
+high: E5
+tags: kids
+speed: 4
+# can be sung as a round: the next group starts when the first reaches "Brother John"
+---
+[English]
+G
+Are you sleeping, are you sleeping,
+G
+Brother John, Brother John?
+G
+Morning bells are ringing, morning bells are ringing,
+G     D7    G     G     D7    G
+Ding, dang, dong. Ding, dang, dong.
+
+[French]
+G
+Frère Jacques, frère Jacques,
+G
+Dormez-vous? Dormez-vous?
+G
+Sonnez les matines, sonnez les matines,
+G     D7    G     G     D7    G
+Ding, dang, dong. Ding, dang, dong.

@@ -1,9 +1,9 @@
 title: My Grandfather’s Clock
-artist: Henry Clay Work
+artist: Henry Clay Work (1876)
 key: D
 low: 
 high: 
-tags: pop
+tags: americana
 speed: 6
 # key guessed from the last chord; fill in low/high
 ---

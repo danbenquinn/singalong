@@ -1,0 +1,16 @@
+title: Happy Birthday
+artist: Mildred J. Hill & Patty Hill (tune 1893; public domain since 2016)
+key: G
+low: D4
+high: D5
+tags: kids
+speed: 4
+---
+G                 D7
+Happy birthday to you,
+D7                G
+Happy birthday to you,
+G               C
+Happy birthday, dear ______,
+G              D7 G
+Happy birthday to you!

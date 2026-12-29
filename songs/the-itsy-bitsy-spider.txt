@@ -1,0 +1,17 @@
+title: The Itsy Bitsy Spider
+artist: Traditional (printed 1910)
+key: G
+low: D4
+high: D5
+tags: kids
+speed: 4
+---
+[Verse]
+G                                    D     G
+The itsy bitsy spider climbed up the water spout.
+G                      C                 G
+Down came the rain and washed the spider out.
+G                             D       G
+Out came the sun and dried up all the rain,
+G                                        D      G
+And the itsy bitsy spider climbed up the spout again.

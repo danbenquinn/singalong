@@ -1,0 +1,48 @@
+title: Shenandoah
+artist: Traditional (American, 19th century)
+key: D
+low: A3
+high: D5
+tags: americana
+speed: 6
+# range estimated from the standard melody; correct as you sing
+---
+[Verse 1]
+D              G             D
+Oh Shenandoah, I long to see you,
+G                 D
+Away, you rolling river.
+D              G             D
+Oh Shenandoah, I long to see you,
+G         D                      A7      D
+Away, I'm bound away, 'cross the wide Missouri.
+
+[Verse 2]
+D              G           D
+Oh Shenandoah, I love your daughter,
+G                 D
+Away, you rolling river.
+D           G                  D
+For her I'd cross your roaming waters,
+G         D                      A7      D
+Away, I'm bound away, 'cross the wide Missouri.
+
+[Verse 3]
+D                G                    D
+'Tis seven years since last I've seen you,
+G                 D
+Away, you rolling river.
+D                G                    D
+'Tis seven years since last I've seen you,
+G           D                      A7      D
+Away, we're bound away, 'cross the wide Missouri.
+
+[Verse 4]
+D              G             D
+Oh Shenandoah, I long to see you,
+G                 D
+Away, you rolling river.
+D              G             D
+Oh Shenandoah, I long to see you,
+G         D                      A7      D
+Away, I'm bound away, 'cross the wide Missouri.

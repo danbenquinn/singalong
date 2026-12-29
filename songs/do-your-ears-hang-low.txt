@@ -1,0 +1,20 @@
+title: Do Your Ears Hang Low?
+artist: Traditional (tune: Turkey in the Straw, 1830s)
+key: G
+low: D4
+high: D5
+tags: kids
+speed: 4
+# range estimated from the standard melody; correct as you sing
+---
+[Verse]
+G                                            D7
+Do your ears hang low? Do they wobble to and fro?
+D7                                                G
+Can you tie them in a knot? Can you tie them in a bow?
+G                                     C
+Can you throw them over your shoulder like a continental soldier?
+G            D7   G
+Do your ears hang low?
+
+[Verse]

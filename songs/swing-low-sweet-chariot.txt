@@ -1,0 +1,54 @@
+title: Swing Low, Sweet Chariot
+artist: Wallis Willis (spiritual, before 1862; published 1872)
+key: D
+low: A3
+high: B4
+tags: americana
+speed: 5
+# range estimated from the standard melody; correct as you sing
+---
+[Chorus]
+D          G     D
+Swing low, sweet chariot,
+D                      A7
+Comin' for to carry me home,
+D          G     D
+Swing low, sweet chariot,
+D             A7       D
+Comin' for to carry me home.
+
+[Verse 1]
+D                                  G
+I looked over Jordan, and what did I see,
+D                      A7
+Comin' for to carry me home?
+D                       G
+A band of angels comin' after me,
+D             A7       D
+Comin' for to carry me home.
+
+[Chorus]
+
+[Verse 2]
+D                       G
+If you get there before I do,
+D                      A7
+Comin' for to carry me home,
+D                       G
+Tell all my friends I'm comin' too,
+D             A7       D
+Comin' for to carry me home.
+
+[Chorus]
+
+[Verse 3]
+D         G
+Sometimes I'm up, and sometimes I'm down,
+D                      A7
+Comin' for to carry me home,
+D                       G
+But still my soul feels heavenward bound,
+D             A7       D
+Comin' for to carry me home.
+
+[Chorus]

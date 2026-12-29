@@ -152,8 +152,8 @@ Followers have a **Share** button too: it shows the same QR code, so the code ca
 the room (it doesn't pause anything, and only the leader can stop sharing). On phones that support
 it, **Send link** opens the share sheet to text the link to a group.
 
-**Requests.** Followers tap **Request** to see the songs that can be requested (for now only songs
-tagged `xmas`; change `REQUEST_TAG` in app.js) and the list so far. Tapping a song adds it; a
+**Requests.** Followers tap **Request** to see the songs that can be requested (songs tagged `xmas`, `kids` or
+`americana`, under those headings; change `REQUEST_GROUPS` in app.js) and the list so far. Tapping a song adds it; a
 follower can ✕ only their own requests. While sharing, the leader has a **Requests** button (amber,
 with a count, when there are any): tapping a request plays it and takes it off the list, and ✕ drops
 one. The leader's phone keeps the list and sends it with its state, so every phone shows the same

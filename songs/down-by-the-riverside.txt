@@ -1,0 +1,92 @@
+title: Down by the Riverside
+artist: Traditional (African American spiritual; printed 1918)
+key: G
+low: D4
+high: D5
+tags: americana
+speed: 4
+# range estimated from the standard melody; correct as you sing
+---
+[Verse 1]
+G
+Gonna lay down my burden,
+G                D7
+Down by the riverside,
+G
+Down by the riverside,
+G                D7
+Down by the riverside.
+G
+Gonna lay down my burden,
+G                C
+Down by the riverside,
+G                     D7 G
+Ain't gonna study war no more.
+
+[Chorus]
+  C                        G
+I ain't gonna study war no more,
+  D7                       G
+I ain't gonna study war no more,
+G                     D7
+Ain't gonna study war no more.
+  C                        G
+I ain't gonna study war no more,
+  D7                       G
+I ain't gonna study war no more,
+G                     D7 G
+Ain't gonna study war no more.
+
+[Verse 2]
+G
+Gonna lay down my sword and shield,
+G                D7
+Down by the riverside,
+G
+Down by the riverside,
+G                D7
+Down by the riverside.
+G
+Gonna lay down my sword and shield,
+G                C
+Down by the riverside,
+G                     D7 G
+Ain't gonna study war no more.
+
+[Chorus]
+
+[Verse 3]
+G
+Gonna put on my long white robe,
+G                D7
+Down by the riverside,
+G
+Down by the riverside,
+G                D7
+Down by the riverside.
+G
+Gonna put on my long white robe,
+G                C
+Down by the riverside,
+G                     D7 G
+Ain't gonna study war no more.
+
+[Chorus]
+
+[Verse 4]
+G
+Gonna shake hands around the world,
+G                D7
+Down by the riverside,
+G
+Down by the riverside,
+G                D7
+Down by the riverside.
+G
+Gonna shake hands around the world,
+G                C
+Down by the riverside,
+G                     D7 G
+Ain't gonna study war no more.
+
+[Chorus]

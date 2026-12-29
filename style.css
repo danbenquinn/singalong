@@ -301,3 +301,4 @@ body:not(.follower) #req-queue li.req:active { background: #1a1a1f; }
 #req-songs .req-state { flex: 0 0 auto; font-size: 14px; color: var(--mma-blue); }
 #req-songs li.asked { color: var(--dim); }
 #req-songs li.asked .req-state { color: var(--mma-green); }
+#req-songs li.req-group { color: var(--dim); font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; border-bottom: 0; padding: 16px 8px 4px; }

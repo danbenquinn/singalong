@@ -1,0 +1,23 @@
+title: I'm a Little Teapot
+artist: George Harold Sanders & Clarence Kelley (1939)
+key: G
+low: 
+high: 
+tags: kids
+speed: 4
+# from your own chord sheet; fill in low/high
+---
+G            D
+I’m a little teapot
+Em7       D
+Short and stout
+Cadd9      G
+Here is my handle
+D          G
+Here is my spout
+G              D
+When I get all steamed up
+Em7    G
+Then I shout
+Cadd9  G        D       G
+Tip me over and pour me out
