@@ -7,11 +7,11 @@ tags: kids
 speed: 4
 layout: page
 ---
-G                 D7
+      G           D7
 Happy birthday to you,
-D7                G
+      D7          G
 Happy birthday to you,
-G               C
+      G              C
 Happy birthday, dear ______,
-G              D7 G
+      G        D7 G
 Happy birthday to you!

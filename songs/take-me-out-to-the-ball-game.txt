@@ -5,8 +5,7 @@ low: D4
 high: D5
 tags: kids, americana
 speed: 4
-# range estimated from the chorus melody; correct as you sing
-# chorus only (the verses are not sung)
+# chorus only
 ---
 [Chorus]
 C                  G7
@@ -15,13 +14,13 @@ C                    G7
 Take me out with the crowd;
 A7                      Dm
 Buy me some peanuts and Cracker Jack,
-D7                      G7
+D7                G7
 I don't care if I never get back.
-C                               C7
+       C                        G7
 Let me root, root, root for the home team,
-F                         C
+   C                      F
 If they don't win, it's a shame.
-C                        A7
+         Dm   F    C
 For it's one, two, three strikes, you're out
-D7         G7   C
+       F   G7   C
 At the old ball game.

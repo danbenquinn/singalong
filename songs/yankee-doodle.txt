@@ -7,13 +7,13 @@ tags: americana
 speed: 3
 ---
 [Verse 1]
-G                     D7
+G                     
 Yankee Doodle went to town
-G             D7
+G            
 A-riding on a pony,
-G                      C
+G               C
 Stuck a feather in his cap
-D7            G
+    D7            G
 And called it macaroni.
 
 [Chorus]
@@ -23,29 +23,29 @@ G
 Yankee Doodle dandy;
 C
 Mind the music and the step,
-D7                    G
+    D7                G
 And with the girls be handy.
 
 [Verse 2]
-G                         D7
+G                         
 Father and I went down to camp,
-G                  D7
+G                  
 Along with Captain Gooding,
-G                            C
+    G                C
 And there we saw the men and boys
-D7                G
+   D7             G
 As thick as hasty pudding.
 
 [Chorus]
 
 [Verse 3]
-G                     D7
+    G                   
 And there was Captain Washington
-G               D7
+ G          
 Upon a slapping stallion,
-G                      C
+  G             C
 A-giving orders to his men;
-D7                  G
+  D7                G
 I guess there was a million.
 
 [Chorus]

@@ -400,6 +400,7 @@ function renderSongOnce(song) {
       addChordRows(container, wrapped.more);
     }
   }
+  if (!FOLLOW) { container.appendChild(upNextEl()); drawUpNext(); }   // after the scroll rows: not part of the song
   computeLeadIn();
   checkTiming();
   buildScrollMap();
@@ -685,7 +686,7 @@ function setupLyricDrag() {
   let active = false, startY = 0, startSongY = 0, moved = false;
   let samples = [];                                   // recent [time, y] for the flick velocity
   vp.addEventListener('pointerdown', ev => {
-    if (ev.target.closest('#sidebar')) return;
+    if (ev.target.closest('#sidebar, #up-next')) return;
     active = true; moved = false; dragging = true; flingVelocity = 0;
     startY = ev.clientY; startSongY = shownY !== null ? shownY : yOfProgress(progress);   // grab the text where it is drawn
     samples = [[ev.timeStamp, ev.clientY]];
@@ -861,6 +862,7 @@ async function loadLibrary() {
   library = entries.filter(Boolean).sort((a, b) => a.title.localeCompare(b.title, undefined, { sensitivity: 'base' }));
   buildFilters();
   renderSongList();
+  drawUpNext();
 }
 
 function buildFilters() {
@@ -993,6 +995,7 @@ async function loadSong(filename) {
   flingVelocity = 0;
   setSpeed(DEFAULT_SPEED);
   setPlaying(false);
+  upNextPick = null; upNextSkipped = [];
   try { localStorage.setItem('lastSong', filename); } catch (e) {}
   document.getElementById('title').textContent = currentSong.meta.title || filename;
   document.getElementById('artist').textContent =
@@ -1171,6 +1174,7 @@ function setRequests(list) {
   if (!FOLLOW) { try { sessionStorage.setItem('requests', JSON.stringify(list)); } catch (e) {} }
   updateRequestButton();
   if (!document.getElementById('req-panel').hidden) renderRequests();
+  drawUpNext();
 }
 function updateRequestButton() {
   const b = document.getElementById('requests');
@@ -1260,6 +1264,62 @@ function setupRequests() {
   document.getElementById('req-close').addEventListener('click', closeRequests);
   document.getElementById('req-search').addEventListener('input', renderRequests);
   updateRequestButton();
+}
+
+/* ---------- Up Next (leader's phone only) ----------
+   Below the last line: the next request on the list, or else a random song with the current song's first
+   tag (another Americana after an Americana). Skip drops that request, or picks a different random song;
+   Load plays it (a request comes off the list). */
+let upNextPick = null;      // the random suggestion {song, title, tag}, kept until skipped or a new song loads
+let upNextSkipped = [];     // random suggestions already skipped for this song
+function upNextChoice() {
+  const cur = currentSong && currentSong.file;
+  const req = requests.find(r => r.song !== cur);
+  if (req) return { song: req.song, title: req.title, request: true };
+  const tag = currentSong && currentSong.meta.tags[0];
+  if (!tag || !library.length) return null;
+  if (!upNextPick || upNextPick.tag !== tag) {
+    const pool = library.filter(x => x.tags.includes(tag) && x.file !== cur);
+    let fresh = pool.filter(x => !upNextSkipped.includes(x.file));
+    if (!fresh.length) { upNextSkipped = []; fresh = pool; }       // went through them all: start over
+    if (!fresh.length) return null;
+    const pick = fresh[Math.floor(Math.random() * fresh.length)];
+    upNextPick = { song: pick.file, title: pick.title, tag };
+  }
+  return upNextPick;
+}
+function upNextEl() {
+  const box = el('div', 'up-next'); box.id = 'up-next';
+  const name = el('div', 'up-name');
+  name.append(el('span', 'up-label', 'Up Next: '), el('span', 'up-title', ''), el('span', 'up-req', ''));
+  const skip = el('button', '', 'Skip'), load = el('button', '', 'Load');
+  skip.addEventListener('click', skipUpNext);
+  load.addEventListener('click', loadUpNext);
+  const btns = el('div', 'up-buttons'); btns.append(skip, load);
+  box.append(name, btns);
+  return box;
+}
+function drawUpNext() {
+  const box = document.getElementById('up-next');
+  if (!box) return;
+  const c = upNextChoice();
+  box.hidden = !c;
+  if (!c) return;
+  box.querySelector('.up-title').textContent = c.title;
+  box.querySelector('.up-req').textContent = c.request ? ' · request' : '';
+}
+function skipUpNext() {
+  const c = upNextChoice();
+  if (!c) return;
+  if (c.request) dropRequest(c.song);                     // redraws through setRequests
+  else { upNextSkipped.push(c.song); upNextPick = null; drawUpNext(); }
+}
+async function loadUpNext() {
+  const c = upNextChoice();
+  if (!c) return;
+  if (c.request) return playRequest(c.song);
+  try { await loadSong(c.song); } catch (e) {}
+  sendState(true);
 }
 
 // ---------- Follower ----------

@@ -1,6 +1,6 @@
 title: The Erie Canal (Low Bridge, Everybody Down)
 artist: Thomas S. Allen (1905)
-key: Dm
+key: Am
 low: D4
 high: D5
 tags: americana
@@ -8,51 +8,65 @@ speed: 4
 # the well-known folk words ("fifteen miles"; the 1905 original says "fifteen years"); range estimated from the standard melody; correct as you sing
 ---
 [Verse 1]
-Dm                                   A7
-I've got an old mule and her name is Sal,
-Dm                        A7
-Fifteen miles on the Erie Canal.
-Dm                                     A7
-She's a good old worker and a good old pal,
-Dm                        Dm
-Fifteen miles on the Erie Canal.
-Dm                              A7
-We've hauled some barges in our day,
-Dm                            Gm
-Filled with lumber, coal, and hay,
-F                             C7
-And we know every inch of the way
-A7             Dm
-From Albany to Buffalo.
+Am         C            Dm      E7
+I've got a mule and her name is Sal
+Am                   E7   Am
+Fifteen miles on the Erie Canal
+Am               C             Dm       E7
+She's a good old worker and a good old pal
+Am                   E7   Am
+Sixteen miles on the Erie Canal
+
+[Pre-Chorus]
+   C                         G
+We haul'd some barges in our day
+Am                            E7
+Filled with lumber, coal, and hay
+Am      C     Dm          E7
+We know every inch of the way
+     Am        G7        Am
+From Albany to Buffalo - o
 
 [Chorus]
-F                     C7
-Low bridge, everybody down!
-C7                                    F
-Low bridge, for we're going through a town!
-F                           Bb
-And you'll always know your neighbor,
-F                       D7
-You'll always know your pal,
-Gm                           C7     F
-If you ever navigated on the Erie Canal.
+C                     G
+Low bridge, everybody down
+C                            G    C
+Low bridge, for we're coming to a town
+           C                G7
+And you'll always know your neighbor
+           C                G7
+And you'll always know your pal
+       C        F            G7   C
+If you ever navigated on the Erie Canal
 
 [Verse 2]
-Dm                                    A7
-We'd better get along on our way, old gal,
-Dm                        A7
-Fifteen miles on the Erie Canal,
-Dm                                           A7
-'Cause you bet your life I'd never part with Sal,
-Dm                        Dm
-Fifteen miles on the Erie Canal.
-Dm                               A7
-Git up there, mule, here comes a lock,
-Dm                        Gm
-We'll make Rome 'bout six o'clock;
-F                            C7
-One more trip and back we'll go,
-A7                 Dm
-Right back home to Buffalo.
+         Am       C              Dm        E7
+Well you bet your life I'd never part with Sal,
+Am                   E7   Am
+Fifteen miles on the Erie Canal
+    Am          C            Dm  E7
+She knows every inch of this old canal,
+Am                   E7   Am
+Fifteen miles on the Erie Canal
+
+[Pre-Chorus]
+   C                         G
+We haul'd some barges in our day
+Am                            E7
+Filled with lumber, coal, and hay
+Am      C     Dm          E7
+We know every inch of the way
+     Am        G7        Am
+From Albany to Buffalo - o
 
 [Chorus]
+C                     G
+Low bridge, everybody down
+C                            G    C
+Low bridge, for we're coming to a town
+           C                G7
+And you'll always know your neighbor
+           C                G7
+And you'll always know your pal
+       C        F            G7   C
+If you ever navigated on the Erie Canal

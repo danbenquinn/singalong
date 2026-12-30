@@ -10,12 +10,12 @@ layout: page
 ---
 [Verse 1]
 G                               C               D7
-Oh, do you know the muffin man, the muffin man, the muffin man?
-G                               D7                 G
-Oh, do you know the muffin man, who lives on Drury Lane?
+Do you know the muffin man, the muffin man, the muffin man?
+G                               D7             G
+Do you know the muffin man, who lives on Drury Lane?
 
 [Verse 2]
 G                               C               D7
-Oh, yes, I know the muffin man, the muffin man, the muffin man,
-G                               D7                 G
-Oh, yes, I know the muffin man, who lives on Drury Lane.
+Yes, I know the muffin man, the muffin man, the muffin man,
+G                               D7             G
+Yes, I know the muffin man, who lives on Drury Lane.

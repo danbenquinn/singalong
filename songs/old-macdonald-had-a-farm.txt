@@ -5,28 +5,26 @@ low: D4
 high: B4
 tags: kids
 speed: 4
-# a template: the kids choose each verse
 layout: page
 ---
 [Chorus]
 G             C     G
 Old MacDonald had a farm,
-D7      G
+G     D G
 E-I-E-I-O.
 
 [Verse]
-(Kids pick an animal and its sound)
-G                  C     G
-And on his farm he had a ______,
-D7      G
+G                   C     G
+And on that farm he had a ______,
+G     D G
 E-I-E-I-O.
-G                                             D7
+G                                            
 With a ______ ______ here and a ______ ______ there,
 G
 Here a ______, there a ______, everywhere a ______ ______.
 G             C     G
 Old MacDonald had a farm,
-D7      G
+G     D G
 E-I-E-I-O.
 
 [Verse]

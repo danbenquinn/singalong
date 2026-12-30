@@ -5,19 +5,18 @@ low: D4
 high: D5
 tags: americana
 speed: 5
-# written in England by Harry Dacre, a hit in America; range estimated; correct as you sing
-# chorus only (the verses are not sung)
+# written in England by Harry Dacre, a hit in America
 ---
 [Chorus]
 G             C                    G
 Daisy, Daisy, give me your answer, do!
-D7                                  G
+D7       G      C                   D
 I'm half crazy, all for the love of you!
-C                     G
+G                     C
 It won't be a stylish marriage,
-D7               G
+  G              D
 I can't afford a carriage,
-G                              D7
+    G           D      G       D
 But you'll look sweet upon the seat
 G            D7        G
 Of a bicycle built for two!

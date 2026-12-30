@@ -8,17 +8,17 @@ speed: 4
 # from your own chord sheet; fill in low/high
 layout: page
 ---
-G            D
+G            
 I’m a little teapot
-Em7       D
+C         G
 Short and stout
 Cadd9      G
 Here is my handle
 D          G
 Here is my spout
-G              D
+G              
 When I get all steamed up
-Em7    G
+C      G
 Then I shout
-Cadd9  G        D       G
+Cadd9  G        D7      G
 Tip me over and pour me out

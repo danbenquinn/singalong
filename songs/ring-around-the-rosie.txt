@@ -9,21 +9,21 @@ speed: 3
 layout: page
 ---
 [Verse 1]
-G
+C
 Ring around the rosie,
-  D7             G
+  C             
 A pocket full of posies,
-G      D7
+C     
 Ashes! Ashes!
-G      D7   G
+   G        C
 We all fall down!
 
 [Verse 2]
-    G
+    C
 The cows are in the meadow
-D7           G
+C           
 Eating buttercups,
-G        D7
+C       
 Thunder! Lightning!
-G      D7    G
+   G         C
 We all stand up!

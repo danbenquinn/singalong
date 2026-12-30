@@ -8,31 +8,31 @@ speed: 4
 # range estimated from the standard melody; correct as you sing
 ---
 [Verse 1]
-G
+G    D         G
 All around the mulberry bush,
-D7                    G
+    G      D          G
 The monkey chased the weasel;
-G
+    G      D             G
 The monkey thought 'twas all in fun,
-C         D7  G
+C    D7       G
 Pop! goes the weasel.
 
 [Verse 2]
-G
+G       D     G
 A penny for a spool of thread,
-D7            G
+G       D     G
 A penny for a needle;
-G
+G          D       G
 That's the way the money goes,
-C         D7  G
+C    D7       G
 Pop! goes the weasel.
 
 [Verse 3]
-G
-I've no time to plead and pine,
-D7              G
-I've no time to wheedle;
-G
-Kiss me quick and then I'm gone,
-C         D7  G
+G    D         G
+All around the cobbler’s bench
+    G      D          G
+The monkey chased the weasel;
+    G      D             G
+The monkey thought ’twas all in good fun,
+C    D7       G
 Pop! goes the weasel.

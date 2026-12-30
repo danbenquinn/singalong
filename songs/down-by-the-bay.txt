@@ -5,26 +5,18 @@ low: D4
 high: D5
 tags: kids
 speed: 4
-# a template: the kids invent each rhyme; range estimated from the standard melody; correct as you sing
 layout: page
 ---
 [Verse]
-(Kids make up the rhyme)
-G
-Down by the bay, (down by the bay)
-                      D7
-Where the watermelons grow, (where the watermelons grow)
-D7
-Back to my home, (back to my home)
-           G
-I dare not go, (I dare not go)
-G
-For if I do, (for if I do)
-               C
-My mother will say, (my mother will say)
- G                               D7
+            G                         D7
+Down by the bay where the watermelons grow
+           D7               G
+Back to my home, I dare not go
+         C                  G
+For if I do, my mother will say
+         G                 
 "Did you ever see a ______ ______ing a ______?"
-            G
+D7                      
 Down by the bay!
 
 [Verse]

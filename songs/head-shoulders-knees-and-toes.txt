@@ -9,17 +9,17 @@ speed: 3
 layout: page
 ---
 [Verse]
-G                D7
+G                
 Head, shoulders, knees and toes, knees and toes,
-D7               G
+G                          D7
 Head, shoulders, knees and toes, knees and toes,
-    C                 G
-And eyes and ears and mouth and nose,
-D7               G
+G                 C
+Eyes and ears and mouth and nose,
+D7                         G
 Head, shoulders, knees and toes, knees and toes!
 
-(Again, a little faster!)
+(A little faster!)
 [Verse]
 
-(Once more, as fast as you can!)
+(As fast as you can!)
 [Verse]

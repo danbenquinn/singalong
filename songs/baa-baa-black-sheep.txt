@@ -1,21 +1,21 @@
 title: Baa, Baa, Black Sheep
 artist: Traditional (words printed 1744; tune: Twinkle, Twinkle)
-key: D
+key: G
 low: D4
 high: B4
 tags: kids
 speed: 4
 ---
 [Verse]
-D                      G            D
+G         D            C            G
 Baa, baa, black sheep, have you any wool?
-G        D        A7         D
+C        G        D         G
 Yes sir, yes sir, three bags full;
-D           G           D           A7
+G           C           G           D
 One for the master, and one for the dame,
-    D           G              D              A7
+    G           C              G              D7
 And one for the little boy who lives down the lane.
-D                      G            D
+G         D            C            G
 Baa, baa, black sheep, have you any wool?
-G        D        A7         D
+C        G        D          G
 Yes sir, yes sir, three bags full.
