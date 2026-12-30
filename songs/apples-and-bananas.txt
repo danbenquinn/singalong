@@ -6,6 +6,8 @@ high: A4
 tags: kids
 speed: 3
 # each verse swaps in a new vowel sound; range estimated from the standard melody; correct as you sing
+start-key: Eb
+start-capo: 1
 ---
 [Verse 1]
 C                       G7

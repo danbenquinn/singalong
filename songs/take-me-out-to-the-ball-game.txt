@@ -6,6 +6,8 @@ high: D5
 tags: kids, americana
 speed: 4
 # chorus only
+start-key: Bb
+start-capo: 3
 ---
 [Chorus]
 C                  G7

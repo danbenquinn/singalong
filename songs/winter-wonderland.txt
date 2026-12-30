@@ -6,6 +6,8 @@ high: D5
 tags: xmas
 speed: 6
 # key guessed from the last chord
+start-key: C
+start-capo: 0
 ---
              D
 Sleigh bells ring are you listening

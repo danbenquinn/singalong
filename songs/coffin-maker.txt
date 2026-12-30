@@ -7,6 +7,8 @@ tags: original
 speed: 6
 capo: 3
 # chords are G shapes for capo 3, so it sounds in Bb · (Original by Alexa Miller in 2005, modified by Dan in 2026)
+start-key: C
+start-capo: 0
 ---
 G             C
 [Instrumental]

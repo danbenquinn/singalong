@@ -5,6 +5,8 @@ low: E4
 high: E5
 tags: xmas
 speed: 6
+start-key: Eb
+start-capo: 3
 ---
 [Verse 1]
 G               Em      C                D

@@ -5,6 +5,8 @@ low: D#4
 high: B4
 tags: xmas
 speed: 6
+start-key: Fm
+start-capo: 3
 ---
 [Refrain]
 Em     B7 Em        F#  Am B7

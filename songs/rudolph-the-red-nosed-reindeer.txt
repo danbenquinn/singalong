@@ -6,6 +6,8 @@ high: D5
 tags: xmas
 speed: 6
 # key guessed from the last chord
+start-key: Bb
+start-capo: 3
 ---
          F          Em7        Dm7         C
 You know Dasher and Dancer and Prancer and Vixen

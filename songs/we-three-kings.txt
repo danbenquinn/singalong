@@ -5,6 +5,8 @@ low: D4
 high: D5
 tags: xmas
 speed: 6
+start-key: Dm
+start-capo: 5
 ---
 [Verse 1]
 Em                B7     Em

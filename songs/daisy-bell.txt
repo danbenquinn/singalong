@@ -6,6 +6,8 @@ high: D5
 tags: americana
 speed: 5
 # written in England by Harry Dacre, a hit in America
+start-key: F
+start-capo: 3
 ---
 [Chorus]
 G             C                    G

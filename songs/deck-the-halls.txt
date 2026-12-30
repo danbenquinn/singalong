@@ -5,6 +5,8 @@ low: C#4
 high: D5
 tags: xmas
 speed: 6
+start-key: C
+start-capo: 0
 ---
 [Verse 1]
 D                                    A7          D      A7    D

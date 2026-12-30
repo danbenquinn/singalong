@@ -6,37 +6,39 @@ high: D5
 tags: kids
 speed: 5
 # range estimated from the standard melody; correct as you sing
+start-key: F
+start-capo: 3
 ---
 [Verse]
-G                              D7
+G                  D7
 Hush, little baby, don't say a word,
 D7                     G
 Papa's gonna buy you a mockingbird.
-G                             D7
+G                  D7
 And if that mockingbird won't sing,
-D7                             G
+D7                     G
 Papa's gonna buy you a diamond ring.
-G                              D7
+G                   D7
 And if that diamond ring turns brass,
-D7                             G
+D7                     G
 Papa's gonna buy you a looking glass.
-G                              D7
+G                   D7
 And if that looking glass gets broke,
-D7                           G
+D7                     G
 Papa's gonna buy you a billy goat.
-G                            D7
+G                 D7
 And if that billy goat won't pull,
-D7                              G
+D7                     G
 Papa's gonna buy you a cart and bull.
-G                              D7
+G                    D7
 And if that cart and bull turn over,
-D7                               G
+D7                     G
 Papa's gonna buy you a dog named Rover.
-G                                 D7
+G                     D7
 And if that dog named Rover won't bark,
-D7                               G
+D7                     G
 Papa's gonna buy you a horse and cart.
-G                               D7
+G                     D7
 And if that horse and cart fall down,
-D7                                          G
+D7                                  G
 You'll still be the sweetest little baby in town.

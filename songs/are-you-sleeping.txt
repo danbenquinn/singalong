@@ -6,6 +6,8 @@ high: E5
 tags: kids
 speed: 4
 # can be sung as a round: the next group starts when the first reaches "Brother John"
+start-key: Eb
+start-capo: 1
 ---
 [English]
 G

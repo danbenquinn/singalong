@@ -6,6 +6,8 @@ high: D5
 tags: xmas
 speed: 6
 # fill in low/high
+start-key: F
+start-capo: 5
 ---
 [Verse 1]
   G            D         G             D

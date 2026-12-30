@@ -6,6 +6,8 @@ high: B4
 tags: americana
 speed: 5
 # range estimated from the standard melody; correct as you sing
+start-key: Eb
+start-capo: 1
 ---
 [Chorus]
 D          G     D

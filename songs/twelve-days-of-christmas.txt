@@ -6,6 +6,8 @@ high: A4
 tags: xmas
 speed: 6
 # key guessed from the last chord · written out in full (was shorthand) for continuous scrolling
+start-key: Eb
+start-capo: 3
 ---
 [Day 1]
        C            Am            Dm                C

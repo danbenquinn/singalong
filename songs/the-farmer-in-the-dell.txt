@@ -5,6 +5,8 @@ low: D4
 high: E5
 tags: kids
 speed: 4
+start-key: Eb
+start-capo: 1
 ---
 [Verse 1]
     G

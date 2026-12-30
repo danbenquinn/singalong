@@ -214,7 +214,11 @@ function measureColumns() {
   song.appendChild(probe);
   const chWidth = probe.getBoundingClientRect().width / 10;
   song.removeChild(probe);
-  const usable = song.clientWidth - 20; // minus padding
+  let usable = song.clientWidth - 20; // minus padding
+  if (pageCols > 1) {                  // a one-page song in columns: the width of one column
+    const gap = parseFloat(getComputedStyle(song).columnGap) || 0;
+    usable = (usable - gap * (pageCols - 1)) / pageCols;
+  }
   return Math.max(10, Math.floor(usable / chWidth));
 }
 
@@ -304,19 +308,42 @@ function addChordRows(container, more) {      // the wrapped chords: chord-only 
 }
 
 // One-page songs (`layout: page` in the song file): short songs shown whole, from the top of the screen.
-// The text shrinks (not below 14px) until the song fits; it never scrolls past its first or last line.
+// To fit, the text may shrink a little (to 80% of your size, not below 16px) and, on a screen wider than
+// it is tall, run in 2 or 3 columns. If it still doesn't fit, the song simply scrolls like any other.
 const isPage = song => (song && song.meta.layout || '').toLowerCase() === 'page';
+let pageFit = false;        // the current song is a page song that fits: drawn whole, nothing scrolls
+let pageCols = 1;           // columns it is drawn in
+function setPageCols(c) {
+  pageCols = c;
+  const el = document.getElementById('song');
+  el.style.columnCount = c > 1 ? String(c) : '';
+  el.classList.toggle('cols', c > 1);
+}
 function renderSong(song) {
   const root = document.documentElement.style;
-  let px = getFontSize();
-  root.setProperty('--font-size', px + 'px');
-  renderSongOnce(song);
-  if (!isPage(song)) return;
   const vp = document.getElementById('viewport'), el = document.getElementById('song');
-  while (px > 14 && el.offsetHeight > vp.clientHeight - 16) {
-    root.setProperty('--font-size', --px + 'px');
-    renderSongOnce(song);
+  const size = getFontSize();
+  pageFit = false;
+  setPageCols(1);
+  root.setProperty('--font-size', size + 'px');
+  el.classList.toggle('page', isPage(song));       // (keeps clear of the play button: the text starts at the top)
+  if (isPage(song)) {
+    const floor = Math.min(size, Math.max(16, Math.round(size * 0.8)));
+    const maxCols = vp.clientWidth > vp.clientHeight ? 3 : 1;
+    search: for (let px = size; px >= floor; px--) {          // biggest text first, then fewest columns
+      root.setProperty('--font-size', px + 'px');
+      for (let c = 1; c <= maxCols; c++) {
+        setPageCols(c);
+        renderSongOnce(song);
+        if (el.offsetHeight <= vp.clientHeight - 16) { pageFit = true; break search; }
+      }
+    }
+    if (pageFit) return;
+    el.classList.remove('page');
+    setPageCols(1);
+    root.setProperty('--font-size', size + 'px');
   }
+  renderSongOnce(song);
 }
 function renderSongOnce(song) {
   const container = document.getElementById('song');
@@ -543,8 +570,19 @@ function drawScroll(dt) {
   if (shownY === null || direct) shownY = target;
   else shownY += (target - shownY) * (1 - Math.exp(-dt / SMOOTH));
   const vp = document.getElementById('viewport'), el = document.getElementById('song');
-  let top = vp.clientHeight * 0.5 - shownY;
-  if (isPage(currentSong)) top = Math.min(8, Math.max(vp.clientHeight - el.offsetHeight - 8, top));
+  const vh = vp.clientHeight;
+  let top = vh * 0.5 - shownY;
+  if (pageFit) top = 8;
+  else {
+    // Past the last line: when what's below it (Up Next) doesn't fit in the lower half of the screen,
+    // the last stretch of the song also slides up, so at the end everything down to Up Next is on screen.
+    const endY = yOfProgress(wordCount);
+    const extra = el.offsetHeight + 8 - endY - vh * 0.5;
+    if (extra > 0) {
+      const ramp = vh * 0.4;
+      top -= extra * Math.min(1, Math.max(0, (shownY - (endY - ramp)) / ramp));
+    }
+  }
   el.style.transform = `translateY(${top}px)`;
 }
 
@@ -800,12 +838,21 @@ function buildKeyDropdown(song) {
     opt.textContent = k + (range ? ' (' + range + ')' : '');
     sel.appendChild(opt);
   }
-  let chosen = null;
-  try { chosen = localStorage.getItem('soundKey:' + song.file); } catch (e) {}
-  sel.value = KEYS.includes(chosen) ? chosen : home;
-  let capo = null;
-  try { capo = localStorage.getItem('capo:' + song.file); } catch (e) {}
-  capo = capo === null ? writtenCapo(song) : Number(capo);
+  // Where the song starts: start-key/start-capo from the file (set to suit the singer's range), else as written.
+  // A key or capo picked on this phone is remembered, until the file's starting point changes.
+  const startKey = keyRoot(song.meta['start-key'] || '');
+  const sk = song.meta['start-key'] && KEYS.includes(startKey) ? startKey : home;
+  const sc = song.meta['start-capo'] !== undefined && song.meta['start-capo'] !== '' ? Number(song.meta['start-capo']) || 0 : writtenCapo(song);
+  const base = sk + '/' + sc;
+  let chosen = null, capo = null, savedBase = null;
+  try {
+    savedBase = localStorage.getItem('keyBase:' + song.file);
+    chosen = localStorage.getItem('soundKey:' + song.file);
+    capo = localStorage.getItem('capo:' + song.file);
+  } catch (e) {}
+  if (savedBase !== base) { chosen = null; capo = null; }
+  sel.value = KEYS.includes(chosen) ? chosen : sk;
+  capo = capo === null ? sc : Number(capo);
   buildCapoDropdown(song, Math.min(MAX_CAPO, Math.max(0, capo || 0)));
   applyKey();
 }
@@ -832,6 +879,9 @@ function applyKey() {
   currentFlats = FLAT_KEYS.has(shapeKey(currentSong, k, c));
   currentLetters = letterShift(currentSong, k, c);
   try {
+    const m = currentSong.meta, sk = m['start-key'] && KEYS.includes(keyRoot(m['start-key'])) ? keyRoot(m['start-key']) : soundingHome(currentSong);
+    const sc = m['start-capo'] !== undefined && m['start-capo'] !== '' ? Number(m['start-capo']) || 0 : writtenCapo(currentSong);
+    localStorage.setItem('keyBase:' + currentSong.file, sk + '/' + sc);
     localStorage.setItem('soundKey:' + currentSong.file, k);
     localStorage.setItem('capo:' + currentSong.file, String(c));
   } catch (e) {}

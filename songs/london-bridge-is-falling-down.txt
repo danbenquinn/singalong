@@ -5,6 +5,8 @@ low: C4
 high: A4
 tags: kids
 speed: 4
+start-key: Eb
+start-capo: 1
 ---
 [Verse 1]
 C                              G7            C

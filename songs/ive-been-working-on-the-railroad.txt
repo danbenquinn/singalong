@@ -6,6 +6,8 @@ high: E5
 tags: americana
 speed: 4
 # range estimated from the standard melody; correct as you sing
+start-key: Eb
+start-capo: 1
 ---
 [Railroad]
 G                        C   G

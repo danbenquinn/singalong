@@ -6,6 +6,8 @@ high: B4
 tags: xmas
 speed: 6
 # key guessed from the last chord
+start-key: Ab
+start-capo: 1
 ---
 Refrain:
 G           C    D

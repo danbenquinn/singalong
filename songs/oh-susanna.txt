@@ -6,6 +6,8 @@ high: B4
 tags: kids, americana
 speed: 5
 # verses 1, 4 and 5 of the original (the others are left out)
+start-key: Eb
+start-capo: 1
 ---
 [Verse 1]
   D                               A7

@@ -6,6 +6,8 @@ high: D5
 tags: kids
 speed: 4
 layout: page
+start-key: F
+start-capo: 3
 ---
 [Verse]
             G                         D7

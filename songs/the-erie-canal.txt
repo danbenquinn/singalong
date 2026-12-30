@@ -6,6 +6,8 @@ high: D5
 tags: americana
 speed: 4
 # the well-known folk words ("fifteen miles"; the 1905 original says "fifteen years"); range estimated from the standard melody; correct as you sing
+start-key: Gm
+start-capo: 3
 ---
 [Verse 1]
 Am         C            Dm      E7

@@ -114,12 +114,15 @@ body {
 #sidebar {
   position: absolute;
   top: 4px; bottom: 8px; right: 4px;
-  width: 48px;
+  width: 96px;
+  align-items: flex-end;
+  pointer-events: none;          /* only the button itself takes taps; the rest of the strip is lyrics */
   display: flex; flex-direction: column; gap: 8px;
 }
 #play {
-  width: 48px; height: 48px; flex: 0 0 auto;
-  font-size: 22px;
+  width: 96px; height: 96px; flex: 0 0 auto;
+  font-size: 44px;
+  pointer-events: auto;
   background: var(--mma-blue); color: #fff;
   border: 0; border-radius: 12px;
 }
@@ -312,3 +315,11 @@ body:not(.follower) #req-queue li.req:active { background: #1a1a1f; }
 .up-buttons { display: flex; gap: 10px; margin-top: 10px; }
 .up-buttons button { background: #1a1a1f; color: var(--fg); border: 1px solid #33333d; border-radius: 8px;
                      padding: 8px 18px; font: inherit; }
+
+/* One-page songs in columns (a phone on its side) */
+#song.page { right: 104px; }   /* a song drawn from the top: clear of the play button */
+@media (orientation: landscape) { #song { right: 104px; } }   /* a phone on its side has width to spare */
+#song.cols { column-gap: 2em; column-fill: balance; }
+#song.cols .row, #song.cols .gap { break-inside: avoid; }
+#song.cols .label { break-after: avoid; }
+#song.cols .up-next { break-inside: avoid; margin-top: 0.8em; }

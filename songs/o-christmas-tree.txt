@@ -6,6 +6,8 @@ high: D5
 tags: xmas
 speed: 6
 # English words are a fresh translation of the German; verse 4 is the original first verse
+start-key: F
+start-capo: 3
 ---
 [Verse 1]
   G               D7 G                   Am        D7      G

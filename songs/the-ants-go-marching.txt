@@ -6,6 +6,8 @@ high: E5
 tags: kids
 speed: 4
 # range estimated from the standard melody; correct as you sing
+start-key: Fm
+start-capo: 3
 ---
 [Verse 1]
 Am                               C

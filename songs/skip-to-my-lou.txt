@@ -5,6 +5,8 @@ low: G4
 high: D5
 tags: americana
 speed: 3
+start-key: F
+start-capo: 3
 ---
 [Chorus]
 G

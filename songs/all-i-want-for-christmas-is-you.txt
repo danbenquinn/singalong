@@ -6,6 +6,8 @@ high: E5
 tags: xmas
 speed: 6
 # key guessed from the last chord
+start-key: Ab
+start-capo: 3
 ---
 G                                 G/B
 I don't want a lot for Christmas; there is just one thing I need

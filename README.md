@@ -33,6 +33,8 @@ high: E5            ← highest melody note as it sounds
 tags: xmas          ← comma-separated; any word works, the picker's filter buttons come from these
 speed: 6            ← seconds per typed line at 1× — only used when the song has no timing file
 capo: 3             ← optional: the chords are shapes for this capo (sounds in key + capo; starting capo)
+start-key: F        ← optional: the key the song starts in (as it sounds), e.g. to suit the singer's range
+start-capo: 3       ← optional: the capo it starts with; without these two it starts as written
 layout: page        ← optional: a short song shown whole from the top of the screen (text shrinks to fit;
                       a repeated section shows as just its label, "Verse (again)")
 # any line without a colon, like this one, is a comment

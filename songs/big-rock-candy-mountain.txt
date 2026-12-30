@@ -6,6 +6,8 @@ high: D5
 tags: americana
 speed: 4
 # the 1928 words; verse 3 mentions alcohol and whiskey. Range estimated; correct as you sing
+start-key: C
+start-capo: 0
 ---
 [Intro]
 D

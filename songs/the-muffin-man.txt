@@ -7,6 +7,8 @@ tags: kids
 speed: 4
 # range estimated from the standard melody; correct as you sing
 layout: page
+start-key: F
+start-capo: 3
 ---
 [Verse 1]
 G                               C               D7

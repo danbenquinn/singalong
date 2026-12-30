@@ -5,6 +5,8 @@ low: G3
 high: A4
 tags: xmas
 speed: 6
+start-key: Bb
+start-capo: 3
 ---
 G
 Thumpety thump thump, thumpety thump thump,

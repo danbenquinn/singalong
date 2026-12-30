@@ -6,6 +6,8 @@ high: D5
 tags: americana
 speed: 6
 # range estimated from the standard melody; correct as you sing
+start-key: C
+start-capo: 0
 ---
 [Verse 1]
 D              G             D
