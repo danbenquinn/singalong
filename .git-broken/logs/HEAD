@@ -1,0 +1,29 @@
+0000000000000000000000000000000000000000 37d1e977817354df2dbf98a7473938578ae4cd0e Daniel Quinn <danbenquinn@gmail.com> 1793205049 +0000	commit (initial): Stage 1: display one song with chords, focus line, wake lock
+37d1e977817354df2dbf98a7473938578ae4cd0e b225612318bfc3fa67f451d09934876ff44f1954 Daniel Quinn <danbenquinn@gmail.com> 1793207076 +0000	commit: Stage 2: transpose with key dropdown and melody range; house colours; cleaner chrome
+b225612318bfc3fa67f451d09934876ff44f1954 453a3fd85abb7de200a7039f6494d4be92bbcde6 Daniel Quinn <danbenquinn@gmail.com> 1793207452 +0000	commit: Stage 3: manual mode — speed slider, drag bar, mode toggle, pedal keys
+453a3fd85abb7de200a7039f6494d4be92bbcde6 d70fbbf93d7ea8ff3b1ff6c91563fa482efa4a32 Daniel Quinn <danbenquinn@gmail.com> 1793207807 +0000	commit: Cache-busting version stamps on app.js and style.css
+d70fbbf93d7ea8ff3b1ff6c91563fa482efa4a32 c794143722fafcfca551129a2104e32fa92c7107 Daniel Quinn <danbenquinn@gmail.com> 1793208368 +0000	commit: Stage 4: song picker with search and tag filters; play/pause button; bigger knobs; auto index
+c794143722fafcfca551129a2104e32fa92c7107 9faebce3bcc3f96d76e4cdff9db91ee2342ea7fe Daniel Quinn <danbenquinn@gmail.com> 1793208711 +0000	commit: Stage 5: voice mode; play button moved beside the drag bar; speed label
+9faebce3bcc3f96d76e4cdff9db91ee2342ea7fe 2cf0022bec84bc35085ba48a9d981e93ac1a3fa1 Daniel Quinn <danbenquinn@gmail.com> 1793209629 +0000	commit: Lyric drag and flick; bar direction reversed; voice re-done as live speed fitting; listening starts with play
+2cf0022bec84bc35085ba48a9d981e93ac1a3fa1 64e02b48a9a468f638a64eeb2dda34ba4d4bb4c9 Daniel Quinn <danbenquinn@gmail.com> 1793214420 +0000	commit: Stage 6: password gate; 56 songs imported from the docx and the originals archive
+64e02b48a9a468f638a64eeb2dda34ba4d4bb4c9 9aea109a67abc99c84360b10c84e10763a3fbb45 Daniel Quinn <danbenquinn@gmail.com> 1793214866 +0000	commit: Compact two-row controls for landscape
+9aea109a67abc99c84360b10c84e10763a3fbb45 c3e790e0c045c7d6f3a94c56d61b0738428ccafc Daniel Quinn <danbenquinn@gmail.com> 1793215156 +0000	commit: Offline support: service worker caches the site and all songs
+c3e790e0c045c7d6f3a94c56d61b0738428ccafc debe5c11042568c6c21b285742560ad4999df058 Daniel Quinn <danbenquinn@gmail.com> 1793215298 +0000	commit: Looser tap threshold; key dropdown releases focus so pedal keys turn pages
+debe5c11042568c6c21b285742560ad4999df058 f388b26d054978b5305df50de88a043bb356bd78 Daniel Quinn <danbenquinn@gmail.com> 1793215971 +0000	commit: Pedal keys nudge the speed; tap-to-step removed
+f388b26d054978b5305df50de88a043bb356bd78 cde2462acd2edb3580f3f055b5f6305d5f19d9da Daniel Quinn <danbenquinn@gmail.com> 1793306181 -0400	commit: Timed pacing from recordings; voice mode removed; bare labels repeat
+cde2462acd2edb3580f3f055b5f6305d5f19d9da 61a99b19ca14b8f72b2be5c92056d507007b4d2b Daniel Quinn <danbenquinn@gmail.com> 1793368770 -0400	commit: Centre the current line, lead-ins, no scroll bar or green words
+61a99b19ca14b8f72b2be5c92056d507007b4d2b 3f1584e9f8ff4016d171b7d5b58d57cf1fe09842 Daniel Quinn <danbenquinn@gmail.com> 1793370176 -0400	commit: Smooth scroll; [Instrumental] lines; chord-for-chord lead-in
+3f1584e9f8ff4016d171b7d5b58d57cf1fe09842 07799ae10508eee28f3e8bd759bb2bbd2cacfb42 Daniel Quinn <danbenquinn@gmail.com> 1793370854 -0400	commit: Always fetch fresh files when online; version shown in picker
+07799ae10508eee28f3e8bd759bb2bbd2cacfb42 d93598f1bbb87d54939a1799142e12d2b530f06c Daniel Quinn <danbenquinn@gmail.com> 1793382728 -0400	commit: Tap the pacing badge to switch Timed/Even
+d93598f1bbb87d54939a1799142e12d2b530f06c 3c58bc5e21e354ec0266de7cbb3c18f43129c1a4 Daniel Quinn <danbenquinn@gmail.com> 1793444094 -0400	commit: Key = sounding key; capo dropdown with recommended capo
+3c58bc5e21e354ec0266de7cbb3c18f43129c1a4 8f69ba98e61e01686ccdf0338a58da0c083889a6 Daniel Quinn <danbenquinn@gmail.com> 1796297727 -0500	commit: Update 2026-12-03 06:35
+8f69ba98e61e01686ccdf0338a58da0c083889a6 78c714d5757854e06450018d22127d8f97484945 Daniel Quinn <danbenquinn@gmail.com> 1796320355 -0500	commit: Update 2026-12-03 12:52
+78c714d5757854e06450018d22127d8f97484945 247bb0c18770e2bb1395bb192f6e0c9f50355ca6 Daniel Quinn <danbenquinn@gmail.com> 1796324192 -0500	commit: Update 2026-12-03 13:56
+247bb0c18770e2bb1395bb192f6e0c9f50355ca6 8aa878e2f52c4cf6e42383cc024d8afa344d7a20 Daniel Quinn <danbenquinn@gmail.com> 1796325481 -0500	commit: Update 2026-12-03 14:18
+8aa878e2f52c4cf6e42383cc024d8afa344d7a20 232193efdc731f949f9969356ce1a7871c593066 Daniel Quinn <danbenquinn@gmail.com> 1796854849 +0000	commit: Christmas lyric timing (31 songs), song-switch flicker fix, colon-lyric fix, Twelve Days written out, Coffin Maker credit
+232193efdc731f949f9969356ce1a7871c593066 7652d2fa8ed2b10778f55e9ad345073485f8efc7 Daniel Quinn <danbenquinn@gmail.com> 1797705578 -0500	commit: Update 2026-12-19 13:39
+7652d2fa8ed2b10778f55e9ad345073485f8efc7 ea1912d359b2adbf361574bf4855af985924aff5 Daniel Quinn <danbenquinn@gmail.com> 1797707466 -0500	commit: Update 2026-12-19 14:11
+ea1912d359b2adbf361574bf4855af985924aff5 04c8071b3d862f35d8ba489b730ec489fbf15871 Daniel Quinn <danbenquinn@gmail.com> 1797710056 -0500	commit: Update 2026-12-19 14:54
+04c8071b3d862f35d8ba489b730ec489fbf15871 c1a90a9ad619ce6ebdd8021e5ebf33ce72fba194 Daniel Quinn <danbenquinn@gmail.com> 1797785838 -0500	commit: Share/follow mode, 0.9x default speed, chord spelling and wrapping fixes, ranges
+c1a90a9ad619ce6ebdd8021e5ebf33ce72fba194 b6c6aacdd3af72591f724fe581173cadd11f932c Daniel Quinn <danbenquinn@gmail.com> 1798293198 -0500	commit: Followers can share the QR code; Send link button
+b6c6aacdd3af72591f724fe581173cadd11f932c 3852d2686d3c1c3ee3ccc47b78d3263301e88e66 Daniel Quinn <danbenquinn@gmail.com> 1798301802 -0500	commit: Song requests for followers

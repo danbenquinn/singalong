@@ -1,0 +1,145 @@
+title: Under the Sea
+artist: Alan Menken (music) & Howard Ashman (lyrics), 1989
+key: D
+low: 
+high: 
+tags: pop, disney
+speed: 6
+# key guessed from the last chord; fill in low/high
+---
+[Verse 1]
+C               G7     C
+  Da seaweed is always greener
+C           G7     C
+In somebody else's lake
+C                 G7    C
+  You dream about going up dere
+C              G7     C
+  But dat is a big mistake
+F                 C/E    C
+  Just look at da world around you
+G7               C
+Right here on de ocean floor
+F                C/E
+  Such wonderful things surround you
+G7                 C
+  What more is you lookin' for
+
+[Chorus]
+         F   C          G7   C
+Under da sea,  under da sea
+C              F                      G7                   C   C7
+  Darling it's better down where it's wetter, take it from me
+         F                  G
+Up on da shore dey work all day
+          Am            D7
+Out in da sun dey slave away
+           F                   G7
+While we devotin' full time to floatin'
+         C G7 C
+Under da sea
+
+[Verse 2]
+C                  G7      C
+  Down here all de fish is happy
+C                 G7        C
+As off t'rough da waves dey roll
+C               G7         C
+  Da fish on da land ain't happy
+C                  G7    C
+Dey sad 'cause dey in da bowl
+F                C/E     C
+  But fish in da bowl is lucky
+G7             C
+  Dey in for a worser fate
+F                 C/E
+  One day when da boss get hungry
+G7                  C
+  Guess who gon' be on da plate
+
+[Chorus]
+C        F   C          G   C
+Under da sea,  under da sea
+C        F                   G               C    C7
+  Nobody beat us, fry us and eat us in fricassee
+           F                   G
+We what da land folks loves to cook
+         Am            D7
+Under da sea we off da hook
+          F                    G
+We got no troubles, life is da bubbles
+         F    C           G     C
+Under da sea,   Under da sea
+C               F                     G                 C  C7
+  Since life is sweet here, we got da beat here, naturally
+        F               G7
+Even da sturgeon an' de ray
+           Am               D7
+Dey get de urge 'n start to play
+          F                  G7
+We got de spirit, you got to hear it
+         C  G7 C
+Under da sea
+
+[Bridge]
+   G7
+Da newt play da flute
+   C
+De carp play de harp
+   G7
+De plaice play de bass
+    C
+And dey soundin' sharp
+   F
+Da bass play da brass
+   C
+Da chub play da tub
+   G            G7       C
+Da fluke is the duke of soul    (YEAH!)
+   G          G7
+Da ray he can play
+   C
+De ling's on de strings
+   G7
+Da trout rockin' out
+   C             C/E
+Da blackfish she sings
+   F
+Da smelt and da sprat
+    C
+Dey know where it's at
+    G       G7       C     F
+An' oh, dat blowfish blow!
+
+C G7 C   F G7   C C7   F G7   Am D7   F G7sus4 G
+[Instrumental]
+
+C  G7 C C  G7 C
+
+D  A7 D D
+
+[Chorus]
+         G   D/F#         A7  D
+Under da sea,    under da sea
+           G               A                    D  D7
+When da sardine begin da beguine, it's music to me
+            G             A
+What do dey got, a lot of sand
+         Bm             E7
+We got a hot crustacean band
+            G                     A7
+Each little clam here know how to jam here
+         D   A7
+Under da sea
+D/F#        G                   A7
+Each little slug here cutting a rug here
+         D   A7
+Under da sea
+D           G                      A
+Each little snail here know how to wail here
+               Bm              E7
+Dat's why it's hotter under da water
+          G                     A7sus4
+Ya, we in luck here, down in de muck here
+         D  A7  D
+Under da sea

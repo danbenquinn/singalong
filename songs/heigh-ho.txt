@@ -1,0 +1,45 @@
+title: Heigh-Ho
+artist: Frank Churchill (music) & Larry Morey (lyrics), 1937
+key: G
+low: 
+high: 
+tags: pop, disney
+speed: 6
+# key guessed from the last chord; fill in low/high
+---
+[Verse 1]
+      G         C
+Heigh ho, heigh ho
+   A7                 D
+To make your troubles go
+     C       G
+Just keep on singing
+C                   G
+All day long, heigh ho
+
+A7    D7                  G         C
+Heigh ho, heigh ho, heigh ho, heigh ho
+    A7                D
+For if you're feeling low
+    C   D      C
+You positively can't go wrong
+       G
+With a heigh
+D7    G         D9
+heigh ho, Heigh ho
+
+      G         C
+Heigh ho, heigh ho
+     A7                D
+It's home from work we go
+C  G  C  G
+(Whistle)
+
+A7    D7                  G         C
+Heigh ho, heigh ho, heigh ho, heigh ho
+    A7         D
+All seven in a row
+    C   D      C
+(Whistle)
+       G      D7    G
+With a heigh, heigh ho

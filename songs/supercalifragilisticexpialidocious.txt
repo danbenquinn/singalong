@@ -1,0 +1,81 @@
+title: Supercalifragilisticexpialidocious
+artist: Richard M. Sherman & Robert B. Sherman, 1964
+key: A
+low: 
+high: 
+tags: pop, disney
+speed: 6
+# key guessed from the last chord; fill in low/high
+---
+F   C   G   C      C   G   C   G
+[Instrumental]
+
+[Chorus]
+       C                          G
+It’s supercalifragilisticexpialidocious!
+                                G7               C
+even though the sound of it is something quite atrocious.
+                                  C7               F
+If you say it loud enough, you'll always sound precocious,
+         C         G         C
+supercalifragilisticexpialidocious!
+
+      C                      G
+    Um diddle diddle diddle, um diddle ay.
+      C                      G
+    Um diddle diddle diddle, um diddle ay.
+
+[Verse 1]
+       C                                         G
+Because I was afraid to speak, when I was just a lad,
+                                     G7              C
+    me father gave me nose a tweak and told me I was bad.
+                                           C7              F
+    But then one day I learned a word that saved me aching nose,
+            D                          D7              G
+    the biggest word I ever heard, and this is how it goes :
+
+[Chorus]
+       C                          G
+It’s supercalifragilisticexpialidocious!
+                                G7               C
+even though the sound of it is something quite atrocious.
+                                  C7               F
+If you say it loud enough, you'll always sound precocious,
+         C         G         C
+supercalifragilisticexpialidocious!
+
+      C                       G
+    Um diddle diddle diddle, um diddle ay.
+      C                       G
+    Um diddle diddle diddle, um diddle ay.
+
+      C#                      G#
+    Um diddle diddle diddle, um diddle ay.
+      C#                      G#
+    Um diddle diddle diddle, um diddle ay.
+
+[Verse 2]
+        C#                                         G#
+He traveled all around the world and everywhere he went,
+                                               G#7              C#
+    he'd use his word and all would say, "There goes a clever gent".
+                                      C#7              F#
+    When dukes and maharajas pass the time of day with me,
+        D#                              D#7           G#
+    I say me special word and then they ask me out to tea.
+
+[Chorus]
+       C#                         G#
+It’s supercalifragilisticexpialidocious!
+                                G#7              C#
+even though the sound of it is something quite atrocious.
+                                  C#7              F#
+If you say it loud enough, you'll always sound precocious,
+         C#        G#        C#
+supercalifragilisticexpialidocious!
+
+      C#                                   G#
+    Um diddle diddle diddle, um diddle ay.
+      D                                    A
+    Um diddle diddle diddle, um diddle ay.

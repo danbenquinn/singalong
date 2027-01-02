@@ -1,0 +1,30 @@
+title: Remember Me
+artist: Kristen Anderson-Lopez & Robert Lopez, 2017
+key: C
+low: 
+high: 
+tags: pop, disney
+speed: 6
+# key guessed from the last chord; fill in low/high
+---
+[Verse 1]
+         C            Fm6
+Remember me, though I have to say goodbye
+         C         Bb9             E7
+Remember me, don't let it make you cry
+    Am                     Bb             C7
+For even if I'm far away I hold you in my heart
+  Fmaj7     F6       Fmaj7       Ab             G7sus4
+I sing a secret song to you each night we are apart
+
+[Verse 2]
+         C            Fm
+Remember me, though I have to travel far
+         C                 Bb            C7
+Remember me, each time you hear a sad guitar
+F                               Em             Am
+Know that I'm with you the only way that I can be
+Ab                               G
+   Until you're in my arms again
+Fm          C
+Re-mem-ber me

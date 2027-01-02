@@ -1,0 +1,1708 @@
+{
+"version": 1,
+"song": "hakuna-matata.txt",
+"title": "Hakuna Matata",
+"recording": "hakuna-matata.m4a",
+"engine": "pocketsphinx en-us (backup aligner)",
+"created": "2027-01-02T07:53:21",
+"duration": 91.18,
+"lyrics": "c869312bc24d",
+"edited": [],
+"slots": [
+{
+"t": 1.19,
+"e": 1.81,
+"w": "Hakuna",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 1.81,
+"e": 2.53,
+"w": "matata",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.53,
+"e": 3.59,
+"w": "...",
+"row": 0,
+"line": 12,
+"kind": "silent"
+},
+{
+"t": 3.59,
+"e": 3.73,
+"w": "what",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.73,
+"e": 3.8,
+"w": "a",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.8,
+"e": 4.39,
+"w": "wonderful",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 4.39,
+"e": 5.41,
+"w": "phrase!",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.65,
+"e": 7.2,
+"w": "Hakuna",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.2,
+"e": 7.94,
+"w": "matata",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.94,
+"e": 9.53,
+"w": "...",
+"row": 1,
+"line": 14,
+"kind": "silent"
+},
+{
+"t": 9.53,
+"e": 9.85,
+"w": "ain't",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 9.85,
+"e": 10.07,
+"w": "no",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.15,
+"e": 10.74,
+"w": "passing",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.74,
+"e": 11.84,
+"w": "craze.",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.71,
+"e": 12.86,
+"w": "It",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.86,
+"e": 13.26,
+"w": "means",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 13.26,
+"e": 13.47,
+"w": "no",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 13.47,
+"e": 14.36,
+"w": "worries",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.66,
+"e": 15.08,
+"w": "for",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.08,
+"e": 15.18,
+"w": "the",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.18,
+"e": 15.59,
+"w": "rest",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.59,
+"e": 15.66,
+"w": "of",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.66,
+"e": 15.93,
+"w": "your",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.93,
+"e": 16.44,
+"w": "days",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.44,
+"e": 17.16,
+"w": "It's",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.29,
+"e": 18.51,
+"w": "our",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.51,
+"e": 19.68,
+"w": "problem-free",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.74,
+"e": 22.05,
+"w": "philosophy",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 22.05,
+"e": 23.0,
+"w": "-",
+"row": 3,
+"line": 18,
+"kind": "silent"
+},
+{
+"t": 23.0,
+"e": 23.63,
+"w": "Hakuna",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 23.63,
+"e": 24.36,
+"w": "matata",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 24.36,
+"e": 29.79,
+"w": "[Instrumental]",
+"row": 4,
+"line": 20,
+"kind": "instr"
+},
+{
+"t": 29.79,
+"e": 35.22,
+"w": "[Instrumental]",
+"row": 5,
+"line": 22,
+"kind": "instr"
+},
+{
+"t": 35.22,
+"e": 35.9,
+"w": "Why,",
+"row": 6,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 35.9,
+"e": 36.23,
+"w": "when",
+"row": 6,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 36.23,
+"e": 36.68,
+"w": "he",
+"row": 6,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 36.68,
+"e": 36.95,
+"w": "was",
+"row": 6,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 36.95,
+"e": 37.0,
+"w": "a",
+"row": 6,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.0,
+"e": 37.36,
+"w": "young",
+"row": 6,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.36,
+"e": 38.28,
+"w": "warthog",
+"row": 6,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.09,
+"e": 39.36,
+"w": "When",
+"row": 7,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.46,
+"e": 39.79,
+"w": "I",
+"row": 7,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.79,
+"e": 40.07,
+"w": "was",
+"row": 7,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 40.07,
+"e": 40.15,
+"w": "a",
+"row": 7,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 40.15,
+"e": 40.61,
+"w": "young",
+"row": 7,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 40.61,
+"e": 41.51,
+"w": "warthog",
+"row": 7,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 42.57,
+"e": 42.68,
+"w": "He",
+"row": 8,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 42.68,
+"e": 43.09,
+"w": "found",
+"row": 8,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.09,
+"e": 43.27,
+"w": "his",
+"row": 8,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.27,
+"e": 43.63,
+"w": "aroma",
+"row": 8,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.63,
+"e": 43.92,
+"w": "lacked",
+"row": 8,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.92,
+"e": 43.95,
+"w": "a",
+"row": 8,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.95,
+"e": 44.34,
+"w": "certain",
+"row": 8,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.34,
+"e": 44.86,
+"w": "appeal",
+"row": 8,
+"line": 27,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.86,
+"e": 45.05,
+"w": "He",
+"row": 9,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 45.05,
+"e": 45.19,
+"w": "could",
+"row": 9,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 45.19,
+"e": 45.48,
+"w": "clear",
+"row": 9,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 45.48,
+"e": 45.61,
+"w": "the",
+"row": 9,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 45.61,
+"e": 46.13,
+"w": "savannah",
+"row": 9,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 46.13,
+"e": 46.52,
+"w": "after",
+"row": 9,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 46.52,
+"e": 46.87,
+"w": "ev'ry",
+"row": 9,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 46.87,
+"e": 47.36,
+"w": "meal",
+"row": 9,
+"line": 29,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.36,
+"e": 47.55,
+"w": "I'm",
+"row": 10,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.55,
+"e": 47.59,
+"w": "a",
+"row": 10,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.59,
+"e": 48.18,
+"w": "sensitive",
+"row": 10,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 48.18,
+"e": 48.61,
+"w": "soul,",
+"row": 10,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.33,
+"e": 49.51,
+"w": "though",
+"row": 10,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.51,
+"e": 49.59,
+"w": "I",
+"row": 10,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.59,
+"e": 49.96,
+"w": "seem",
+"row": 10,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 49.96,
+"e": 50.78,
+"w": "thickskinned.",
+"row": 10,
+"line": 31,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 52.36,
+"e": 52.54,
+"w": "And",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 52.54,
+"e": 52.66,
+"w": "it",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 52.66,
+"e": 53.24,
+"w": "hurt",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 53.79,
+"e": 53.94,
+"w": "that",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 53.94,
+"e": 54.1,
+"w": "my",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 54.1,
+"e": 54.59,
+"w": "friends",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 54.59,
+"e": 54.85,
+"w": "never",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 54.85,
+"e": 55.32,
+"w": "stood",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 55.32,
+"e": 56.2,
+"w": "downwind",
+"row": 11,
+"line": 33,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 58.01,
+"e": 58.29,
+"w": "And,",
+"row": 12,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 58.35,
+"e": 58.76,
+"w": "oh,",
+"row": 12,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 58.76,
+"e": 58.76,
+"w": "-",
+"row": 12,
+"line": 35,
+"kind": "silent"
+},
+{
+"t": 58.76,
+"e": 58.9,
+"w": "the",
+"row": 12,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 58.9,
+"e": 59.32,
+"w": "shame!",
+"row": 12,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 59.32,
+"e": 59.65,
+"w": "He",
+"row": 12,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 60.36,
+"e": 60.58,
+"w": "was",
+"row": 12,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 60.58,
+"e": 60.61,
+"w": "a",
+"row": 12,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 60.61,
+"e": 60.61,
+"w": "-",
+"row": 12,
+"line": 35,
+"kind": "silent"
+},
+{
+"t": 60.61,
+"e": 61.45,
+"w": "shamed!",
+"row": 12,
+"line": 35,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 61.45,
+"e": 61.72,
+"w": "Thought",
+"row": 13,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 61.72,
+"e": 61.81,
+"w": "of",
+"row": 13,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 61.81,
+"e": 62.28,
+"w": "changin'",
+"row": 13,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 62.28,
+"e": 62.45,
+"w": "my",
+"row": 13,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 62.45,
+"e": 63.1,
+"w": "name!",
+"row": 13,
+"line": 37,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 63.1,
+"e": 63.26,
+"w": "Oh,",
+"row": 14,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 63.26,
+"e": 63.58,
+"w": "what's",
+"row": 14,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 63.58,
+"e": 63.67,
+"w": "in",
+"row": 14,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 63.67,
+"e": 63.73,
+"w": "a",
+"row": 14,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 63.73,
+"e": 64.22,
+"w": "name?",
+"row": 14,
+"line": 39,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 64.49,
+"e": 64.59,
+"w": "And",
+"row": 15,
+"line": 41,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 64.59,
+"e": 64.65,
+"w": "I",
+"row": 15,
+"line": 41,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 64.65,
+"e": 64.97,
+"w": "got",
+"row": 15,
+"line": 41,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 64.97,
+"e": 65.9,
+"w": "downhearted",
+"row": 15,
+"line": 41,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 65.9,
+"e": 66.05,
+"w": "How",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 66.05,
+"e": 66.2,
+"w": "did",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 66.2,
+"e": 66.31,
+"w": "you",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 66.31,
+"e": 66.83,
+"w": "feel?",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 67.13,
+"e": 67.44,
+"w": "...ev'ry",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 67.44,
+"e": 67.73,
+"w": "time",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 67.73,
+"e": 67.92,
+"w": "that",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 67.92,
+"e": 68.27,
+"w": "I...",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 68.81,
+"e": 69.1,
+"w": "(Pumba",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 69.1,
+"e": 69.3,
+"w": "not",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 69.3,
+"e": 69.41,
+"w": "in",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 69.41,
+"e": 69.63,
+"w": "front",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 69.63,
+"e": 69.69,
+"w": "of",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 69.69,
+"e": 69.78,
+"w": "the",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 69.78,
+"e": 70.43,
+"w": "kids!)",
+"row": 16,
+"line": 43,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 71.22,
+"e": 71.84,
+"w": "Hakuna",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 71.84,
+"e": 72.55,
+"w": "matata",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 72.55,
+"e": 73.24,
+"w": "...",
+"row": 17,
+"line": 45,
+"kind": "silent"
+},
+{
+"t": 73.24,
+"e": 73.85,
+"w": "what",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 73.85,
+"e": 73.88,
+"w": "a",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 73.88,
+"e": 74.54,
+"w": "wonderful",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 74.54,
+"e": 75.62,
+"w": "phrase!",
+"row": 17,
+"line": 45,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 76.62,
+"e": 77.24,
+"w": "Hakuna",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 77.24,
+"e": 77.97,
+"w": "matata",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 77.97,
+"e": 78.74,
+"w": "...",
+"row": 18,
+"line": 47,
+"kind": "silent"
+},
+{
+"t": 78.74,
+"e": 79.13,
+"w": "ain't",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 79.13,
+"e": 79.35,
+"w": "no",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 79.35,
+"e": 80.09,
+"w": "passing",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 80.09,
+"e": 81.24,
+"w": "craze.",
+"row": 18,
+"line": 47,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 82.13,
+"e": 82.27,
+"w": "It",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 82.27,
+"e": 82.65,
+"w": "means",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 82.65,
+"e": 82.87,
+"w": "no",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 82.87,
+"e": 83.84,
+"w": "worries",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 84.19,
+"e": 84.64,
+"w": "for",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 84.64,
+"e": 84.77,
+"w": "the",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 84.77,
+"e": 85.2,
+"w": "rest",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 85.2,
+"e": 85.28,
+"w": "of",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 85.28,
+"e": 85.52,
+"w": "your",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 85.52,
+"e": 86.68,
+"w": "days",
+"row": 19,
+"line": 49,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 86.98,
+"e": 87.59,
+"w": "It's",
+"row": 20,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.59,
+"e": 88.2,
+"w": "our",
+"row": 20,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.2,
+"e": 90.43,
+"w": "problemfree",
+"row": 20,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 90.43,
+"e": 92.46,
+"w": "philosophy",
+"row": 20,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.46,
+"e": 92.46,
+"w": "-",
+"row": 20,
+"line": 51,
+"kind": "silent"
+},
+{
+"t": 92.46,
+"e": 93.68,
+"w": "Hakuna",
+"row": 20,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.68,
+"e": 94.9,
+"w": "matata",
+"row": 20,
+"line": 51,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.9,
+"e": 105.76,
+"w": "",
+"row": 21,
+"line": 52,
+"kind": "instr"
+},
+{
+"t": 105.76,
+"e": 106.33,
+"w": "Hakuna",
+"row": 22,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.33,
+"e": 106.89,
+"w": "matata,",
+"row": 22,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.89,
+"e": 107.46,
+"w": "Hakuna",
+"row": 22,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.46,
+"e": 108.03,
+"w": "matata,",
+"row": 22,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.03,
+"e": 108.59,
+"w": "Hakuna",
+"row": 22,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.59,
+"e": 109.16,
+"w": "matata,",
+"row": 22,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.16,
+"e": 109.72,
+"w": "Hakuna",
+"row": 22,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 109.72,
+"e": 110.29,
+"w": "matata,",
+"row": 22,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.08,
+"e": 111.7,
+"w": "Hakuna",
+"row": 23,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.7,
+"e": 112.32,
+"w": "matata,",
+"row": 23,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.32,
+"e": 112.94,
+"w": "Hakuna",
+"row": 23,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.94,
+"e": 113.57,
+"w": "matata,",
+"row": 23,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.57,
+"e": 114.19,
+"w": "Hakuna",
+"row": 23,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.19,
+"e": 114.81,
+"w": "matata,",
+"row": 23,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.81,
+"e": 115.36,
+"w": "Hakuna...",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.36,
+"e": 115.54,
+"w": "It",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.54,
+"e": 116.0,
+"w": "means",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.0,
+"e": 116.18,
+"w": "no",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.18,
+"e": 116.82,
+"w": "worries",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.82,
+"e": 117.1,
+"w": "for",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.1,
+"e": 117.37,
+"w": "the",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.37,
+"e": 117.74,
+"w": "rest",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.74,
+"e": 117.92,
+"w": "of",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.92,
+"e": 118.28,
+"w": "your",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.28,
+"e": 118.65,
+"w": "days",
+"row": 24,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 120.46,
+"e": 121.07,
+"w": "It's",
+"row": 25,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 121.07,
+"e": 121.68,
+"w": "our",
+"row": 25,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 121.68,
+"e": 123.91,
+"w": "problem-free",
+"row": 25,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 123.91,
+"e": 125.94,
+"w": "philosophy",
+"row": 25,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.94,
+"e": 125.94,
+"w": "-",
+"row": 25,
+"line": 60,
+"kind": "silent"
+},
+{
+"t": 125.94,
+"e": 127.16,
+"w": "Hakuna",
+"row": 25,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 127.16,
+"e": 128.38,
+"w": "matata",
+"row": 25,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 139.24,
+"e": 139.71,
+"w": "Hakuna",
+"row": 26,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 139.71,
+"e": 140.18,
+"w": "matata",
+"row": 26,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 140.18,
+"e": 140.65,
+"w": ".....(repeat)",
+"row": 26,
+"line": 62,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 18,
+"pacing": "first 18 lines recorded; the rest paced like the same or most similar recorded line"
+}

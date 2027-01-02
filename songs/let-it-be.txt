@@ -1,0 +1,70 @@
+title: Let It Be
+artist: The Beatles (1970)
+key: C
+low: 
+high: 
+tags: pop
+speed: 5
+# from your own chord sheet; fill in low/high
+---
+[Verse 1]
+       C              G                 Am     Am7  Fmaj7    F6
+When I find myself in times of trouble, Mother Mary comes to me
+C                 G              F     C
+Speaking words of wisdom, let it be
+    C             G                Am       Am7      Fmaj7    F6
+And in my hour of darkness, She is standing right in front of me
+C                 G              F     C
+Speaking words of wisdom, let it be
+
+[Chorus]
+       Am         G          F          C
+Let it be, let it be, let it be, let it be
+C                G              F     C
+Whisper words of wisdom, let it be
+
+[Verse 2]
+    C               G               Am     Am7    Fmaj7  F6
+And when the broken hearted people, Living in the world agree
+C                G              F     C
+There will be an answer, let it be
+    C                  G                Am      Am7         Fmaj7     F6
+But though they may be parted, There is still a chance that they will see
+C                G              F     C
+There will be an answer, let it be
+
+[Chorus]
+       Am         G          F          C
+Let it be, let it be, let it be, let it be
+C                G              F     C
+There will be an answer, let it be
+       Am         G          F          C
+Let it be, let it be, let it be, let it be
+C                G              F     C
+Whisper words of wisdom, let it be
+
+[Chorus]
+       Am         G          F          C
+Let it be, let it be, let it be, let it be
+C                G              F    C
+Whisper words of wisdom, let it be
+
+[Verse 3]
+    C                 G                Am      Am7        Fmaj7     F6
+And when the night is cloudy, there is still a light that shines on me
+C                G             F     C
+Shine on till tomorrow, let it be
+  C              G               Am     Am7  Fmaj7    F6
+I wake up to the sound of music, Mother Mary comes to me
+C                 G              F    C
+Speaking words of wisdom, let it be
+
+[Chorus]
+       Am         G          F          C
+Let it be, let it be, let it be, let it be
+C                G              F    C
+Whisper words of wisdom, let it be
+       Am         G          F          C
+Let it be, let it be, let it be, let it be
+C                G              F    C
+Whisper words of wisdom, let it be

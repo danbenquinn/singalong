@@ -1,0 +1,91 @@
+title: Can You Feel the Love Tonight
+artist: Elton John (music) & Tim Rice (lyrics), 1994
+key: E
+low: 
+high: 
+tags: pop, disney
+speed: 6
+# key guessed from the last chord; fill in low/high
+---
+[Verse 1]
+G              D
+I can see what’s happening (what?)
+G              D
+And they don’t have a clue (who?)
+G                    D     Bm   A   G
+They’ll fall in love and here’s the bottom line
+Em7            A
+Our trio’s down to two.
+G            D
+The sweet caress of twilight
+G              D
+There’s magic in the air
+G                    Bm   A   G
+And with all this romantic atmosphere
+C               A
+Disasters in the air
+
+[Chorus]
+    D       A/C#     Bm      G
+And can you feel the love tonight?
+D         G     Em   A
+  The peace the evening brings
+G             D         Bm    D   G
+The world for once, in perfect harmony
+Em   D   G   E    A
+With all its living things?
+
+[Verse 2]
+G                  D
+So many things to tell her
+G            D
+But how to make her see?
+G                   D
+The truth about my past, impossible.
+Em              A
+She’d turn away from me.
+G                   D
+He’s holding back, he’s hiding,
+G              D
+From what? I can’t decide.
+G                      Bm
+Why won’t he be, the king I know he is,
+C                  A
+The king I see inside?
+
+[Chorus]
+    D       A/C#     Bm      G
+And can you feel the love tonight?
+D         G     Em   A
+  The peace the evening brings
+G             D         Bm    D   G
+The world for once, in perfect harmony
+Em   D   G   E    A
+With all its living things?
+
+   E       B/D#     C#m     A
+And can you feel the love tonight?
+E           A    F#   B
+You needn’t look too far
+A             E        C#m    E   A
+Stealing through the night's uncertainties
+  F#m     E   A   A/E   E
+Love is where they are...
+
+   E       B/D#     C#m     A
+And if, he falls, in love...tonight.
+E           A    F#    B
+It can be assumed...
+A             B        C#m    E   A
+His carefree days, with us are history...
+  F#m     E   B            (A  G#m  F#m) E
+In short, our pal, is doomed.
+
+   E       B/D#     C#m     A
+And if, he falls, in love...tonight.
+E           A    F#    B
+It can be assumed...
+A             E        C#m    E   A
+His carefree days, with us are history...
+  F#m     E   B      E
+In short, our pal, is doomed.

@@ -1,0 +1,705 @@
+{
+"version": 1,
+"song": "heigh-ho.txt",
+"title": "Heigh-Ho",
+"recording": "heigh-ho.m4a",
+"engine": "pocketsphinx en-us (backup aligner)",
+"created": "2027-01-02T07:53:24",
+"duration": 20.33,
+"lyrics": "6f94f566dcf4",
+"edited": [],
+"slots": [
+{
+"t": 1.14,
+"e": 1.58,
+"w": "Heigh",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 1.58,
+"e": 2.04,
+"w": "ho,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.61,
+"e": 2.81,
+"w": "heigh",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.81,
+"e": 3.15,
+"w": "ho",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.63,
+"e": 3.79,
+"w": "To",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.79,
+"e": 4.37,
+"w": "make",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 4.37,
+"e": 4.46,
+"w": "your",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 4.46,
+"e": 5.06,
+"w": "troubles",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.06,
+"e": 5.35,
+"w": "go",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.79,
+"e": 6.09,
+"w": "Just",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.09,
+"e": 6.38,
+"w": "keep",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.38,
+"e": 6.55,
+"w": "on",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.55,
+"e": 7.1,
+"w": "singing",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.1,
+"e": 7.38,
+"w": "All",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.38,
+"e": 7.61,
+"w": "day",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.61,
+"e": 7.89,
+"w": "long,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.89,
+"e": 8.08,
+"w": "heigh",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.08,
+"e": 8.48,
+"w": "ho",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.99,
+"e": 9.2,
+"w": "Heigh",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 9.2,
+"e": 9.42,
+"w": "ho,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 9.42,
+"e": 9.68,
+"w": "heigh",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 9.68,
+"e": 9.99,
+"w": "ho,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 9.99,
+"e": 10.3,
+"w": "heigh",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.3,
+"e": 10.57,
+"w": "ho,",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.18,
+"e": 11.35,
+"w": "heigh",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.35,
+"e": 11.68,
+"w": "ho",
+"row": 4,
+"line": 21,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.29,
+"e": 12.51,
+"w": "For",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.62,
+"e": 12.93,
+"w": "if",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.93,
+"e": 13.07,
+"w": "you're",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 13.07,
+"e": 13.61,
+"w": "feeling",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 13.61,
+"e": 13.91,
+"w": "low",
+"row": 5,
+"line": 23,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.52,
+"e": 14.71,
+"w": "You",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.71,
+"e": 15.75,
+"w": "positively",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.75,
+"e": 16.05,
+"w": "can't",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.05,
+"e": 16.28,
+"w": "go",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.28,
+"e": 17.16,
+"w": "wrong",
+"row": 6,
+"line": 25,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.67,
+"e": 18.47,
+"w": "With",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.47,
+"e": 18.68,
+"w": "a",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 18.68,
+"e": 19.68,
+"w": "heigh",
+"row": 7,
+"line": 27,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.16,
+"e": 20.88,
+"w": "heigh",
+"row": 8,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 20.88,
+"e": 21.17,
+"w": "ho,",
+"row": 8,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.17,
+"e": 21.88,
+"w": "Heigh",
+"row": 8,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 21.88,
+"e": 22.17,
+"w": "ho",
+"row": 8,
+"line": 29,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 22.65,
+"e": 23.37,
+"w": "Heigh",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.37,
+"e": 23.66,
+"w": "ho,",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 23.66,
+"e": 24.37,
+"w": "heigh",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 24.37,
+"e": 24.66,
+"w": "ho",
+"row": 9,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.14,
+"e": 25.4,
+"w": "It's",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.4,
+"e": 25.74,
+"w": "home",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 25.74,
+"e": 26.08,
+"w": "from",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.08,
+"e": 26.42,
+"w": "work",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.42,
+"e": 26.59,
+"w": "we",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.59,
+"e": 26.76,
+"w": "go",
+"row": 10,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 26.76,
+"e": 27.37,
+"w": "(Whistle)",
+"row": 11,
+"line": 36,
+"kind": "direction"
+},
+{
+"t": 27.37,
+"e": 27.85,
+"w": "Heigh",
+"row": 12,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.85,
+"e": 28.04,
+"w": "ho,",
+"row": 12,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.04,
+"e": 28.52,
+"w": "heigh",
+"row": 12,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.52,
+"e": 28.72,
+"w": "ho,",
+"row": 12,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.72,
+"e": 29.2,
+"w": "heigh",
+"row": 12,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.2,
+"e": 29.39,
+"w": "ho,",
+"row": 12,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.39,
+"e": 29.87,
+"w": "heigh",
+"row": 12,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.87,
+"e": 30.06,
+"w": "ho",
+"row": 12,
+"line": 39,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.67,
+"e": 31.1,
+"w": "All",
+"row": 13,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.1,
+"e": 31.82,
+"w": "seven",
+"row": 13,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.82,
+"e": 32.11,
+"w": "in",
+"row": 13,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.11,
+"e": 32.25,
+"w": "a",
+"row": 13,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.25,
+"e": 32.68,
+"w": "row",
+"row": 13,
+"line": 41,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.68,
+"e": 33.16,
+"w": "(Whistle)",
+"row": 14,
+"line": 43,
+"kind": "direction"
+},
+{
+"t": 33.16,
+"e": 33.47,
+"w": "With",
+"row": 15,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.47,
+"e": 33.55,
+"w": "a",
+"row": 15,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.55,
+"e": 33.93,
+"w": "heigh,",
+"row": 15,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.93,
+"e": 34.32,
+"w": "heigh",
+"row": 15,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.32,
+"e": 34.47,
+"w": "ho",
+"row": 15,
+"line": 45,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 7,
+"pacing": "first 7 lines recorded; the rest paced like the same or most similar recorded line"
+}

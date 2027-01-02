@@ -1,0 +1,110 @@
+title: Kiss the Girl
+artist: Alan Menken (music) & Howard Ashman (lyrics), 1989
+key: G
+low: 
+high: 
+tags: pop, disney
+speed: 6
+# key guessed from the last chord; fill in low/high
+---
+[VERSE 1]
+G                  G
+There you see her, sitting there across the way.
+C                      C
+She don't got a lot to say but there's something,
+G
+about her.
+D
+And you don't know why,
+C
+But you're dying to try
+G
+You wanna kiss the girl
+
+[VERSE 2]
+G                  G
+Yes, you want her, look at her you know you do.
+C                            C
+Possible she wants you too, there is one way
+G
+to ask her.
+D
+It don't take a word, not a
+C
+single word, go on and
+G
+kiss the girl
+
+[CHORUS 1]
+G
+Shalalalalala
+C
+My oh my, look like the
+G
+boy too shy, ain't gonna,
+D
+kiss the girl
+G
+Shalalalalala
+C
+Ain't that sad, ain't it a
+D
+shame, too bad
+G
+he gonna miss the girl.
+
+[VERSE 3]
+G                   G
+Now's your moment, floating in a blue lagoon.
+C                       C                    G
+Boy, you better do it soon, no time will be better
+           D                      C
+She don't say a word and she won't say a word,
+         G
+until you kiss the girl
+
+[CHORUS 2]
+G
+Shalalalalala
+C
+Don't be scared, you got the
+G
+mood prepared, go on and
+D
+kiss the girl
+G
+Shalalalalala
+C
+Don't stop now,
+D
+don't try to hide it how
+G
+you wanna kiss the girl.
+
+[CHORUS 3]
+G
+Shalalalalala
+C
+Float along and listen
+G
+to the song, the song say
+D
+kiss the girl
+G
+Shalalalalala
+C
+Music play, do what
+D
+the music say
+G
+you gotta kiss the girl.
+
+[ENDING]
+G             C
+You’ve got to kiss the girl
+G           D
+Why don’t you kiss the girl
+G         C
+You gotta kiss the girl
+D       G             G C G
+Go on and kiss the girl

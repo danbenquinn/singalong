@@ -1,0 +1,2344 @@
+{
+"version": 1,
+"song": "let-it-be.txt",
+"title": "Let It Be",
+"recording": "let-it-be.m4a",
+"engine": "pocketsphinx en-us (backup aligner)",
+"created": "2027-01-02T07:30:43",
+"duration": 48.75,
+"lyrics": "4aeb8589785b",
+"edited": [],
+"slots": [
+{
+"t": 2.46,
+"e": 2.66,
+"w": "When",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.66,
+"e": 2.78,
+"w": "I",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 2.78,
+"e": 3.24,
+"w": "find",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.24,
+"e": 4.11,
+"w": "myself",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 4.11,
+"e": 4.34,
+"w": "in",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 4.34,
+"e": 4.95,
+"w": "times",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 4.95,
+"e": 5.25,
+"w": "of",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.25,
+"e": 5.77,
+"w": "trouble,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.11,
+"e": 6.52,
+"w": "Mother",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.52,
+"e": 7.59,
+"w": "Mary",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.77,
+"e": 8.23,
+"w": "comes",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.23,
+"e": 8.34,
+"w": "to",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.34,
+"e": 8.84,
+"w": "me",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 9.4,
+"e": 10.29,
+"w": "Speaking",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.29,
+"e": 11.21,
+"w": "words",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.21,
+"e": 11.36,
+"w": "of",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.36,
+"e": 11.85,
+"w": "wisdom,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.51,
+"e": 12.77,
+"w": "let",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.77,
+"e": 12.91,
+"w": "it",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.91,
+"e": 13.55,
+"w": "be",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.01,
+"e": 16.19,
+"w": "And",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.19,
+"e": 16.32,
+"w": "in",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.32,
+"e": 16.79,
+"w": "my",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.92,
+"e": 17.46,
+"w": "hour",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.46,
+"e": 17.6,
+"w": "of",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.6,
+"e": 18.42,
+"w": "darkness,",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.58,
+"e": 18.92,
+"w": "She",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.92,
+"e": 19.1,
+"w": "is",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 19.1,
+"e": 20.21,
+"w": "standing",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.21,
+"e": 20.66,
+"w": "right",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.02,
+"e": 21.1,
+"w": "in",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.1,
+"e": 21.41,
+"w": "front",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.41,
+"e": 21.61,
+"w": "of",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.61,
+"e": 21.88,
+"w": "me",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 22.76,
+"e": 23.71,
+"w": "Speaking",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 23.89,
+"e": 24.52,
+"w": "words",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 24.52,
+"e": 24.68,
+"w": "of",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 24.68,
+"e": 25.27,
+"w": "wisdom,",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 25.87,
+"e": 26.06,
+"w": "let",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 26.06,
+"e": 26.3,
+"w": "it",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 26.3,
+"e": 26.74,
+"w": "be",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 28.91,
+"e": 29.19,
+"w": "Let",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 29.19,
+"e": 29.34,
+"w": "it",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 29.79,
+"e": 30.25,
+"w": "be,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 30.8,
+"e": 30.95,
+"w": "let",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 30.95,
+"e": 31.13,
+"w": "it",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 31.13,
+"e": 31.61,
+"w": "be,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 32.5,
+"e": 32.69,
+"w": "let",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 32.69,
+"e": 32.87,
+"w": "it",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 32.87,
+"e": 33.38,
+"w": "be,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 34.14,
+"e": 34.38,
+"w": "let",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 34.38,
+"e": 34.53,
+"w": "it",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 34.72,
+"e": 35.15,
+"w": "be",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 36.51,
+"e": 37.11,
+"w": "Whisper",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.31,
+"e": 37.88,
+"w": "words",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 37.88,
+"e": 38.0,
+"w": "of",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 38.0,
+"e": 38.59,
+"w": "wisdom,",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.2,
+"e": 39.4,
+"w": "let",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.4,
+"e": 39.53,
+"w": "it",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 39.53,
+"e": 40.08,
+"w": "be",
+"row": 5,
+"line": 24,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 42.81,
+"e": 43.01,
+"w": "And",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.01,
+"e": 43.44,
+"w": "when",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.58,
+"e": 43.69,
+"w": "the",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 43.79,
+"e": 44.2,
+"w": "broken",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.2,
+"e": 44.72,
+"w": "hearted",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 44.72,
+"e": 45.26,
+"w": "people,",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 45.82,
+"e": 46.41,
+"w": "Living",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 46.41,
+"e": 46.71,
+"w": "in",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 46.71,
+"e": 47.22,
+"w": "the",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.22,
+"e": 47.72,
+"w": "world",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 47.72,
+"e": 48.22,
+"w": "agree",
+"row": 6,
+"line": 28,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 50.39,
+"e": 51.08,
+"w": "There",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.08,
+"e": 51.63,
+"w": "will",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.63,
+"e": 51.9,
+"w": "be",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 51.9,
+"e": 52.17,
+"w": "an",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 52.17,
+"e": 53.0,
+"w": "answer,",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.0,
+"e": 53.41,
+"w": "let",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.41,
+"e": 53.69,
+"w": "it",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 53.69,
+"e": 53.96,
+"w": "be",
+"row": 7,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.69,
+"e": 56.99,
+"w": "But",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 56.99,
+"e": 57.6,
+"w": "though",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 57.6,
+"e": 58.01,
+"w": "they",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.01,
+"e": 58.31,
+"w": "may",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.31,
+"e": 58.51,
+"w": "be",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 58.51,
+"e": 59.12,
+"w": "parted,",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.12,
+"e": 59.62,
+"w": "There",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.62,
+"e": 59.83,
+"w": "is",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 59.83,
+"e": 60.33,
+"w": "still",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.33,
+"e": 60.43,
+"w": "a",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 60.43,
+"e": 61.04,
+"w": "chance",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.04,
+"e": 61.45,
+"w": "that",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.45,
+"e": 61.85,
+"w": "they",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 61.85,
+"e": 62.26,
+"w": "will",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 62.26,
+"e": 62.56,
+"w": "see",
+"row": 8,
+"line": 32,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 63.44,
+"e": 64.13,
+"w": "There",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.13,
+"e": 64.68,
+"w": "will",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.68,
+"e": 64.95,
+"w": "be",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 64.95,
+"e": 65.23,
+"w": "an",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 65.23,
+"e": 66.05,
+"w": "answer,",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.05,
+"e": 66.46,
+"w": "let",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.46,
+"e": 66.74,
+"w": "it",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 66.74,
+"e": 67.01,
+"w": "be",
+"row": 9,
+"line": 34,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 69.74,
+"e": 70.41,
+"w": "Let",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.41,
+"e": 70.85,
+"w": "it",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 70.85,
+"e": 71.3,
+"w": "be,",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.3,
+"e": 71.97,
+"w": "let",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 71.97,
+"e": 72.41,
+"w": "it",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.41,
+"e": 72.86,
+"w": "be,",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 72.86,
+"e": 73.53,
+"w": "let",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.53,
+"e": 73.97,
+"w": "it",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 73.97,
+"e": 74.42,
+"w": "be,",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 74.42,
+"e": 75.09,
+"w": "let",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.09,
+"e": 75.53,
+"w": "it",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 75.53,
+"e": 75.98,
+"w": "be",
+"row": 10,
+"line": 38,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 77.34,
+"e": 78.03,
+"w": "There",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.03,
+"e": 78.58,
+"w": "will",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.58,
+"e": 78.85,
+"w": "be",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 78.85,
+"e": 79.12,
+"w": "an",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.12,
+"e": 79.95,
+"w": "answer,",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 79.95,
+"e": 80.36,
+"w": "let",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.36,
+"e": 80.64,
+"w": "it",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 80.64,
+"e": 80.91,
+"w": "be",
+"row": 11,
+"line": 40,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 83.64,
+"e": 84.31,
+"w": "Let",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.31,
+"e": 84.75,
+"w": "it",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 84.75,
+"e": 85.2,
+"w": "be,",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.2,
+"e": 85.87,
+"w": "let",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 85.87,
+"e": 86.31,
+"w": "it",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.31,
+"e": 86.76,
+"w": "be,",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 86.76,
+"e": 87.43,
+"w": "let",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.43,
+"e": 87.87,
+"w": "it",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 87.87,
+"e": 88.32,
+"w": "be,",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.32,
+"e": 88.99,
+"w": "let",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 88.99,
+"e": 89.43,
+"w": "it",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 89.43,
+"e": 89.88,
+"w": "be",
+"row": 12,
+"line": 42,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 91.24,
+"e": 92.17,
+"w": "Whisper",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.17,
+"e": 92.83,
+"w": "words",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 92.83,
+"e": 93.09,
+"w": "of",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.09,
+"e": 93.88,
+"w": "wisdom,",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 93.88,
+"e": 94.28,
+"w": "let",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.28,
+"e": 94.55,
+"w": "it",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 94.55,
+"e": 94.81,
+"w": "be",
+"row": 13,
+"line": 44,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 97.54,
+"e": 98.21,
+"w": "Let",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.21,
+"e": 98.65,
+"w": "it",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 98.65,
+"e": 99.1,
+"w": "be,",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.1,
+"e": 99.77,
+"w": "let",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 99.77,
+"e": 100.21,
+"w": "it",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.21,
+"e": 100.66,
+"w": "be,",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 100.66,
+"e": 101.33,
+"w": "let",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.33,
+"e": 101.77,
+"w": "it",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 101.77,
+"e": 102.22,
+"w": "be,",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.22,
+"e": 102.89,
+"w": "let",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 102.89,
+"e": 103.33,
+"w": "it",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 103.33,
+"e": 103.78,
+"w": "be",
+"row": 14,
+"line": 48,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 105.14,
+"e": 106.07,
+"w": "Whisper",
+"row": 15,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.07,
+"e": 106.73,
+"w": "words",
+"row": 15,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.73,
+"e": 106.99,
+"w": "of",
+"row": 15,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 106.99,
+"e": 107.78,
+"w": "wisdom,",
+"row": 15,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 107.78,
+"e": 108.18,
+"w": "let",
+"row": 15,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.18,
+"e": 108.45,
+"w": "it",
+"row": 15,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 108.45,
+"e": 108.71,
+"w": "be",
+"row": 15,
+"line": 50,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.44,
+"e": 111.76,
+"w": "And",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 111.76,
+"e": 112.19,
+"w": "when",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.19,
+"e": 112.51,
+"w": "the",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 112.51,
+"e": 113.04,
+"w": "night",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.04,
+"e": 113.25,
+"w": "is",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.25,
+"e": 113.89,
+"w": "cloudy,",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 113.89,
+"e": 114.43,
+"w": "there",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.43,
+"e": 114.64,
+"w": "is",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 114.64,
+"e": 115.18,
+"w": "still",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.18,
+"e": 115.28,
+"w": "a",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.28,
+"e": 115.82,
+"w": "light",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 115.82,
+"e": 116.24,
+"w": "that",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.24,
+"e": 116.88,
+"w": "shines",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 116.88,
+"e": 117.1,
+"w": "on",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 117.1,
+"e": 117.31,
+"w": "me",
+"row": 16,
+"line": 54,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.19,
+"e": 118.88,
+"w": "Shine",
+"row": 17,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 118.88,
+"e": 119.15,
+"w": "on",
+"row": 17,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 119.15,
+"e": 119.7,
+"w": "till",
+"row": 17,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 119.7,
+"e": 120.8,
+"w": "tomorrow,",
+"row": 17,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 120.8,
+"e": 121.21,
+"w": "let",
+"row": 17,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 121.21,
+"e": 121.49,
+"w": "it",
+"row": 17,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 121.49,
+"e": 121.76,
+"w": "be",
+"row": 17,
+"line": 56,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 124.49,
+"e": 124.62,
+"w": "I",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 124.62,
+"e": 125.12,
+"w": "wake",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.12,
+"e": 125.37,
+"w": "up",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.37,
+"e": 125.62,
+"w": "to",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 125.62,
+"e": 126.0,
+"w": "the",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 126.0,
+"e": 126.63,
+"w": "sound",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 126.63,
+"e": 126.88,
+"w": "of",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 126.88,
+"e": 127.51,
+"w": "music,",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 127.51,
+"e": 128.26,
+"w": "Mother",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 128.26,
+"e": 128.77,
+"w": "Mary",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 128.77,
+"e": 129.4,
+"w": "comes",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 129.4,
+"e": 129.65,
+"w": "to",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 129.65,
+"e": 129.9,
+"w": "me",
+"row": 18,
+"line": 58,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 132.07,
+"e": 133.26,
+"w": "Speaking",
+"row": 19,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 133.26,
+"e": 134.0,
+"w": "words",
+"row": 19,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 134.0,
+"e": 134.29,
+"w": "of",
+"row": 19,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 134.29,
+"e": 135.18,
+"w": "wisdom,",
+"row": 19,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.18,
+"e": 135.63,
+"w": "let",
+"row": 19,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.63,
+"e": 135.92,
+"w": "it",
+"row": 19,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 135.92,
+"e": 136.22,
+"w": "be",
+"row": 19,
+"line": 60,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 138.68,
+"e": 139.35,
+"w": "Let",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 139.35,
+"e": 139.79,
+"w": "it",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 139.79,
+"e": 140.24,
+"w": "be,",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 140.24,
+"e": 140.91,
+"w": "let",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 140.91,
+"e": 141.35,
+"w": "it",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 141.35,
+"e": 141.8,
+"w": "be,",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 141.8,
+"e": 142.47,
+"w": "let",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 142.47,
+"e": 142.91,
+"w": "it",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 142.91,
+"e": 143.36,
+"w": "be,",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 143.36,
+"e": 144.03,
+"w": "let",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 144.03,
+"e": 144.47,
+"w": "it",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 144.47,
+"e": 144.92,
+"w": "be",
+"row": 20,
+"line": 64,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 146.28,
+"e": 147.21,
+"w": "Whisper",
+"row": 21,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 147.21,
+"e": 147.87,
+"w": "words",
+"row": 21,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 147.87,
+"e": 148.13,
+"w": "of",
+"row": 21,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 148.13,
+"e": 148.92,
+"w": "wisdom,",
+"row": 21,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 148.92,
+"e": 149.32,
+"w": "let",
+"row": 21,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.32,
+"e": 149.59,
+"w": "it",
+"row": 21,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 149.59,
+"e": 149.85,
+"w": "be",
+"row": 21,
+"line": 66,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 152.58,
+"e": 153.25,
+"w": "Let",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 153.25,
+"e": 153.69,
+"w": "it",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 153.69,
+"e": 154.14,
+"w": "be,",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.14,
+"e": 154.81,
+"w": "let",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 154.81,
+"e": 155.25,
+"w": "it",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.25,
+"e": 155.7,
+"w": "be,",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 155.7,
+"e": 156.37,
+"w": "let",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.37,
+"e": 156.81,
+"w": "it",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 156.81,
+"e": 157.26,
+"w": "be,",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 157.26,
+"e": 157.93,
+"w": "let",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 157.93,
+"e": 158.37,
+"w": "it",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 158.37,
+"e": 158.82,
+"w": "be",
+"row": 22,
+"line": 68,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 160.18,
+"e": 161.11,
+"w": "Whisper",
+"row": 23,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 161.11,
+"e": 161.77,
+"w": "words",
+"row": 23,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 161.77,
+"e": 162.03,
+"w": "of",
+"row": 23,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 162.03,
+"e": 162.82,
+"w": "wisdom,",
+"row": 23,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 162.82,
+"e": 163.22,
+"w": "let",
+"row": 23,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 163.22,
+"e": 163.49,
+"w": "it",
+"row": 23,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 163.49,
+"e": 163.75,
+"w": "be",
+"row": 23,
+"line": 70,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 7,
+"pacing": "first 7 lines recorded; the rest paced like the same or most similar recorded line"
+}

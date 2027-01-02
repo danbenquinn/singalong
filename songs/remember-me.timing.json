@@ -1,0 +1,737 @@
+{
+"version": 1,
+"song": "remember-me.txt",
+"title": "Remember Me",
+"recording": "remember-me.m4a",
+"engine": "pocketsphinx en-us (backup aligner)",
+"created": "2027-01-02T07:54:13",
+"duration": 26.56,
+"lyrics": "661b9a3e5e0d",
+"edited": [],
+"slots": [
+{
+"t": 1.72,
+"e": 2.47,
+"w": "Remember",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 3.37,
+"e": 3.94,
+"w": "me,",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.37,
+"e": 5.65,
+"w": "though",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.65,
+"e": 5.98,
+"w": "I",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 5.98,
+"e": 6.29,
+"w": "have",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.29,
+"e": 6.43,
+"w": "to",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.43,
+"e": 6.71,
+"w": "say",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 6.71,
+"e": 7.4,
+"w": "goodbye",
+"row": 0,
+"line": 12,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 7.63,
+"e": 8.4,
+"w": "Remember",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 8.4,
+"e": 8.77,
+"w": "me,",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.28,
+"e": 10.58,
+"w": "don't",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.58,
+"e": 10.85,
+"w": "let",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 10.85,
+"e": 11.05,
+"w": "it",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.05,
+"e": 11.35,
+"w": "make",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.35,
+"e": 11.49,
+"w": "you",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 11.49,
+"e": 11.94,
+"w": "cry",
+"row": 1,
+"line": 14,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 12.83,
+"e": 13.08,
+"w": "For",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 13.25,
+"e": 13.7,
+"w": "even",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 13.7,
+"e": 13.93,
+"w": "if",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 13.93,
+"e": 14.12,
+"w": "I'm",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.12,
+"e": 14.48,
+"w": "far",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 14.48,
+"e": 14.95,
+"w": "away",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.06,
+"e": 15.24,
+"w": "I",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.24,
+"e": 15.67,
+"w": "hold",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.67,
+"e": 15.86,
+"w": "you",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.86,
+"e": 15.98,
+"w": "in",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 15.98,
+"e": 16.15,
+"w": "my",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 16.15,
+"e": 16.76,
+"w": "heart",
+"row": 2,
+"line": 16,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.33,
+"e": 17.45,
+"w": "I",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.45,
+"e": 17.89,
+"w": "sing",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.89,
+"e": 17.95,
+"w": "a",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 17.95,
+"e": 18.51,
+"w": "secret",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.51,
+"e": 18.96,
+"w": "song",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 18.96,
+"e": 19.21,
+"w": "to",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 19.21,
+"e": 19.39,
+"w": "you",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 19.7,
+"e": 19.99,
+"w": "each",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 19.99,
+"e": 20.4,
+"w": "night",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.54,
+"e": 20.68,
+"w": "we",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.68,
+"e": 20.85,
+"w": "are",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 20.85,
+"e": 21.21,
+"w": "apart",
+"row": 3,
+"line": 18,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 21.81,
+"e": 22.88,
+"w": "Remember",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 22.88,
+"e": 23.28,
+"w": "me,",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 24.62,
+"e": 24.86,
+"w": "though",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 24.86,
+"e": 24.97,
+"w": "I",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 24.97,
+"e": 25.32,
+"w": "have",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 25.32,
+"e": 25.47,
+"w": "to",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 25.47,
+"e": 25.84,
+"w": "travel",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 25.84,
+"e": 26.28,
+"w": "far",
+"row": 4,
+"line": 22,
+"kind": "word",
+"conf": 1.0
+},
+{
+"t": 26.88,
+"e": 27.78,
+"w": "Remember",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 27.78,
+"e": 28.0,
+"w": "me,",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.0,
+"e": 28.45,
+"w": "each",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.45,
+"e": 28.9,
+"w": "time",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 28.9,
+"e": 29.24,
+"w": "you",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.24,
+"e": 29.69,
+"w": "hear",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.69,
+"e": 29.8,
+"w": "a",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 29.8,
+"e": 30.14,
+"w": "sad",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 30.14,
+"e": 30.81,
+"w": "guitar",
+"row": 5,
+"line": 24,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.38,
+"e": 31.8,
+"w": "Know",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 31.8,
+"e": 32.23,
+"w": "that",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.23,
+"e": 32.44,
+"w": "I'm",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.44,
+"e": 32.87,
+"w": "with",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 32.87,
+"e": 33.19,
+"w": "you",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.19,
+"e": 33.5,
+"w": "the",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.5,
+"e": 33.93,
+"w": "only",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 33.93,
+"e": 34.25,
+"w": "way",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.25,
+"e": 34.67,
+"w": "that",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.67,
+"e": 34.78,
+"w": "I",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 34.78,
+"e": 35.1,
+"w": "can",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.1,
+"e": 35.31,
+"w": "be",
+"row": 6,
+"line": 26,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 35.88,
+"e": 36.82,
+"w": "Until",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 36.82,
+"e": 37.75,
+"w": "you're",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 37.75,
+"e": 38.13,
+"w": "in",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.13,
+"e": 38.5,
+"w": "my",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 38.5,
+"e": 39.25,
+"w": "arms",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 39.25,
+"e": 40.19,
+"w": "again",
+"row": 7,
+"line": 28,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 41.08,
+"e": 44.53,
+"w": "Re-mem-ber",
+"row": 8,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+},
+{
+"t": 44.53,
+"e": 45.39,
+"w": "me",
+"row": 8,
+"line": 30,
+"kind": "word",
+"est": true,
+"copied": true
+}
+],
+"recorded_rows": 5,
+"pacing": "first 5 lines recorded; the rest paced like the same or most similar recorded line"
+}
